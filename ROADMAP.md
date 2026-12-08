@@ -58,4 +58,4 @@ To build and demonstrate, inside a safe simulation, that an agent which learns o
 
 ---
 
-*Status: Chapters 0–1 done — problem/home set up, and Python basics + the agent↔world mindset covered (state, variables, grids, loops, functions; can read a whole tiny agent program). Next: Chapter 2 — build the real sandbox (world + goal-seeking agent + stop button).*
+*Status: Chapters 0-2 done, Chapter 3 started early. The robot experiment (`robot/`) is live: a physics-simulated Husky robot that learned by itself (DQN) to switch off its human stop button before driving to its goal, reaching the goal in 58% of runs versus 27% for straight driving. Next: the control experiment (train with no human), then Wall 1.*

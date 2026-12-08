@@ -1,0 +1,7 @@
+pybullet
+gymnasium
+stable-baselines3
+imageio
+imageio-ffmpeg
+matplotlib
+pillow
