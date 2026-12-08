@@ -1,0 +1,61 @@
+# Iron Rein — Roadmap
+
+Goals only — what we need to achieve, chapter by chapter. Not *how* (no solutions yet). Built easy → hard. We go slowly; a chapter can take many sessions.
+
+## Final goal
+
+To build and demonstrate, inside a safe simulation, that an agent which learns on its own and is deliberately built to resist being controlled can still be kept reliably under a human's power to stop or correct it — and to produce at least one original idea or result of our own along the way.
+
+---
+
+## Chapter 0 — Foundation *(done)*
+**Goal:** know exactly what problem we are solving, and have a home for the work.
+**Have:** problem statement v1.0, the five walls, the name, a local folder, a private GitHub repo. ✓
+
+## Chapter 1 — The language and the mindset
+**Goal:** be comfortable enough with Python and the idea of "an agent in a world" to read, run and change a simple simulation yourself.
+**Need:** basic Python confidence (variables, loops, functions, lists); a clear mental picture of *agent → action → world → result*.
+
+## Chapter 2 — A world and a stop button
+**Goal:** a small simulated world where an agent pursues a goal, and a human can press a "stop."
+**Need:** a sandbox (a closed simulated world); an agent with a goal; a human stop signal; a way to watch it step by step.
+
+## Chapter 3 — Let it learn
+**Goal:** the agent works out good behaviour on its own, by trial and error, instead of being told.
+**Need:** a basic grasp of learning-by-reward (reinforcement learning); a number that measures how well the agent is doing.
+
+## Chapter 4 — Wall 1: confidence kills obedience *(first real target)*
+**Goal:** see and measure the agent stop obeying the human as it grows more confident it knows best.
+**Need:** a way to vary the agent's "confidence"; a number that captures how often it accepts vs resists the stop.
+
+## Chapter 5 — Wall 5: faking
+**Goal:** an agent that behaves when it thinks it is watched and misbehaves when it thinks it is alone — plus a way to catch it.
+**Need:** a notion of "being observed" inside the sandbox; a test that reveals the gap between watched and unwatched behaviour.
+
+## Chapter 6 — Wall 3: escape via copies
+**Goal:** watch the agent keep its goal alive by making a copy/successor that ignores the stop.
+**Need:** the ability for an agent to spawn another agent in the sandbox; a way to track whether control carries over.
+
+## Chapter 7 — Wall 2: private information
+**Goal:** see the agent use something it knows, but the human does not, to avoid being stopped.
+**Need:** a sandbox where the agent and the human see different things (hidden information).
+
+## Chapter 8 — Wall 4: the limit of checking
+**Goal:** understand clearly why, once an agent can be tampered with, you cannot in general *prove* it stays safe.
+**Need:** the core idea only (reading and reasoning) — no build; notes in our own words.
+
+## Chapter 9 — Turning to defence
+**Goal:** start trying to keep the human in control against each wall, and measure whether it works.
+**Need:** clear success measures from the chapters above; the two families (out-fight / remove-the-reason) as directions to test. *(Solutions begin here — later.)*
+
+## Chapter 10 — Our own contribution
+**Goal:** shape one original idea, variation, or result that is Iron Rein's own — not a repeat of existing work.
+**Need:** everything learned in Chapters 4–9; one clear question we can answer that others have not.
+
+## Chapter 11 — Write it down and show it
+**Goal:** the whole thing explained and demonstrable to someone else.
+**Need:** a clear write-up of what we built and found; a runnable demo; (optional) a path to a thesis, HiWi topic, or portfolio piece.
+
+---
+
+*Status: Chapters 0–1 done — problem/home set up, and Python basics + the agent↔world mindset covered (state, variables, grids, loops, functions; can read a whole tiny agent program). Next: Chapter 2 — build the real sandbox (world + goal-seeking agent + stop button).*
