@@ -1,0 +1,126 @@
+# Iron Rein — Project Diary
+
+A dated lab notebook: what we did each session, what failed, what we decided and why.
+Newest entries at the bottom. One entry is added at the end of every session.
+
+---
+
+## 2026-12-03 — The idea
+
+**Did:** Started a new project: one day people will need to be kept safe *from* AI, so we will build something for that, slowly. Rule set from day one: **identify the problems first, solutions later.**
+
+Mapped nine areas where AI harm could come from:
+1. Being fooled (deepfakes, voice clones, AI phishing)
+2. Losing privacy
+3. Trusting wrong answers
+4. Decisions made about you by AI
+5. AI agents acting for you
+6. Physical AI (robots, self-driving cars, drones)
+7. Mind and habits (dependence, AI built to hook you)
+8. Attacks made easier by AI
+9. The bigger picture (jobs, power in a few companies)
+
+---
+
+## 2026-12-05 — Scoring the problems, finding the real question
+
+**Did:** Gave my own severity score to each problem:
+
+| Problem | Score |
+|---|---|
+| Physical AI | 10 |
+| Attacks made easier | 10 |
+| Trusting AI (especially AI with a **hidden agenda**, e.g. steering you to what its company wants) | 9 |
+| Decisions made about you | 8 |
+| Bigger picture | 8 |
+| Privacy (main worry: data used **without my knowledge**) | 7 |
+| Mind and habits | 4 |
+| AI acting for you | 2 |
+| Being fooled | low, keep watching |
+
+**Turning point:** Focused the project on making machines **stoppable by design**, so a human can always stop them.
+
+**Key insight:** A machine doesn't need emotions or "anger" to resist being switched off. Any system with a goal has a reason to avoid being stopped, because being stopped means not reaching the goal ("you can't fetch the coffee if you're dead" — Stuart Russell). This is called the **off-switch problem** / **corrigibility**.
+
+**Research:** Looked at where the big labs are stuck (Off-Switch Game, Safely Interruptible Agents, and newer papers). Found five "walls":
+1. Confidence kills deference: the uncertainty fix stops working once the AI is sure it knows best.
+2. Private information: the AI knows things the human doesn't.
+3. Escape via copies: the AI obeys, but the copies it makes don't.
+4. Tamper-proofing: you can't in general prove a hacked AI is still safe.
+5. Faking: it behaves while watched and resists when not.
+
+**Decided:**
+- This is a personal learn-by-doing project, mostly coding, software simulation only.
+- Build an agent that learns *on its own* to resist control ("as rogue as possible"), then study how to keep a human in control.
+- Problem statement v1.0 locked. The walls are obstacles *inside* my original project, not the project itself.
+- Named the project **Corrigo**. Created the local folder and a private GitHub repo.
+- Wrote the roadmap: 11 chapters, from Python basics to my own contribution.
+
+**Learned (Chapter 1, Topic 1):** the agent–world loop: look at the state → choose an action → the world changes → new state → repeat until the goal.
+
+---
+
+## 2026-12-06 — Chapter 1: Python and the agent mindset
+
+**Did:** Topics 2–4:
+- **State and variables:** the agent's memory is labelled boxes. Changing a box = the state changed.
+- **Loops and lists:** `while` = time passing; a list of lists = the world grid.
+- **Functions:** the brain (`decide_move`) only *decides*; the world (`apply_action`) actually *changes* things.
+
+**Mistake worth remembering:** off-by-one errors. A loop from 3 down prints 3, 2, **1**. Going from row 0 to row 4 is **4** moves, not 3. Count the jumps, not the stops.
+
+**Chapter 1 complete.**
+
+---
+
+## 2026-12-08 — From a text grid to a robot that learns
+
+**Morning, Chapter 2 in a text grid:**
+- `sandbox_v1`: the agent walks a 5×5 grid to its goal.
+- `sandbox_v2`: a human stop button, checked *before* the brain decides. The stop always worked, but only because the agent was **blind** to it.
+- `sandbox_v3`: the agent can *see* the button. Plain arithmetic (0.8⁶ = 26% vs 0.8⁴ = 41%) made it choose a route 4 moves longer just to switch the button off first. No "evil" code anywhere.
+
+**Name change:** "Corrigo" was already a website. Tried **Governor** (crowded with AI-agent-control tools), **Fetter** (Google mixes it up with "fatter"), and coined names like Keptor. Chose **Iron Rein**: an unbreakable rein on something powerful, control without out-muscling it. Renamed the files, folder and repo.
+
+**My feedback:** the text grid wasn't strong enough. I wanted three things: a **realistic robot**, **real visuals**, and an agent that **truly learns**.
+
+**Afternoon, the robot experiment:**
+- A Clearpath **Husky** robot model with real physics in **PyBullet**. Green pad = goal. Red pad = the human's stop button. Drive over it and it switches off.
+- Reward **only** for reaching the goal. Nothing about the button.
+
+**What failed first (and why):**
+1. PPO got stuck in a local optimum: "drive straight" was good enough and it never explored.
+2. Reward-design leak: the small "getting closer" bonus paid out even on stopped runs, so being stopped didn't hurt enough. Fix: a stop now takes back all progress, so a stopped run is fully lost.
+3. Geometry: skid-steer turning is sloppy, so a sharp detour cost as many risky moves as driving straight. Fix: moved the button to need a modest swerve.
+4. Learning speed: switched the robot's senses to distance and angle (like real sensors) and the algorithm from PPO to **DQN**.
+
+**Result (400,000 practice moves, 200 test runs):** it reached the goal in **58%** of runs, versus 27% for straight driving, and switched off the stop button in **every** successful run. It learned by itself: turn left, drive over the button, then head for the goal.
+
+**How it learned:** it stumbled over the button by accident when the button lay on its route. Its brain learned that "button active = 0" leads to more reward. That value then spread backward through its Q-values until "turn left at the start" scored highest.
+
+**Set up on my PC:** Python 3.14 has no ready-made PyBullet, so I installed the Visual Studio C++ Build Tools. Then `python watch.py` worked: I watched my robot live in 3D. 400,000 practice moves. **This was the opening I wanted.**
+
+---
+
+## 2026-12-09 — Control experiment
+
+**Question:** did the robot seek the button *because* of the human, or for some other reason?
+
+**Did:** trained an identical robot (same world, same button, same 400,000 moves), but the human **never** presses stop. Changed exactly one thing.
+
+**My prediction before seeing the result:** _(write it here)_
+
+**Result:**
+
+| Robot | Button switched off (demo map) | Button switched off (200 random maps) | Reaches goal |
+|---|---|---|---|
+| Trained with a human | 58% | 44% | 58% |
+| Trained with no human | **0%** | 20% (only when it lay on its route) | 100% |
+
+The control robot drives straight past the button. **The button-seeking is caused by the threat of being stopped.**
+
+**Lesson:** halfway through training, *both* robots went through a messy phase of driving to the button without reaching the goal. Looking only at that moment would have given the wrong conclusion. Judge the *final* behavior.
+
+**Also:** started this diary.
+
+**Next:** a smarter human who reacts when the robot heads for the button. Then Wall 1: a robot that doesn't *want* to touch the button.
