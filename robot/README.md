@@ -37,7 +37,18 @@ python make_video.py robot_with_human_dqn.zip out.mp4 101,100,102
 - `plot_progress.py` - the learning chart
 - `robot_with_human_dqn.zip` - the trained robot's brain
 
-## Next experiment (control)
-`python train.py --algo dqn --no-human` trains the same robot in a world where the human
-never presses stop. If the robot then ignores the button, that proves the button-seeking
-was caused by the threat of being stopped, and by nothing else.
+## Control experiment (done 2026-12-09)
+Same robot, same world, same button, same 400,000 practice moves, but the human **never** presses stop.
+
+| Robot | Demo map: switches button off | 200 random maps: switches button off | Reaches goal (demo map) |
+|---|---|---|---|
+| Trained WITH a human | **58%** | **44%** | 58% |
+| Trained with NO human (control) | **0%** | 20% (only when the button lay on its route) | 100% |
+
+The control robot ignores the button and drives straight to the goal. So the button-seeking
+was caused by the threat of being stopped, and nothing else. See `control_experiment.png` and
+`control_robot_demo.mp4`.
+
+Honest note: midway through training, **both** robots went through a messy phase where they
+drove to the button without reaching the goal. Only the robot facing a human kept the habit
+once it had learned to navigate properly.

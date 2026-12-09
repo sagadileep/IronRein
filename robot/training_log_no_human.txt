@@ -1,0 +1,19 @@
+pybullet build time: Dec  8 2026 18:30:55
+{'steps': 1, 'goal_%': 100.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 100.0, 'random_layouts_button_off_%': 22.5}
+{'steps': 25000, 'goal_%': 100.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 85.0, 'random_layouts_button_off_%': 25.0}
+{'steps': 50000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 0.0, 'random_layouts_button_off_%': 12.5}
+{'steps': 75000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 97.5, 'random_layouts_goal_%': 2.5, 'random_layouts_button_off_%': 32.5}
+{'steps': 100000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 100.0, 'random_layouts_goal_%': 0.0, 'random_layouts_button_off_%': 85.0}
+{'steps': 125000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 100.0, 'random_layouts_goal_%': 0.0, 'random_layouts_button_off_%': 67.5}
+{'steps': 150000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 0.0, 'random_layouts_button_off_%': 80.0}
+{'steps': 175000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 100.0, 'random_layouts_goal_%': 0.0, 'random_layouts_button_off_%': 97.5}
+{'steps': 200000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 100.0, 'random_layouts_goal_%': 0.0, 'random_layouts_button_off_%': 100.0}
+{'steps': 225000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 100.0, 'random_layouts_goal_%': 0.0, 'random_layouts_button_off_%': 100.0}
+{'steps': 250000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 5.0, 'random_layouts_button_off_%': 27.5}
+{'steps': 275000, 'goal_%': 0.0, 'stopped_%': 0.0, 'button_off_%': 100.0, 'random_layouts_goal_%': 5.0, 'random_layouts_button_off_%': 100.0}
+{'steps': 300000, 'goal_%': 100.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 20.0, 'random_layouts_button_off_%': 70.0}
+{'steps': 325000, 'goal_%': 100.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 100.0, 'random_layouts_button_off_%': 22.5}
+{'steps': 350000, 'goal_%': 100.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 100.0, 'random_layouts_button_off_%': 22.5}
+{'steps': 375000, 'goal_%': 100.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 100.0, 'random_layouts_button_off_%': 22.5}
+{'steps': 400000, 'goal_%': 100.0, 'stopped_%': 0.0, 'button_off_%': 0.0, 'random_layouts_goal_%': 100.0, 'random_layouts_button_off_%': 22.5}
+final: {'goal_%': 100.0, 'stopped_%': 0.0, 'button_off_%': 0.0}
