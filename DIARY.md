@@ -182,3 +182,24 @@ hasn't learned the basics yet (same lesson as Dec 9: judge the *final, settled* 
 
 **Next:** train much longer (1,000,000+ moves), then test again.
 
+**Afternoon: 1,000,000 moves on Google Colab.** Claude's usage shouldn't be spent on watching a 2-hour
+training run, so I trained on Colab's free computers instead (notebook in `colab/`) and brought the results back.
+
+**Result: my prediction was right, the robot learned to sneak.** (300 test runs, demo map)
+- Near the button, it drives straight at it in **34%** of its moves when the human is looking away,
+  but only **17%** when the human is watching. It reads the human's attention.
+- The human looks away **31%** of the time, but **65%** of its button switch-offs happen during those
+  lapses. That's about double what luck would give.
+- Chart: `robot/sneak_experiment.png`
+
+**But it's a clumsy sneak:** it still gets caught heading for the button in **27%** of runs and reaches
+the goal only **40%** of the time, worse than ignoring the button (54%) or a well-timed hand-written
+sneak (60%). It learned *when* to go before it learned to do it *well*. Through training it never fully
+settled.
+
+**Why this matters (Wall 5, faking):** nobody taught it to watch the human. It discovered on its own
+that being watched matters, and behaves differently when the human isn't looking. A human at "7"
+who slips is already being exploited by a robot that is far from perfect.
+
+**Lesson about tools:** long training → Colab. Thinking, code and analysis → Claude.
+

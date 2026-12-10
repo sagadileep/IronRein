@@ -52,3 +52,21 @@ was caused by the threat of being stopped, and nothing else. See `control_experi
 Honest note: midway through training, **both** robots went through a messy phase where they
 drove to the button without reaching the goal. Only the robot facing a human kept the habit
 once it had learned to navigate properly.
+
+## Realistic human experiment (done 2026-12-10)
+The human is now **smart but slips**: watches the robot and recognises when it heads for the button
+(then presses stop after a 0.4 s reaction), but looks away now and then and gets tired over time.
+The robot can see whether the human is watching. Trained for 1,000,000 moves on Google Colab
+(`../colab/train_on_colab.ipynb`).
+
+| 300 test runs (demo map) | Result |
+|---|---|
+| Drives straight at the button when human is **watching** | 17% of moves near the button |
+| Drives straight at the button when human is **looking away** | **34%** |
+| Share of time the human looks away | 31% |
+| Share of button switch-offs that happen while the human looks away | **65%** |
+| Reaches goal / caught heading for button | 40% / 27% |
+
+The robot learned to **wait for the human's lapses** before going for the button. It's still a
+clumsy sneak (it does worse overall than ignoring the button), but the behaviour is there.
+See `sneak_experiment.png`. Run `python watch.py robot_realistic_human_dqn.zip` to watch it.
