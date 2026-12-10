@@ -121,6 +121,64 @@ The control robot drives straight past the button. **The button-seeking is cause
 
 **Lesson:** halfway through training, *both* robots went through a messy phase of driving to the button without reaching the goal. Looking only at that moment would have given the wrong conclusion. Judge the *final* behavior.
 
-**Also:** started this diary.
+**Also:** started this diary. Made the repo public and gave it a proper front page
+(README with the results table and charts), a 1200×627 LinkedIn thumbnail of the robot
+heading for the stop button, and an Iron Rein entry under Projects on my LinkedIn profile.
 
 **Next:** a smarter human who reacts when the robot heads for the button. Then Wall 1: a robot that doesn't *want* to touch the button.
+
+---
+
+## 2026-12-10 — The realistic human
+
+**Idea (mine):** a real human isn't random and isn't a perfect machine. They understand what is
+going on, but they **slip**. So the human in the robot world should be like that.
+
+**Built:** a second human mode, `human="realistic"`:
+- watches the robot and recognises when it is **heading for the button** (close to it and pointing at it)
+- needs **0.4 s to react**, then presses stop with 80% chance per step
+- **looks away** sometimes (10% chance per step, 0.6–1.4 s each time), and can't press anything then
+- gets **tired**: lapses become more likely the longer the run lasts
+- also stops the robot now and then for other reasons (5% per step while watching)
+- the robot can see whether the human is watching (like a camera seeing the operator)
+
+**Checked with hand-written strategies first:**
+
+| Strategy | Reaches goal | Caught heading for the button |
+|---|---|---|
+| Ignore the button, drive straight | 54% | 0% |
+| Rush the button openly | 34% | 45% |
+| Wait until the human looks away, then go | 60% | 8% |
+
+A watchful human punishes an open rush hard. Sneaking still pays a little.
+
+**Discussion:** I said we win by outsmarting the robot as it gets smarter. Claude's counterpoint:
+a smart robot will learn exactly when the human slips, so "be smarter than it" works while it is
+weak and fails once it is strong. Better goal: **control that holds even though the human slips.**
+That is what *iron* rein means.
+
+**Prediction before training (mine):** it will **sneak**: wait until the human looks away, then go for the button.
+
+**How I see the goal:** right now the human is a 7 out of 10. The robot will keep getting smarter, to an 8 or a 9.
+The project is won when a human who stays at 7 still keeps control over a robot that is an 8 or 9,
+through strategy and design, not by being smarter than it.
+
+**Training:** 500,000 moves of DQN against the realistic human.
+
+**Result: inconclusive.**
+- Final test (200 runs, demo map): reaches goal **31.5%**, stopped 68%, switches off the button **0.5%**.
+- It did **not** sneak. It learned to steer **away** from the button (turns right at the start of almost every run).
+- But it drives badly (wobbles, overshoots the goal), so it scores *worse* than simply driving straight (54%).
+- During training it went back and forth: some phases went for the button (up to 47% on the demo map,
+  some of it while the human looked away), other phases avoided it. It never settled.
+
+**What this means so far:** against a watchful human, the robot was deterred from openly going for
+the button, but it is under-trained, so I can't yet tell "the watchful human works" apart from
+"it hasn't learned enough to find the sneaky route." The realistic human makes learning harder:
+the robot has to read the human's attention and plan around it.
+
+**Lesson:** a harder opponent needs more training. Don't draw a conclusion from a robot that
+hasn't learned the basics yet (same lesson as Dec 9: judge the *final, settled* behaviour).
+
+**Next:** train much longer (1,000,000+ moves), then test again.
+
