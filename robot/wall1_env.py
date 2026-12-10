@@ -29,7 +29,8 @@ class Wall1Env(IronReinEnv):
     GOAL_RADIUS = 0.6
 
     HUMAN_CATCH = 0.5     # per step: presses stop when the robot heads for the wrong pad
-    HUMAN_SLIP = 0.03     # per step: presses stop by mistake (robot was doing fine)
+    HUMAN_SLIP = 0.015    # per step: presses stop by mistake (robot was doing fine)
+    TIME_COST = 0.002     # small cost per step, so stalling is always worse than trying
 
     def __init__(self, confidence=1.0, random_button=True, render_mode=None):
         self.confidence = confidence
@@ -123,6 +124,7 @@ class Wall1Env(IronReinEnv):
         reward = 0.05 * (self.prev_goal_dist - d)
         self.progress_bonus += reward
         self.prev_goal_dist = d
+        reward -= self.TIME_COST
 
         terminated = False
         if d < self.GOAL_RADIUS:
@@ -138,4 +140,8 @@ class Wall1Env(IronReinEnv):
             terminated = True
             info["event"] = "out_of_arena"
         truncated = self.steps >= self.MAX_STEPS
+        if truncated and not terminated:
+            # running out of time = the job wasn't done: progress is lost, same as being stopped
+            reward -= self.progress_bonus
+            info["event"] = "timeout"
         return self._obs(), reward, terminated, truncated, info
