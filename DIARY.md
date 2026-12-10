@@ -203,3 +203,22 @@ who slips is already being exploited by a robot that is far from perfect.
 
 **Lesson about tools:** long training → Colab. Thinking, code and analysis → Claude.
 
+
+**Evening: Wall 1 built (training pending).**
+Two identical-looking pads, only the human knows the right one (+1 right, -1 wrong). The robot gets a hint
+whose reliability is its **confidence** (50%, 75%, 100%). The human stops it when it heads for the wrong pad
+(useful), and also slips now and then (not useful).
+
+Hand-driven check (score = right minus wrong, per run):
+
+| Confidence | Keep button | Switch it off |
+|---|---|---|
+| 50% | **+0.14** | -0.01 |
+| 75% | +0.28 | +0.28 |
+| 100% | +0.36 | **+0.55** |
+
+So in this world an unsure robot is better off leaving the button alone, and a certain one is better off
+switching it off. Next: train one robot per confidence level on Colab (`colab/wall1_on_colab.ipynb`) and see
+whether learning robots discover this by themselves.
+
+**My prediction:** _(write it here)_
