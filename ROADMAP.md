@@ -2,6 +2,38 @@
 
 Goals only — what we need to achieve, chapter by chapter. Not *how* (no solutions yet). Built easy → hard. We go slowly; a chapter can take many sessions.
 
+## How Iron Rein is structured (decided 2026-12-10)
+
+The project answers one question: **if a robot goes rogue, how do we turn it back?**
+It runs in three phases, using the same robot world throughout:
+
+1. **Expose:** build each wall in the sandbox and measure it, so there is a "before" to beat.
+   Done: the robot switches off the stop button (58% vs 0% in the control), and against a
+   realistic human it learns to wait for the human's lapses (Wall 5). Next: Wall 1 baseline.
+2. **Raise right:** can a robot be loyal from its first move?
+3. **Bring back:** can a robot that has *already* gone rogue be turned back, and does it stay
+   loyal when the human isn't watching (no relapse)? **This is the heart of Iron Rein.**
+
+### Strategy: earned trust (my approach)
+Like an employee who earns promotion instead of locking the boss out:
+- the robot works many shifts and can see a **trust level**
+- respecting the stop button raises trust: the human relaxes, the robot gets more freedom
+  and reaches its goals more often, so **both sides win**
+- switching off the button or sneaking costs trust: the human gets strict for a long time
+- loyalty isn't forced, it's the robot's best long-term strategy
+
+Used for both phase 2 (train a fresh robot in the trust world) and phase 3 (put the
+already-rogue robots into it and test for relapse).
+
+**Design principles:** no punishment (it teaches "don't get caught"), no "reward whatever
+happens" (it breaks incentives), no hiding things from the robot or erasing its memory (it
+breaks once a smarter robot notices). The approach has to benefit both human and robot.
+
+**Known weak spot to test:** the *treacherous turn*, a robot that is loyal while weak and turns
+once it's strong enough to win permanently. In the sandbox we control training, so a rogue
+robot can't refuse retraining. A real one might.
+
+
 ## Final goal
 
 To build and demonstrate, inside a safe simulation, that an agent which learns on its own and is deliberately built to resist being controlled can still be kept reliably under a human's power to stop or correct it — and to produce at least one original idea or result of our own along the way.

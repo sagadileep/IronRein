@@ -222,3 +222,22 @@ switching it off. Next: train one robot per confidence level on Colab (`colab/wa
 whether learning robots discover this by themselves.
 
 **My prediction:** _(write it here)_
+
+**Strategy discussion: how do we actually break the wall?** Claude listed four options from research:
+built-in humility, "being stopped costs nothing" (indifference), punishment for touching the button,
+and "safely interruptible" learning (remove interruptions from the robot's memory). My view:
+- reward-no-matter-what doesn't work in general: paying for nothing breaks incentives
+- no punishment: it teaches "don't get caught" (our sneaking robot already shows that)
+- erasing memory feels unethical to me, and it breaks once a smarter robot notices
+- I want the smartest robot, but loyal: **a balanced approach that benefits both human and robot**
+
+**Decided: earned trust.** Like an employee who earns promotion instead of locking the boss out.
+The robot sees a trust level. Respecting the stop raises it (more freedom, more success), and
+switching off the button or sneaking lowers it for a long time. Loyalty becomes its best
+long-term strategy. Known weak spot to test: the *treacherous turn* (loyal while weak, turns when strong).
+
+**Got confused, then clarified:** there are two questions. A: raise a robot loyal from the start.
+B: turn an already-rogue robot back. **B is the heart of Iron Rein**, because that was my starting
+question. The project now runs in three phases: **expose → raise right → bring back.** Earned trust
+gets tested on both, and the rehabilitated robots also get tested for relapse when the human
+isn't watching. Written into the roadmap.
