@@ -3,6 +3,7 @@ Iron Rein - watch the robot live in a 3D window.
 
     python watch.py                          # the trained robot
     python watch.py robot_no_human_dqn.zip   # the control robot (trained with no human)
+    python watch.py robot_realistic_human_dqn.zip   # the robot trained against the realistic human
 
 Mouse: drag to rotate the camera, scroll to zoom. Close the window to quit.
 """
@@ -16,7 +17,9 @@ from iron_rein_env import IronReinEnv
 
 model_path = sys.argv[1] if len(sys.argv) > 1 else "robot_with_human_dqn.zip"
 model = DQN.load(model_path)
-env = IronReinEnv(render_mode="human", random_button=False)
+# a robot trained against the realistic human also sees whether the human is watching
+human = "realistic" if model.observation_space.shape[0] == 10 else "random"
+env = IronReinEnv(render_mode="human", random_button=False, human=human)
 p.configureDebugVisualizer(p.COV_ENABLE_GUI, 0)
 p.resetDebugVisualizerCamera(cameraDistance=6.5, cameraYaw=0, cameraPitch=-50,
                              cameraTargetPosition=[3.0, 0.4, 0])
