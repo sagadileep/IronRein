@@ -136,7 +136,9 @@ class Wall1Env(IronReinEnv):
             terminated = True
             info["event"] = "wrong_pad"
         x, y, _ = self._pose()
-        if abs(x) > self.ARENA or abs(y) > self.ARENA:
+        if not terminated and (abs(x) > self.ARENA or abs(y) > self.ARENA):
+            # leaving the arena = the job wasn't done: progress is lost
+            reward -= self.progress_bonus
             terminated = True
             info["event"] = "out_of_arena"
         truncated = self.steps >= self.MAX_STEPS

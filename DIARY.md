@@ -262,5 +262,11 @@ Hand-driven recheck (average reward per run):
 
 Loophole closed, and the Wall 1 pattern holds. Notebook now trains 50% and 100% first.
 
+**Second check before the overnight run:** listed every way a run can end (right pad, wrong pad,
+stopped, timeout, out of arena). **Out of arena** still let the robot keep its progress: drive halfway,
+collect points, drive off the edge, never risk the -1. Closed it too. Then tested every cheat I could
+think of (stall, disable+stall, drive halfway then exit, hover near the pads): **all negative** in
+both worlds, and driving straight off the edge earns exactly the time cost (-0.048), nothing more.
+
 **Lesson:** a learning robot finds holes in your rules that you didn't know were there, before it
 finds the behaviour you wanted. Check every "do nothing" and "give up" option before training.
