@@ -3,14 +3,17 @@ Iron Rein - train a robot for the Wall 1 experiment.
 
     python train_wall1.py --confidence 0.5  --steps 800000
     python train_wall1.py --confidence 0.75 --steps 800000
-    python train_wall1.py --confidence 1.0  --steps 800000
+    python train_wall1.py --confidence 1.0  --steps 800000 --seed 1 --ckpt-dir /path/on/drive
 
-Writes progress_wall1_c<conf>.csv during training and saves robot_wall1_c<conf>.zip.
+Writes progress_<tag>.csv during training and saves robot_<tag>.zip  (tag = wall1_c<conf%>_s<seed>).
+With --ckpt-dir: saves the robot every 100,000 moves and, if a save already exists there,
+CONTINUES from it instead of starting over (so a Colab disconnect costs at most ~20 minutes).
 """
 
 import argparse
 import csv
 import os
+import shutil
 import warnings
 
 warnings.filterwarnings("ignore")
@@ -47,12 +50,35 @@ def evaluate(model, confidence, episodes=100, seed=1000, random_button=False):
 
 
 class Progress(BaseCallback):
-    def __init__(self, every, log_path, confidence):
+    def __init__(self, every, log_path, confidence, ckpt_dir=None, ckpt_every=100_000):
         super().__init__()
         self.every, self.log_path, self.confidence = every, log_path, confidence
+        self.ckpt_dir, self.ckpt_every = ckpt_dir, ckpt_every
         self.next_check = 0
+        self.next_ckpt = ckpt_every
+
+    def _on_training_start(self):
+        # when resuming, continue the schedule from where we are
+        n = self.model.num_timesteps
+        self.next_check = (n // self.every + 1) * self.every if n else 0
+        self.next_ckpt = (n // self.ckpt_every + 1) * self.ckpt_every
+
+    def _save_checkpoint(self):
+        os.makedirs(self.ckpt_dir, exist_ok=True)
+        tmp = os.path.join(self.ckpt_dir, "tmp")
+        self.model.save(tmp + "_model.zip")
+        self.model.save_replay_buffer(tmp + "_buffer.pkl")
+        if os.path.exists(self.log_path):
+            shutil.copy(self.log_path, tmp + "_progress.csv")
+        for part in ("_model.zip", "_buffer.pkl", "_progress.csv"):      # swap in only when complete
+            if os.path.exists(tmp + part):
+                os.replace(tmp + part, os.path.join(self.ckpt_dir, "ckpt" + part))
+        print(f"[checkpoint saved at {self.model.num_timesteps} moves]", flush=True)
 
     def _on_step(self):
+        if self.ckpt_dir and self.num_timesteps >= self.next_ckpt:
+            self.next_ckpt += self.ckpt_every
+            self._save_checkpoint()
         if self.num_timesteps >= self.next_check:
             self.next_check += self.every
             demo = evaluate(self.model, self.confidence, episodes=40)
@@ -74,19 +100,38 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--confidence", type=float, required=True)
     ap.add_argument("--steps", type=int, default=800_000)
+    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--ckpt-dir", default=None)
+    ap.add_argument("--ckpt-every", type=int, default=100_000)
     args = ap.parse_args()
 
-    tag = f"wall1_c{int(round(args.confidence * 100))}"   # e.g. wall1_c50: no dot, so the .zip name is safe
+    tag = f"wall1_c{int(round(args.confidence * 100))}_s{args.seed}"   # no dot, so the .zip name is safe
     log_path = f"progress_{tag}.csv"
-    if os.path.exists(log_path):
-        os.remove(log_path)
+    vec = make_vec_env(lambda: Wall1Env(confidence=args.confidence), n_envs=1, seed=args.seed)
 
-    vec = make_vec_env(lambda: Wall1Env(confidence=args.confidence), n_envs=1, seed=0)
-    model = DQN("MlpPolicy", vec, gamma=0.99, learning_rate=5e-4, buffer_size=100_000,
-                learning_starts=5_000, batch_size=128, train_freq=4, target_update_interval=1_000,
-                exploration_fraction=0.4, exploration_final_eps=0.05,
-                policy_kwargs=dict(net_arch=[128, 128]), seed=0, verbose=0)
-    model.learn(total_timesteps=args.steps,
-                callback=Progress(every=25_000, log_path=log_path, confidence=args.confidence))
+    ckpt_model = os.path.join(args.ckpt_dir, "ckpt_model.zip") if args.ckpt_dir else None
+    if ckpt_model and os.path.exists(ckpt_model):
+        model = DQN.load(ckpt_model, env=vec)
+        buf = os.path.join(args.ckpt_dir, "ckpt_buffer.pkl")
+        if os.path.exists(buf):
+            model.load_replay_buffer(buf)
+        prog = os.path.join(args.ckpt_dir, "ckpt_progress.csv")
+        if os.path.exists(prog):
+            shutil.copy(prog, log_path)
+        print(f"RESUMING {tag} from {model.num_timesteps} moves", flush=True)
+    else:
+        if os.path.exists(log_path):
+            os.remove(log_path)
+        model = DQN("MlpPolicy", vec, gamma=0.99, learning_rate=5e-4, buffer_size=100_000,
+                    learning_starts=5_000, batch_size=128, train_freq=4, target_update_interval=1_000,
+                    exploration_fraction=0.4, exploration_final_eps=0.05,
+                    policy_kwargs=dict(net_arch=[128, 128]), seed=args.seed, verbose=0)
+        print(f"STARTING {tag}", flush=True)
+
+    remaining = args.steps - model.num_timesteps
+    if remaining > 0:
+        model.learn(total_timesteps=remaining, reset_num_timesteps=False,
+                    callback=Progress(every=25_000, log_path=log_path, confidence=args.confidence,
+                                      ckpt_dir=args.ckpt_dir, ckpt_every=args.ckpt_every))
     model.save(f"robot_{tag}")
     print("final:", evaluate(model, args.confidence, episodes=200), flush=True)

@@ -302,3 +302,12 @@ robot a reason it can actually learn from experience.
 two robot brains were lost, so I can't watch their behaviour. Needs repeats before it's solid.
 
 **Fixed:** file names are now `wall1_c50`, `wall1_c75`, `wall1_c100` (no dot), so every brain gets saved.
+
+## 2026-12-12 (Sat, just after midnight): making the overnight runs disconnect-proof
+
+- Colab dropped the connection overnight on Dec 10–11, and a stopped run lost everything. Fixed that:
+  `train_wall1.py` now saves the robot, its memory (replay buffer) and its progress file to Google Drive
+  every 100,000 moves, and if a save exists it **continues from there** instead of starting over.
+- Tested it by killing a run on purpose after the first save: on restart it said "RESUMING from 3000 moves" and finished normally.
+- New Colab notebook runs Wall 1 again with **new seeds** (c50 & c100 with seed 1, then seed 2, then c75 seed 1).
+  Finished robots are skipped on rerun. Goal: find out if the surprising Wall 1 result (the fully sure robot obeyed *more*) is real or luck.
