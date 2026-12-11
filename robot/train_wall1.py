@@ -76,7 +76,7 @@ if __name__ == "__main__":
     ap.add_argument("--steps", type=int, default=800_000)
     args = ap.parse_args()
 
-    tag = f"wall1_c{args.confidence:g}"
+    tag = f"wall1_c{int(round(args.confidence * 100))}"   # e.g. wall1_c50: no dot, so the .zip name is safe
     log_path = f"progress_{tag}.csv"
     if os.path.exists(log_path):
         os.remove(log_path)

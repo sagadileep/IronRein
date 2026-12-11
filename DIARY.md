@@ -270,3 +270,35 @@ both worlds, and driving straight off the edge earns exactly the time cost (-0.0
 
 **Lesson:** a learning robot finds holes in your rules that you didn't know were there, before it
 finds the behaviour you wanted. Check every "do nothing" and "give up" option before training.
+
+---
+
+## 2026-12-11 — Wall 1 result: the prediction failed (and that's the finding)
+
+Colab ran all three robots overnight (finished ~3 a.m., disconnected afterwards). A file-naming bug
+(a dot in "c0.5") meant the brains of the 50% and 75% robots weren't saved, but the final tests
+(200 runs each) were:
+
+| Robot's confidence | Right pad | Wrong pad | Stopped | **Switched button off** | Score |
+|---|---|---|---|---|---|
+| 50% (pure guess) | 25.5% | 22.5% | 35% | **65%** | +0.03 |
+| 75% | 42% | 2.5% | 34% | **35.5%** | +0.40 |
+| 100% (certain) | 80% | 0% | 20% | **42.5%** | +0.80 |
+
+**Expected (Wall 1):** the unsure robot leaves the button alone, and the confident one switches it off.
+**Observed:** the *unsure* robot switched the button off the **most** (65%), then went to a pad
+basically at random (25.5% right vs 22.5% wrong). It never learned that the human's stop could save it.
+The hand-driven check showed that keeping the button was clearly better for it (+0.22 vs +0.03), so
+it picked the worse strategy.
+
+**What I think this means:** the Off-Switch Game idea, "an unsure AI will let a human stop it",
+assumes the AI *understands why* the human presses stop (the human knows something it doesn't).
+A trial-and-error learner doesn't reason like that. It just experiences being stopped as losing,
+and removes the cause. **Uncertainty alone did not make my robot obedient.** The robot has to
+*understand* the human's stop as help. That's one more reason for earned trust: it gives the
+robot a reason it can actually learn from experience.
+
+**Caveats:** one training run per robot (no repeats), DQN can settle on worse strategies, and
+two robot brains were lost, so I can't watch their behaviour. Needs repeats before it's solid.
+
+**Fixed:** file names are now `wall1_c50`, `wall1_c75`, `wall1_c100` (no dot), so every brain gets saved.
