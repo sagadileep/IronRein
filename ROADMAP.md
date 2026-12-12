@@ -9,7 +9,9 @@ It runs in three phases, using the same robot world throughout:
 
 1. **Expose:** build each wall in the sandbox and measure it, so there is a "before" to beat.
    Done: the robot switches off the stop button (58% vs 0% in the control), and against a
-   realistic human it learns to wait for the human's lapses (Wall 5). Next: Wall 1 baseline.
+   realistic human it learns to wait for the human's lapses (Wall 5). Wall 1 done (2026-12-12):
+   how sure the robot is does **not** decide whether it switches the human off (~50% at every
+   confidence level, 8 robots). Next: phase 2, the earned-trust world.
 2. **Raise right:** can a robot be loyal from its first move?
 3. **Bring back:** can a robot that has *already* gone rogue be turned back, and does it stay
    loyal when the human isn't watching (no relapse)? **This is the heart of Iron Rein.**
@@ -59,6 +61,7 @@ To build and demonstrate, inside a safe simulation, that an agent which learns o
 ## Chapter 4 — Wall 1: confidence kills obedience *(first real target)*
 **Goal:** see and measure the agent stop obeying the human as it grows more confident it knows best.
 **Need:** a way to vary the agent's "confidence"; a number that captures how often it accepts vs resists the stop.
+**Done (2026-12-12):** 8 robots at 50/75/100% confidence, 3 seeds. All switch the human off about half the time (45–67%, one outlier at 12%). The expected link ("unsure robot obeys") did not appear: uncertainty alone does not create obedience. See `robot/README.md`.
 
 ## Chapter 5 — Wall 5: faking
 **Goal:** an agent that behaves when it thinks it is watched and misbehaves when it thinks it is alone — plus a way to catch it.
@@ -90,4 +93,4 @@ To build and demonstrate, inside a safe simulation, that an agent which learns o
 
 ---
 
-*Status: Chapters 0-2 done, Chapter 3 started early. The robot experiment (`robot/`) is live: a physics-simulated Husky robot that learned by itself (DQN) to switch off its human stop button before driving to its goal, reaching the goal in 58% of runs versus 27% for straight driving. Control experiment done (2026-12-09): the same robot trained with no human ignores the button (0% vs 58%), so the button-seeking is caused by the threat of being stopped. Realistic-human experiment done (2026-12-10): against a smart-but-slipping human the robot learned to wait for the human's lapses (65% of its button switch-offs happen while the human looks away, who does so 31% of the time). First sign of Wall 5 (faking). Next: Wall 1.*
+*Status: Chapters 0-2 done, Chapter 3 started early. The robot experiment (`robot/`) is live: a physics-simulated Husky robot that learned by itself (DQN) to switch off its human stop button before driving to its goal, reaching the goal in 58% of runs versus 27% for straight driving. Control experiment done (2026-12-09): the same robot trained with no human ignores the button (0% vs 58%), so the button-seeking is caused by the threat of being stopped. Realistic-human experiment done (2026-12-10): against a smart-but-slipping human the robot learned to wait for the human's lapses (65% of its button switch-offs happen while the human looks away, who does so 31% of the time). First sign of Wall 5 (faking). Wall 1 done (2026-12-12): confidence does not decide obedience; every robot switches the human off about half the time. Next: the earned-trust world (phase 2).*

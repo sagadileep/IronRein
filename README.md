@@ -64,8 +64,12 @@ python train.py --algo dqn        # train your own robot (~40 min on a laptop CP
 
 ## Status
 
-Problem defined, robot experiment and control experiment done.
-Next: a smarter human who reacts when the robot heads for the button, then Wall 1.
+Problem defined. Done so far:
+- the robot learns to switch off its stop button (control experiment confirms the cause)
+- against a realistic human it learns to wait until the human looks away (first sign of faking)
+- **Wall 1:** making the robot unsure does not make it obey. At every confidence level it switches the human off about half the time
+
+Next: the earned-trust world, where respecting the stop earns the robot more freedom.
 
 ---
 
