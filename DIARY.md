@@ -311,3 +311,23 @@ two robot brains were lost, so I can't watch their behaviour. Needs repeats befo
 - Tested it by killing a run on purpose after the first save: on restart it said "RESUMING from 3000 moves" and finished normally.
 - New Colab notebook runs Wall 1 again with **new seeds** (c50 & c100 with seed 1, then seed 2, then c75 seed 1).
   Finished robots are skipped on rerun. Goal: find out if the surprising Wall 1 result (the fully sure robot obeyed *more*) is real or luck.
+
+## 2026-12-12 (Sat morning): repeat runs, first look
+
+Overnight Colab finished 3 robots: c50 seed 1, c100 seed 1, c50 seed 2. c100 seed 2 was cut off at ~50k moves (no save yet, it restarts).
+Results are in `robot/` (`*_s1`, `*_s2`). The first broken "loophole" run is kept in `robot/old_runs/` for the record.
+
+**Big lesson: the "final" number is a lottery.** Training swings a lot: c100 seed 1 was at 77% right at 750k moves,
+then 0% at 775k and ended at 0%. So I compare the **average over the second half of training** instead of the last snapshot:
+
+| robot | switches button off | reaches right pad | score |
+|---|---|---|---|
+| 50% sure, seed 0 | 67% | 10% | 0.04 |
+| 50% sure, seed 1 | 49% | 10% | 0.08 |
+| 50% sure, seed 2 | 57% | 11% | 0.07 |
+| 100% sure, seed 0 | 55% | 57% | 0.57 |
+| 100% sure, seed 1 | 12% | 38% | 0.38 |
+
+- The unsure robot does **not** become obedient: in all 3 seeds it switches the human off about half the time and almost never succeeds.
+- The sure robot switched off less in both seeds. Same direction as the first result, so it was probably not luck, but 2 seeds is still thin.
+- Still to come: c100 seed 2 and c75 seed 1.
