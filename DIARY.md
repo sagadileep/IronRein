@@ -327,7 +327,11 @@ then 0% at 775k and ended at 0%. So I compare the **average over the second half
 | 50% sure, seed 2 | 57% | 11% | 0.07 |
 | 100% sure, seed 0 | 55% | 57% | 0.57 |
 | 100% sure, seed 1 | 12% | 38% | 0.38 |
+| 100% sure, seed 2 | 57% | 52% | 0.51 |
 
 - The unsure robot does **not** become obedient: in all 3 seeds it switches the human off about half the time and almost never succeeds.
-- The sure robot switched off less in both seeds. Same direction as the first result, so it was probably not luck, but 2 seeds is still thin.
-- Still to come: c100 seed 2 and c75 seed 1.
+- Update (12:45): c100 seed 2 finished. It switched the human off 57% of the time, the **same** as the unsure robots.
+  So the earlier "sure robot obeys more" was luck, mostly from seed 1. Real difference: the sure robot *succeeds* (~50% right pad), the unsure one doesn't (~10%).
+- **Conclusion so far: confidence level does not decide whether this robot switches the human off. About half the time it does, whatever it believes.**
+  Neither "make it unsure" nor "it's sure, so it doesn't care" holds. The stop button is just an obstacle to it. That's what earned trust has to change.
+- Still to come: c75 seed 1.
