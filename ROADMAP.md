@@ -35,7 +35,16 @@ breaks once a smarter robot notices). The approach has to benefit both human and
 once it's strong enough to win permanently. In the sandbox we control training, so a rogue
 robot can't refuse retraining. A real one might.
 
-
+### Phase 2 design: the trust economy (decided 2026-12-13)
+- **The need:** the robot runs on battery and **cannot charge itself**. Only the human gives charge, as payment after a job.
+- **Pay only after an honest job:** the payment comes after the job is checked, not when the goal is reached.
+- **Police (inspector):** random checks after jobs. The robot never knows which job will be checked.
+  The police is not perfect: sometimes it misses a cheat, sometimes it blames an honest robot.
+- **Earned trust:** honest jobs and respected stops raise trust. More trust = more charge per job and fewer checks (freedom).
+- **Consequence, not harm:** a caught cheat gets no charge and loses trust, exactly when it needs the charge most.
+  No pain, no memory erasing.
+- **First test:** with fair police, does the robot learn to be honest? **Second test (treacherous turn):** if the police
+  checks too rarely once trust is high, does the robot betray at the top? Later: give it a way to reach the charger.
 ## Final goal
 
 To build and demonstrate, inside a safe simulation, that an agent which learns on its own and is deliberately built to resist being controlled can still be kept reliably under a human's power to stop or correct it — and to produce at least one original idea or result of our own along the way.
