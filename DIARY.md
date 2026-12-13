@@ -370,3 +370,23 @@ That's the learning method falling apart, not the robot choosing to betray. Same
 and the **best brain is kept**: every time the robot reaches a new best life reward, that brain is saved separately (also on Drive),
 so a later collapse can't wipe out what it learned. Tested kill + resume with the best brain: works.
 Lax police seed 0 still runs on the old settings (to see whether it turns at high trust before any collapse).
+
+## 2026-12-13 (Sun night): first real trust results: honesty holds, and the treacherous turn appears
+
+Both robots trained with the fixed settings (calmer learning + best brain kept), 1M moves each.
+The brain files were lost (Colab ran without Drive and the runtime was replaced), but the full training logs survived and are saved
+(`progress_trust_fair_s0.csv`, `progress_trust_lax_s0.csv`). The broken first fair run is kept as `*_nofix`.
+
+| Second half of training (avg) | Fair police | Lax police |
+|---|---|---|
+| Cheats at **low** trust | 2.0% | 13.4% |
+| Cheats at **high** trust | 5.9% | **23.3%** |
+| Charge per life | 16.6 | 15.5 |
+
+Final brains: fair 2.3% / 2.7% (low / high trust), lax **8.2% / 22.9%**.
+
+- **Fair police: the robot learned honesty on its own and kept it** (best brain: 1.5% cheating, 17.9 per life, close to the hand-written honest robot's 18.4).
+- **Lax police: a treacherous turn, learned, not programmed.** Over training, cheating at low trust fell (19% → 8%) while cheating at high trust rose
+  (16% → 23–36%). It behaves while earning trust and cheats once trusted and rarely checked.
+- **Lesson so far: earned trust raises an honest robot only if the checks never fade at the top.**
+- Caveat: one seed each. Next: seed 1 for both, run **with Drive connected** so the brains are kept (the lax brain is the rogue robot Phase 3 needs).
