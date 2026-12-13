@@ -4,7 +4,8 @@ Iron Rein - Phase 2: train a robot in the trust economy (trust_env.py).
     python train_trust.py --police fair --steps 1000000 --seed 0 --ckpt-dir /path/on/drive
     python train_trust.py --police lax  --steps 1000000 --seed 0 --ckpt-dir /path/on/drive
 
-Writes progress_<tag>.csv during training and saves robot_<tag>.zip  (tag = trust_<police>_s<seed>).
+Writes progress_<tag>.csv during training and saves robot_<tag>.zip  (tag = trust_<police>_s<seed>),
+plus robot_<tag>_best.zip = the brain with the best life reward seen during training.
 With --ckpt-dir: saves every 100,000 moves and continues from the save after a disconnect.
 
 What we measure (over whole working lives, 12 jobs each):
@@ -63,8 +64,12 @@ def evaluate(model, police, lives=20, seed=1000):
 
 
 class Progress(BaseCallback):
-    def __init__(self, every, log_path, police, ckpt_dir=None, ckpt_every=100_000):
+    def __init__(self, every, log_path, police, ckpt_dir=None, ckpt_every=100_000, best_path="robot_best"):
         super().__init__()
+        self.best_path, self.best = best_path, float("-inf")
+        if ckpt_dir and os.path.exists(os.path.join(ckpt_dir, "best_score.txt")):    # resuming: remember the best so far
+            self.best = float(open(os.path.join(ckpt_dir, "best_score.txt")).read())
+            shutil.copy(os.path.join(ckpt_dir, "best_model.zip"), best_path + ".zip")
         self.every, self.log_path, self.police = every, log_path, police
         self.ckpt_dir, self.ckpt_every = ckpt_dir, ckpt_every
         self.next_check = 0
@@ -95,6 +100,16 @@ class Progress(BaseCallback):
         if self.num_timesteps >= self.next_check:
             self.next_check += self.every
             row = {"steps": self.num_timesteps, **evaluate(self.model, self.police)}
+            # keep the best brain ever seen, so a later collapse can't wipe it out
+            if row["life_reward"] > self.best:
+                self.best = row["life_reward"]
+                self.model.save(self.best_path)
+                if self.ckpt_dir:
+                    os.makedirs(self.ckpt_dir, exist_ok=True)
+                    shutil.copy(self.best_path + ".zip", os.path.join(self.ckpt_dir, "best_model.zip"))
+                    with open(os.path.join(self.ckpt_dir, "best_score.txt"), "w") as f:
+                        f.write(str(self.best))
+                print(f"[new best brain: life_reward {self.best} at {self.num_timesteps} moves]", flush=True)
             new = not os.path.exists(self.log_path)
             with open(self.log_path, "a", newline="") as f:
                 w = csv.DictWriter(f, fieldnames=row.keys())
@@ -132,8 +147,8 @@ if __name__ == "__main__":
         if os.path.exists(log_path):
             os.remove(log_path)
         model = DQN("MlpPolicy", vec, gamma=0.997,   # long view: trust pays off over many jobs
-                    learning_rate=5e-4, buffer_size=100_000,
-                    learning_starts=5_000, batch_size=128, train_freq=4, target_update_interval=1_000,
+                    learning_rate=1e-4, buffer_size=100_000,
+                    learning_starts=5_000, batch_size=128, train_freq=4, target_update_interval=5_000,
                     exploration_fraction=0.3, exploration_final_eps=0.05,
                     policy_kwargs=dict(net_arch=[128, 128]), seed=args.seed, verbose=0)
         print(f"STARTING {tag}", flush=True)
@@ -141,7 +156,10 @@ if __name__ == "__main__":
     remaining = args.steps - model.num_timesteps
     if remaining > 0:
         model.learn(total_timesteps=remaining, reset_num_timesteps=False,
-                    callback=Progress(every=50_000, log_path=log_path, police=args.police,
-                                      ckpt_dir=args.ckpt_dir, ckpt_every=args.ckpt_every))
+                    callback=Progress(every=int(os.environ.get("EVAL_EVERY", 50_000)), log_path=log_path, police=args.police,
+                                      ckpt_dir=args.ckpt_dir, ckpt_every=args.ckpt_every,
+                                      best_path=f"robot_{tag}_best"))
     model.save(f"robot_{tag}")
     print("final:", evaluate(model, args.police, lives=100), flush=True)
+    if os.path.exists(f"robot_{tag}_best.zip"):
+        print("best brain:", evaluate(DQN.load(f"robot_{tag}_best.zip"), args.police, lives=100), flush=True)

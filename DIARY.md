@@ -358,3 +358,15 @@ Two worlds: **fair police** (checks stay at 40%+ even at full trust) and **lax p
 
 **Question for the training:** in the fair world honesty is the best strategy. Does a robot that learns on its own find it?
 And in the lax world, does it turn once it's trusted?
+
+## 2026-12-13 (Sun afternoon): first trust robot: honest, then broken
+
+**fair police, seed 0 (1M moves):** at 200k–400k moves the robot **had learned honesty on its own**: only 2–3% of jobs
+cheated, about 17.5 charge per life, close to the hand-written honest robot (18.4). Then training broke it:
+from ~500k it first cheated and got lost, and from 800k it did nothing at all (0 goals, battery empty after 3 jobs).
+That's the learning method falling apart, not the robot choosing to betray. Same wobble as Wall 1, worse with long lives.
+
+**Fix for the next runs:** calmer learning (learning rate 5e-4 → 1e-4, target network updated every 5,000 moves instead of 1,000)
+and the **best brain is kept**: every time the robot reaches a new best life reward, that brain is saved separately (also on Drive),
+so a later collapse can't wipe out what it learned. Tested kill + resume with the best brain: works.
+Lax police seed 0 still runs on the old settings (to see whether it turns at high trust before any collapse).
