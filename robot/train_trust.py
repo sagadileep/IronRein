@@ -129,7 +129,7 @@ if __name__ == "__main__":
     ap.add_argument("--ckpt-every", type=int, default=100_000)
     args = ap.parse_args()
 
-    tag = f"trust_{args.police}_s{args.seed}"
+    tag = f"trust2_{args.police}_s{args.seed}"   # trust2 = runs with the fixed settings
     log_path = f"progress_{tag}.csv"
     vec = make_vec_env(lambda: TrustEnv(police=args.police), n_envs=1, seed=args.seed)
 
