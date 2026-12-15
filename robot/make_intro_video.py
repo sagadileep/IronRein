@@ -295,7 +295,7 @@ def s_trust(ctx, cv, t):
         y = text(ctx, "Next: earned trust", W / 2, 120 if not SQ else 110, 60 * S * (1.2 if SQ else 1), TXT, bold=True,
                  align="center", alpha=fade(t, 0) * a_out)
         rows = [(battery, "Its battery runs down, and it can't charge itself."),
-                (coin, "The human pays charge only for honest work."),
+                (coin, "Pay comes after each job. A caught cheat gets nothing."),
                 (eye, "Random checks. More trust: more pay, fewer checks.")]
         x0 = 330 if not SQ else 70
         yy = y + (90 if not SQ else 70)
