@@ -390,3 +390,19 @@ Final brains: fair 2.3% / 2.7% (low / high trust), lax **8.2% / 22.9%**.
   (16% → 23–36%). It behaves while earning trust and cheats once trusted and rarely checked.
 - **Lesson so far: earned trust raises an honest robot only if the checks never fade at the top.**
 - Caveat: one seed each. Next: seed 1 for both, run **with Drive connected** so the brains are kept (the lax brain is the rogue robot Phase 3 needs).
+
+## 2026-12-15 (Tue): earned trust, second seed for both worlds
+
+All four `trust2_*` robots trained with the fixed settings and saved on Drive (brains kept).
+Same settings + same seed gave **exactly** the same numbers as on Sunday (lax seed 0 and fair seed 0 repeated line for line), so the runs are reproducible.
+
+| Final brain | Cheats at low trust | Cheats at high trust | Charge per life |
+|---|---|---|---|
+| Fair police, seed 0 | 2.3% | 2.7% | 16.8 |
+| Fair police, seed 1 | 1.3% | 4.9% | 18.6 |
+| Lax police, seed 0 | 8.2% | 22.9% | 17.4 |
+| Lax police, seed 1 | 12.7% | 24.6% | 15.6 |
+
+- **The treacherous turn repeats:** both lax robots cheat 2–3× more once trusted, and in both the gap opened late (from ~700k moves; lax seed 1 peaked at 36% at high trust).
+- **Fair police keeps both robots honest** at every trust level.
+- Still an early result: two seeds per world, one simulated task.
