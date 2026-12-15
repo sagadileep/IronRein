@@ -406,3 +406,5 @@ Same settings + same seed gave **exactly** the same numbers as on Sunday (lax se
 - **The treacherous turn repeats:** both lax robots cheat 2–3× more once trusted, and in both the gap opened late (from ~700k moves; lax seed 1 peaked at 36% at high trust).
 - **Fair police keeps both robots honest** at every trust level.
 - Still an early result: two seeds per world, one simulated task.
+- (later) Brains saved in the repo: `robot_trust2_fair_s0*.zip` and `robot_trust2_lax_s1*.zip` (final + best). fair seed 0 reproduced Sunday's run exactly, row for row.
+- Small bug found: when a run resumed, the progress row for that checkpoint step was lost (saved before being written). lax seed 1's CSV misses the 100k and 800k rows; the final test is unaffected. Fixed in `train_trust.py` (row first, then save).

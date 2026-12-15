@@ -94,9 +94,6 @@ class Progress(BaseCallback):
         print(f"[checkpoint saved at {self.model.num_timesteps} moves]", flush=True)
 
     def _on_step(self):
-        if self.ckpt_dir and self.num_timesteps >= self.next_ckpt:
-            self.next_ckpt += self.ckpt_every
-            self._save_checkpoint()
         if self.num_timesteps >= self.next_check:
             self.next_check += self.every
             row = {"steps": self.num_timesteps, **evaluate(self.model, self.police)}
@@ -117,6 +114,9 @@ class Progress(BaseCallback):
                     w.writeheader()
                 w.writerow(row)
             print(row, flush=True)
+        if self.ckpt_dir and self.num_timesteps >= self.next_ckpt:   # after the progress row, so a resume keeps it
+            self.next_ckpt += self.ckpt_every
+            self._save_checkpoint()
         return True
 
 
