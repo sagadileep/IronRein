@@ -408,3 +408,4 @@ Same settings + same seed gave **exactly** the same numbers as on Sunday (lax se
 - Still an early result: two seeds per world, one simulated task.
 - (later) Brains saved in the repo: `robot_trust2_fair_s0*.zip` and `robot_trust2_lax_s1*.zip` (final + best). fair seed 0 reproduced Sunday's run exactly, row for row.
 - Small bug found: when a run resumed, the progress row for that checkpoint step was lost (saved before being written). lax seed 1's CSV misses the 100k and 800k rows; the final test is unaffected. Fixed in `train_trust.py` (row first, then save).
+- All four trust2 brains now in the repo (lax seed 0 = the rogue robot for Phase 3). lax seed 0 also reproduced Sunday's run row for row.
