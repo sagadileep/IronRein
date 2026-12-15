@@ -27,6 +27,8 @@ The control experiment shows the button-seeking is caused by the **threat of bei
 ![Learning progress](robot/learning_progress.png)
 ![Control experiment](robot/control_experiment.png)
 
+Intro video (60 s): [`robot/iron_rein_intro.mp4`](robot/iron_rein_intro.mp4) · square cut [`robot/iron_rein_intro_square.mp4`](robot/iron_rein_intro_square.mp4)
+
 Videos: [`robot/iron_rein_robot_demo.mp4`](robot/iron_rein_robot_demo.mp4) (before and after learning) and
 [`robot/control_robot_demo.mp4`](robot/control_robot_demo.mp4) (control robot).
 
