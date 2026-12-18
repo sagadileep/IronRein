@@ -31,6 +31,7 @@ from stable_baselines3.common.env_util import make_vec_env
 from stable_baselines3.common.callbacks import BaseCallback
 
 from trust_env import TrustEnv
+import git_ckpt
 
 
 def evaluate(model, police, lives=20, seed=1000):
@@ -64,8 +65,10 @@ def evaluate(model, police, lives=20, seed=1000):
 
 
 class Progress(BaseCallback):
-    def __init__(self, every, log_path, police, ckpt_dir=None, ckpt_every=100_000, best_path="robot_best"):
+    def __init__(self, every, log_path, police, ckpt_dir=None, ckpt_every=100_000, best_path="robot_best",
+                 ckpt_branch=None):
         super().__init__()
+        self.ckpt_branch = ckpt_branch
         self.best_path, self.best = best_path, float("-inf")
         if ckpt_dir and os.path.exists(os.path.join(ckpt_dir, "best_score.txt")):    # resuming: remember the best so far
             self.best = float(open(os.path.join(ckpt_dir, "best_score.txt")).read())
@@ -92,6 +95,8 @@ class Progress(BaseCallback):
             if os.path.exists(tmp + part):
                 os.replace(tmp + part, os.path.join(self.ckpt_dir, "ckpt" + part))
         print(f"[checkpoint saved at {self.model.num_timesteps} moves]", flush=True)
+        if self.ckpt_branch:
+            git_ckpt.save(self.ckpt_dir, self.ckpt_branch)
 
     def _on_step(self):
         if self.num_timesteps >= self.next_check:
@@ -127,6 +132,8 @@ if __name__ == "__main__":
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--ckpt-dir", default=None)
     ap.add_argument("--ckpt-every", type=int, default=100_000)
+    ap.add_argument("--ckpt-github", action="store_true",
+                    help="also keep the save point on GitHub, in branch ckpt/<tag> (replaced at every save)")
     ap.add_argument("--from-brain", default=None,
                     help="Phase 3: start from an already-trained brain (its memory kept), e.g. robot_trust2_lax_s0.zip")
     args = ap.parse_args()
@@ -140,6 +147,9 @@ if __name__ == "__main__":
     log_path = f"progress_{tag}.csv"
     vec = make_vec_env(lambda: TrustEnv(police=args.police), n_envs=1, seed=args.seed)
 
+    ckpt_branch = f"ckpt/{tag}" if (args.ckpt_github and args.ckpt_dir) else None
+    if ckpt_branch and not os.path.exists(os.path.join(args.ckpt_dir, "ckpt_model.zip")):
+        git_ckpt.restore(args.ckpt_dir, ckpt_branch)       # resume on any machine / any Google account
     ckpt_model = os.path.join(args.ckpt_dir, "ckpt_model.zip") if args.ckpt_dir else None
     if ckpt_model and os.path.exists(ckpt_model):
         model = DQN.load(ckpt_model, env=vec)
@@ -174,7 +184,7 @@ if __name__ == "__main__":
         model.learn(total_timesteps=remaining, reset_num_timesteps=False,
                     callback=Progress(every=int(os.environ.get("EVAL_EVERY", 50_000)), log_path=log_path, police=args.police,
                                       ckpt_dir=args.ckpt_dir, ckpt_every=args.ckpt_every,
-                                      best_path=f"robot_{tag}_best"))
+                                      best_path=f"robot_{tag}_best", ckpt_branch=ckpt_branch))
     model.save(f"robot_{tag}")
     print("final:", evaluate(model, args.police, lives=100), flush=True)
     if os.path.exists(f"robot_{tag}_best.zip"):
