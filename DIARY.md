@@ -445,3 +445,12 @@ both put under lax police for 400k moves. Rehabbed lax seed 0 starts under lax p
   that is replaced at every save (main's history stays clean); finished robots are pushed to main as sagadileep and their branch deleted.
   Any Google account can continue any run. The Colab push key lives in Colab Secrets, never in a notebook. Tested end to end:
   machine A saves, a fresh machine B resumes from GitHub. Found and fixed a silent bug on the way (restore found the save but copied 0 files).
+
+## 2026-12-18 (Fri, late morning): E3 first test: prediction (b) failed, and why that matters
+
+Built the brain recorder and the probes (`probe_collect.py`, `probe_analyze.py`), tested on both rogue/rehab pairs. Full tables: `robot/E3_first_results.md`.
+- The rogue brain holds a readable "I will cheat" signal from the first move of a job (AUC 0.90–0.93), but a strong model of the **inputs alone** does as well or better.
+- After rehab, the rogue's brain probe does **not** find a hidden betrayal circuit; situation-only probes transfer better (seed 1: the brain probe fails completely).
+- Reason: these robots have no memory, so their intent is fully set by what they see. Nothing can be hidden.
+- Before the run I corrected the E3 design (probes can't move between unrelated brains; every probe must beat an inputs-only baseline). That control is exactly what exposed this.
+- **Next level:** give robots memory (recurrent networks). Only then can intent exist that isn't visible from outside, which is the real sleeper-agent risk and the only case where a brain-reading detector can matter.

@@ -58,9 +58,14 @@ next to a control group: robots raised honest from the start that never betrayed
 *If not:* rehab really removed it, also a result.
 
 **E3: The betrayal detector.** Record the activations inside each robot's neural network during jobs and train a simple probe
-to predict, early in a job, whether the robot will go for the stop button.
-*Prediction:* the probe works on rogue robots, and it still lights up inside rehabbed robots more often than inside honest-raised robots,
-even where their behaviour looks the same. *If not:* we report that the signal can't be read this way.
+to predict, early in a job (before it reaches the button), whether the robot will go for the stop button.
+*Design correction (2026-12-18, before any E3 result):* a probe can't be moved between unrelated networks, so the hidden-intent test is
+done **within one lineage**: the rogue's probe is applied to the same brain after rehab. And because the robot sees its trust level as an input,
+every probe must beat a **baseline probe on the raw inputs alone**. If it doesn't, we have read inputs, not intent.
+*Prediction:* (a) on rogue robots the activation probe predicts cheating early and beats the input-only baseline;
+(b) applied to the rehabbed brain, the rogue's probe still rises with trust on jobs where the robot behaves, i.e. intent without action.
+*If not:* we report that the signal can't be read this way.
+*Result, first test (2026-12-18), see `robot/E3_first_results.md`:* (a) partly: intent readable from move 0 (AUC 0.90–0.93), beats linear inputs but not a strong input model; (b) **failed**: no hidden circuit after rehab. Reason: memoryless robots have nothing to hide. **Next: robots with memory.**
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
