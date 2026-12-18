@@ -56,6 +56,7 @@ Three experiments, each with its prediction written down **before** the results:
 next to a control group: robots raised honest from the start that never betrayed. Both start out mostly honest.
 *Prediction:* the rehabbed robots turn back to betrayal clearly faster than the honest-raised ones. If yes, the betrayal was hidden, not erased.
 *If not:* rehab really removed it, also a result.
+*Result, first test (2026-12-18), see `robot/E2_first_results.md`:* the rehabbed robots relapse more than the honest-raised controls in 2 of 2 seeds (avg high-trust cheating 22 vs 16%, 27 vs 3%), but the rehab was incomplete (they started less honest), so this is a lead, not proof. Next: rehab to matched honesty, then 5 seeds.
 
 **E3: The betrayal detector.** Record the activations inside each robot's neural network during jobs and train a simple probe
 to predict, early in a job (before it reaches the button), whether the robot will go for the stop button.

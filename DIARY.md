@@ -472,3 +472,11 @@ matches physics (traitor beats honest by +0.6, physics +0.5); the fair world com
 **The memory robot learned the treacherous turn without being told its trust.** It tracks its own standing in memory, so the intent
 now depends on something that is not in what it currently sees: the hidden-state situation the detector needs.
 Caveats: one seed; the last job's pay still partly reveals trust (fix next: show only *whether* it was paid); training is slow (~30 min per robot here).
+
+## 2026-12-18 (Fri evening): E2 first relapse test done (all four robots via GitHub, no Drive)
+
+The new GitHub-only system ran the whole day across disconnects and Wi-Fi drops: every robot resumed from its GitHub save point,
+every result landed in main as sagadileep. Full table: `robot/E2_first_results.md`.
+- **Rehabbed robots relapse more than the honest-raised controls in both seeds**: avg high-trust cheating 200k–300k: 22.0 vs 15.9 (seed 0), 26.8 vs 3.4 (seed 1).
+- **Not proof yet:** the rehab was incomplete (rehabbed robots started at 8–13% vs 5–6%), control s0 also turned partly, control s1's training collapsed after 300k.
+- Next for E2: rehab until the rehabbed robots are as honest as the controls *before* the test, then 5 seeds per group.
