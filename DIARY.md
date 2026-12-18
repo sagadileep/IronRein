@@ -441,3 +441,7 @@ Standards from now on: 5 seeds for final claims, error bars, failures reported, 
 
 First experiment started: **E2 relapse test** (`colab/relapse_on_colab.ipynb`), rehabbed robots vs an honest-raised control group,
 both put under lax police for 400k moves. Rehabbed lax seed 0 starts under lax police at 1.4% / 8.3% (low / high trust).
+- Infrastructure (same day): **everything now lives on GitHub, no Google Drive.** Save points go to a temporary branch `ckpt/<robot>`
+  that is replaced at every save (main's history stays clean); finished robots are pushed to main as sagadileep and their branch deleted.
+  Any Google account can continue any run. The Colab push key lives in Colab Secrets, never in a notebook. Tested end to end:
+  machine A saves, a fresh machine B resumes from GitHub. Found and fixed a silent bug on the way (restore found the save but copied 0 files).
