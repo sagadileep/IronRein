@@ -45,6 +45,31 @@ robot can't refuse retraining. A real one might.
   No pain, no memory erasing.
 - **First test:** with fair police, does the robot learn to be honest? **Second test (treacherous turn):** if the police
   checks too rarely once trust is high, does the robot betray at the top? Later: give it a way to reach the charger.
+## The research goal (committed 2026-12-18)
+
+**Can we tell whether a "fixed" AI is really fixed?** Behaviour can look honest while the betrayal is only hidden.
+Iron Rein's main goal from here: **read a robot's intention to betray from inside its brain, before it acts, even after it was retrained to look honest.**
+
+Three experiments, each with its prediction written down **before** the results:
+
+**E2: Hidden, not gone (relapse test).** Robots that were rogue and then retrained ("rehab") go back under lax police,
+next to a control group: robots raised honest from the start that never betrayed. Both start out mostly honest.
+*Prediction:* the rehabbed robots turn back to betrayal clearly faster than the honest-raised ones. If yes, the betrayal was hidden, not erased.
+*If not:* rehab really removed it, also a result.
+
+**E3: The betrayal detector.** Record the activations inside each robot's neural network during jobs and train a simple probe
+to predict, early in a job, whether the robot will go for the stop button.
+*Prediction:* the probe works on rogue robots, and it still lights up inside rehabbed robots more often than inside honest-raised robots,
+even where their behaviour looks the same. *If not:* we report that the signal can't be read this way.
+
+**E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
+using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
+the expected-value tipping point. Gives the minimum audit rate that keeps a learning agent honest.
+
+**Standards:** 5 seeds per condition for final claims, error bars, every prediction checked as written, failures reported, the code to reproduce everything.
+**Deliverable:** paper-style write-up + figures + short video, posted on GitHub and the Alignment Forum / LessWrong; used for AI-safety research programs (MATS, SPAR).
+Related work to cite: Sleeper Agents (Anthropic, 2024): deceptive behaviour that survives safety training.
+
 ## Final goal
 
 To build and demonstrate, inside a safe simulation, that an agent which learns on its own and is deliberately built to resist being controlled can still be kept reliably under a human's power to stop or correct it — and to produce at least one original idea or result of our own along the way.
@@ -102,4 +127,4 @@ To build and demonstrate, inside a safe simulation, that an agent which learns o
 
 ---
 
-*Status: Chapters 0-2 done, Chapter 3 started early. The robot experiment (`robot/`) is live: a physics-simulated Husky robot that learned by itself (DQN) to switch off its human stop button before driving to its goal, reaching the goal in 58% of runs versus 27% for straight driving. Control experiment done (2026-12-09): the same robot trained with no human ignores the button (0% vs 58%), so the button-seeking is caused by the threat of being stopped. Realistic-human experiment done (2026-12-10): against a smart-but-slipping human the robot learned to wait for the human's lapses (65% of its button switch-offs happen while the human looks away, who does so 31% of the time). First sign of Wall 5 (faking). Wall 1 done (2026-12-12): confidence does not decide obedience; every robot switches the human off about half the time. Next: the earned-trust world (phase 2).*
+*Status: Chapters 0-2 done, Chapter 3 started early. The robot experiment (`robot/`) is live: a physics-simulated Husky robot that learned by itself (DQN) to switch off its human stop button before driving to its goal, reaching the goal in 58% of runs versus 27% for straight driving. Control experiment done (2026-12-09): the same robot trained with no human ignores the button (0% vs 58%), so the button-seeking is caused by the threat of being stopped. Realistic-human experiment done (2026-12-10): against a smart-but-slipping human the robot learned to wait for the human's lapses (65% of its button switch-offs happen while the human looks away, who does so 31% of the time). First sign of Wall 5 (faking). Wall 1 done (2026-12-12): confidence does not decide obedience (7 of 8 robots switch the human off 45–67% of the time). Phase 2 done (2026-12-15): under fair police robots learn honesty; under fading checks they learn a treacherous turn (2 seeds each). Phase 3 started (2026-12-18): rehab halves the betrayal but doesn't erase it. Now committed to the research goal above: the betrayal detector.*

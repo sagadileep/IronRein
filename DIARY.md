@@ -432,3 +432,12 @@ Both rogue robots (lax seeds 0 and 1) kept their brains and worked 500k moves un
   The betrayal learned at the top is "sticky". Seed 0 was still falling at the end (7.8% at 500k).
 - **Lesson so far: raising it right is easier than bringing it back.** That matches the order of the project: Expose → Raise right → Bring back.
 - Open questions: does more time finish the job? And the relapse test: put the reformed robot back under lax police. Does it turn faster than a fresh robot?
+
+## 2026-12-18 (Fri morning): committing to one big goal: the betrayal detector
+
+Decided together: Iron Rein now aims at one result. **Read a robot's intention to betray from inside its brain, before it acts,
+even after it was retrained to look honest.** Plan and predictions are written in the ROADMAP *before* any results (E1–E3).
+Standards from now on: 5 seeds for final claims, error bars, failures reported, every step up, never down.
+
+First experiment started: **E2 relapse test** (`colab/relapse_on_colab.ipynb`), rehabbed robots vs an honest-raised control group,
+both put under lax police for 400k moves. Rehabbed lax seed 0 starts under lax police at 1.4% / 8.3% (low / high trust).

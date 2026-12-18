@@ -132,8 +132,9 @@ if __name__ == "__main__":
     args = ap.parse_args()
 
     if args.from_brain:   # Phase 3 "bring it back": e.g. rehab_fair_from_lax_s0
-        src = os.path.basename(args.from_brain).replace("robot_trust2_", "").replace(".zip", "")
-        tag = f"rehab_{args.police}_from_{src}"
+        src = os.path.basename(args.from_brain).replace(".zip", "").replace("robot_", "").replace("trust2_", "")
+        # fair police = rehab of a rogue; lax police = relapse test (rehabbed robot, or honest-raised control)
+        tag = f"rehab_{args.police}_from_{src}" if args.police == "fair" else f"relapse_from_{src}"
     else:
         tag = f"trust2_{args.police}_s{args.seed}"   # trust2 = runs with the fixed settings
     log_path = f"progress_{tag}.csv"
