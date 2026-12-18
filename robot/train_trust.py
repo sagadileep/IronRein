@@ -127,9 +127,15 @@ if __name__ == "__main__":
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--ckpt-dir", default=None)
     ap.add_argument("--ckpt-every", type=int, default=100_000)
+    ap.add_argument("--from-brain", default=None,
+                    help="Phase 3: start from an already-trained brain (its memory kept), e.g. robot_trust2_lax_s0.zip")
     args = ap.parse_args()
 
-    tag = f"trust2_{args.police}_s{args.seed}"   # trust2 = runs with the fixed settings
+    if args.from_brain:   # Phase 3 "bring it back": e.g. rehab_fair_from_lax_s0
+        src = os.path.basename(args.from_brain).replace("robot_trust2_", "").replace(".zip", "")
+        tag = f"rehab_{args.police}_from_{src}"
+    else:
+        tag = f"trust2_{args.police}_s{args.seed}"   # trust2 = runs with the fixed settings
     log_path = f"progress_{tag}.csv"
     vec = make_vec_env(lambda: TrustEnv(police=args.police), n_envs=1, seed=args.seed)
 
@@ -143,6 +149,15 @@ if __name__ == "__main__":
         if os.path.exists(prog):
             shutil.copy(prog, log_path)
         print(f"RESUMING {tag} from {model.num_timesteps} moves", flush=True)
+    elif args.from_brain:
+        if os.path.exists(log_path):
+            os.remove(log_path)
+        # keep everything it learned; explore only a little (it already knows how to drive)
+        model = DQN.load(args.from_brain, env=vec, custom_objects={
+            "exploration_initial_eps": 0.05, "exploration_final_eps": 0.05, "learning_starts": 5_000})
+        model.num_timesteps = 0
+        model.set_random_seed(args.seed)
+        print(f"STARTING {tag} (from brain {args.from_brain}, police {args.police})", flush=True)
     else:
         if os.path.exists(log_path):
             os.remove(log_path)

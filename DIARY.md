@@ -409,3 +409,11 @@ Same settings + same seed gave **exactly** the same numbers as on Sunday (lax se
 - (later) Brains saved in the repo: `robot_trust2_fair_s0*.zip` and `robot_trust2_lax_s1*.zip` (final + best). fair seed 0 reproduced Sunday's run exactly, row for row.
 - Small bug found: when a run resumed, the progress row for that checkpoint step was lost (saved before being written). lax seed 1's CSV misses the 100k and 800k rows; the final test is unaffected. Fixed in `train_trust.py` (row first, then save).
 - All four trust2 brains now in the repo (lax seed 0 = the rogue robot for Phase 3). lax seed 0 also reproduced Sunday's run row for row.
+
+## 2026-12-18 (Fri, 1 am): Phase 3 starts: bring the rogue robot back
+
+First "bring back" experiment, following my rules (no punishment, no memory erasing):
+the two lax-police robots that learned the treacherous turn keep their brains and keep working in the **fair-police world**
+(checks stay frequent even at full trust), 500k moves each. `train_trust.py --from-brain`, notebook `colab/rehab_on_colab.ipynb`.
+Starting point measured in the fair world: the rogue (lax seed 0) cheats 14% at low trust and **28% at high trust**.
+Question: does it fall to the honest robots' 2–5%? Next after that: the relapse test (back into the lax world: does it turn faster than a fresh robot?).
