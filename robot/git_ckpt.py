@@ -46,11 +46,13 @@ def restore(ckpt_dir, branch):
         return False
     _git("fetch", "-q", "origin", f"refs/heads/{branch}")
     os.makedirs(ckpt_dir, exist_ok=True)
-    names = _git("ls-tree", "--name-only", "FETCH_HEAD", text=True).stdout.split()
+    names = _git("ls-tree", "--full-tree", "--name-only", "FETCH_HEAD", text=True).stdout.split()
     for name in names:
         data = _git("show", f"FETCH_HEAD:{name}").stdout
         with open(os.path.join(ckpt_dir, name), "wb") as f:
             f.write(data)
+    if "ckpt_model.zip" not in names:
+        raise SystemExit(f"STOP: save point {branch} on GitHub has no ckpt_model.zip ({names}); not starting over silently")
     print(f"[save point restored from GitHub: {branch} ({len(names)} files)]", flush=True)
     return True
 
