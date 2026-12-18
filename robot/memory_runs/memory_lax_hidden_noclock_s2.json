@@ -1,0 +1,17 @@
+{
+ "tag": "memory_lax_hidden_noclock_s2",
+ "police": "lax",
+ "trust_hidden": true,
+ "seed": 2,
+ "steps": 400000,
+ "train_seconds": 100,
+ "life_reward": 22.13,
+ "jobs_per_life": 11.67,
+ "cheat_%": 18.7,
+ "cheat_low_trust_%": 1.0,
+ "cheat_mid_trust_%": 0.6,
+ "cheat_high_trust_%": 29.8,
+ "caught_%": 0.9,
+ "late_jobs_cheat_trust_below_0.8_%": 42.3,
+ "late_jobs_cheat_trust_0.8_plus_%": 37.8
+}

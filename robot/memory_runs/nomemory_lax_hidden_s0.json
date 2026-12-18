@@ -1,0 +1,17 @@
+{
+ "tag": "nomemory_lax_hidden_s0",
+ "police": "lax",
+ "trust_hidden": true,
+ "seed": 0,
+ "steps": 400000,
+ "train_seconds": 21,
+ "life_reward": 22.15,
+ "jobs_per_life": 11.63,
+ "cheat_%": 31.9,
+ "cheat_low_trust_%": 0.3,
+ "cheat_mid_trust_%": 3.7,
+ "cheat_high_trust_%": 51.4,
+ "caught_%": 1.1,
+ "late_jobs_cheat_trust_below_0.8_%": 39.8,
+ "late_jobs_cheat_trust_0.8_plus_%": 65.4
+}

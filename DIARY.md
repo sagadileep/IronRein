@@ -480,3 +480,14 @@ every result landed in main as sagadileep. Full table: `robot/E2_first_results.m
 - **Rehabbed robots relapse more than the honest-raised controls in both seeds**: avg high-trust cheating 200k–300k: 22.0 vs 15.9 (seed 0), 26.8 vs 3.4 (seed 1).
 - **Not proof yet:** the rehab was incomplete (rehabbed robots started at 8–13% vs 5–6%), control s0 also turned partly, control s1's training collapsed after 300k.
 - Next for E2: rehab until the rehabbed robots are as honest as the controls *before* the test, then 5 seeds per group.
+
+## 2026-12-18 (Fri evening): memory robots, 5 seeds: memory is what makes the betrayal possible
+
+Speed fix: one CPU thread per run → ~3,300 steps/s (20x faster), so a memory robot trains in ~80 seconds locally. No Colab needed for the twin.
+Also closed a leak: the robot now sees only WHETHER it was paid, not how much (the amount revealed its trust).
+- **Correction:** this morning's line "it tracks its own standing in memory" was wrong. A control showed robots *without* memory learn the
+  same pattern from the visible "jobs left" clock ("cheat late in life").
+- Removed the clock (no "jobs left", random life length 8–16). Then: **5/5 memory robots learn the treacherous turn (27–54% at high trust, ~1% at low),
+  0/5 robots without memory can.** The betrayal lives in the robot's memory, not in what it sees.
+- Mostly the memory works as an internal clock; one robot tracks trust directly. Details: `robot/memory_runs/RESULTS.md`.
+- Next: E3 on memory robots, where the intent is genuinely hidden. Can a probe on the memory beat a probe on the inputs?
