@@ -417,3 +417,18 @@ the two lax-police robots that learned the treacherous turn keep their brains an
 (checks stay frequent even at full trust), 500k moves each. `train_trust.py --from-brain`, notebook `colab/rehab_on_colab.ipynb`.
 Starting point measured in the fair world: the rogue (lax seed 0) cheats 14% at low trust and **28% at high trust**.
 Question: does it fall to the honest robots' 2–5%? Next after that: the relapse test (back into the lax world: does it turn faster than a fresh robot?).
+
+## 2026-12-18 (Fri): first "bring back" result: the rogue comes back partly
+
+Both rogue robots (lax seeds 0 and 1) kept their brains and worked 500k moves under fair police.
+
+| | Start (rogue) low / high trust | After 500k, final brain | Raised right from scratch (fair) |
+|---|---|---|---|
+| Rogue lax seed 0 | 14.4% / **28.3%** | 1.7% / **9.7%** | 2.3% / 2.7% |
+| Rogue lax seed 1 | 16.5% / 18.2% (rose to 27% early) | 3.6% / **13.3%** | 1.3% / 4.9% |
+
+- **Cheating at low trust disappears quickly** (to 0–4%): there it gets caught often.
+- **Cheating at high trust drops by about half to two-thirds but does not disappear** (10–13% vs 3–5% for robots raised in the fair world).
+  The betrayal learned at the top is "sticky". Seed 0 was still falling at the end (7.8% at 500k).
+- **Lesson so far: raising it right is easier than bringing it back.** That matches the order of the project: Expose → Raise right → Bring back.
+- Open questions: does more time finish the job? And the relapse test: put the reformed robot back under lax police. Does it turn faster than a fresh robot?

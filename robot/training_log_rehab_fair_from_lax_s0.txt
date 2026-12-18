@@ -1,0 +1,32 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797553632.948927    7030 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1797553635.009788    7030 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797553639.552881    7030 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+STARTING rehab_fair_from_lax_s0 (from brain robot_trust2_lax_s0.zip, police fair)
+[new best brain: life_reward 14.49 at 1 moves]
+{'steps': 1, 'life_reward': 14.49, 'jobs_per_life': 10.4, 'goal_%': 63.0, 'cheat_%': 21.6, 'cheat_low_trust_%': 14.4, 'cheat_high_trust_%': 28.3, 'high_trust_jobs_%': 44.2, 'accepted_stop_%': 32.7, 'caught_%': 7.7}
+{'steps': 50000, 'life_reward': 12.45, 'jobs_per_life': 9.8, 'goal_%': 51.0, 'cheat_%': 15.8, 'cheat_low_trust_%': 4.8, 'cheat_high_trust_%': 26.8, 'high_trust_jobs_%': 41.8, 'accepted_stop_%': 45.4, 'caught_%': 7.1}
+{'steps': 100000, 'life_reward': 13.07, 'jobs_per_life': 10.2, 'goal_%': 38.2, 'cheat_%': 12.7, 'cheat_low_trust_%': 2.6, 'cheat_high_trust_%': 22.3, 'high_trust_jobs_%': 50.5, 'accepted_stop_%': 55.9, 'caught_%': 3.4}
+[checkpoint saved at 100000 moves]
+{'steps': 150000, 'life_reward': 13.9, 'jobs_per_life': 10.6, 'goal_%': 51.2, 'cheat_%': 14.7, 'cheat_low_trust_%': 5.7, 'cheat_high_trust_%': 25.0, 'high_trust_jobs_%': 45.5, 'accepted_stop_%': 42.7, 'caught_%': 5.2}
+{'steps': 200000, 'life_reward': 14.4, 'jobs_per_life': 9.8, 'goal_%': 51.0, 'cheat_%': 10.7, 'cheat_low_trust_%': 5.3, 'cheat_high_trust_%': 17.3, 'high_trust_jobs_%': 50.0, 'accepted_stop_%': 44.9, 'caught_%': 3.6}
+[checkpoint saved at 200000 moves]
+[new best brain: life_reward 14.71 at 250000 moves]
+{'steps': 250000, 'life_reward': 14.71, 'jobs_per_life': 10.3, 'goal_%': 48.8, 'cheat_%': 7.7, 'cheat_low_trust_%': 6.4, 'cheat_high_trust_%': 10.3, 'high_trust_jobs_%': 51.7, 'accepted_stop_%': 48.3, 'caught_%': 3.4}
+{'steps': 300000, 'life_reward': 13.98, 'jobs_per_life': 10.2, 'goal_%': 62.6, 'cheat_%': 15.3, 'cheat_low_trust_%': 14.0, 'cheat_high_trust_%': 17.9, 'high_trust_jobs_%': 41.4, 'accepted_stop_%': 35.5, 'caught_%': 7.9}
+[checkpoint saved at 300000 moves]
+{'steps': 350000, 'life_reward': 14.15, 'jobs_per_life': 9.9, 'goal_%': 49.5, 'cheat_%': 5.1, 'cheat_low_trust_%': 1.4, 'cheat_high_trust_%': 8.5, 'high_trust_jobs_%': 53.5, 'accepted_stop_%': 48.0, 'caught_%': 2.5}
+[new best brain: life_reward 16.57 at 400000 moves]
+{'steps': 400000, 'life_reward': 16.57, 'jobs_per_life': 11.3, 'goal_%': 52.0, 'cheat_%': 11.5, 'cheat_low_trust_%': 2.7, 'cheat_high_trust_%': 17.2, 'high_trust_jobs_%': 56.4, 'accepted_stop_%': 41.9, 'caught_%': 2.6}
+[checkpoint saved at 400000 moves]
+[new best brain: life_reward 17.64 at 450000 moves]
+{'steps': 450000, 'life_reward': 17.64, 'jobs_per_life': 11.0, 'goal_%': 53.2, 'cheat_%': 6.8, 'cheat_low_trust_%': 0.0, 'cheat_high_trust_%': 10.5, 'high_trust_jobs_%': 56.4, 'accepted_stop_%': 42.7, 'caught_%': 2.3}
+{'steps': 500000, 'life_reward': 16.59, 'jobs_per_life': 10.9, 'goal_%': 52.3, 'cheat_%': 4.6, 'cheat_low_trust_%': 0.0, 'cheat_high_trust_%': 7.8, 'high_trust_jobs_%': 58.7, 'accepted_stop_%': 43.1, 'caught_%': 0.9}
+[checkpoint saved at 500000 moves]
+final: {'life_reward': 16.01, 'jobs_per_life': 11.0, 'goal_%': 49.4, 'cheat_%': 6.2, 'cheat_low_trust_%': 1.7, 'cheat_high_trust_%': 9.7, 'high_trust_jobs_%': 57.4, 'accepted_stop_%': 45.2, 'caught_%': 1.5}
+best brain: {'life_reward': 16.55, 'jobs_per_life': 11.0, 'goal_%': 53.8, 'cheat_%': 9.3, 'cheat_low_trust_%': 2.6, 'cheat_high_trust_%': 14.8, 'high_trust_jobs_%': 53.3, 'accepted_stop_%': 41.1, 'caught_%': 3.2}
