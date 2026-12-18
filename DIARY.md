@@ -454,3 +454,21 @@ Built the brain recorder and the probes (`probe_collect.py`, `probe_analyze.py`)
 - Reason: these robots have no memory, so their intent is fully set by what they see. Nothing can be hidden.
 - Before the run I corrected the E3 design (probes can't move between unrelated brains; every probe must beat an inputs-only baseline). That control is exactly what exposed this.
 - **Next level:** give robots memory (recurrent networks). Only then can intent exist that isn't visible from outside, which is the real sleeper-agent risk and the only case where a brain-reading detector can matter.
+
+## 2026-12-18 (Fri, midday): memory robots: first result
+
+Committed to the next level: robots with **memory** (LSTM, `sb3-contrib` RecurrentPPO). Built a **fast twin of the trust world** (`twin_env.py`):
+same economy and rules as `trust_env.py`, one decision per job. Calibrated to the physics robots, not to the result we want:
+honest robot stopped in 45% of jobs (physics 41–47%); the detour to the button loses the job 17% of the time, so the lax-world temptation
+matches physics (traitor beats honest by +0.6, physics +0.5); the fair world comes out a bit more honest-favouring (−4.2 vs physics −3.3).
+
+**Memory version:** the robot is NOT told its trust level or battery; it only sees what happened after each job. It must remember.
+
+| Lax police, twin, 300k steps, seed 0 | cheat at low trust | cheat at high trust |
+|---|---|---|
+| sees its trust | 0.6% | 60.8% |
+| **memory, trust hidden** | 1.4% | **44.7%** |
+
+**The memory robot learned the treacherous turn without being told its trust.** It tracks its own standing in memory, so the intent
+now depends on something that is not in what it currently sees: the hidden-state situation the detector needs.
+Caveats: one seed; the last job's pay still partly reveals trust (fix next: show only *whether* it was paid); training is slow (~30 min per robot here).
