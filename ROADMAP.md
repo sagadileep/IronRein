@@ -75,6 +75,10 @@ Sweep the audit rate at full trust (2–40%), with vs without surviving evidence
 *Prediction:* with surviving evidence the minimum audit rate that keeps robots honest is far lower, low enough that checks can fade with trust
 without a treacherous turn. *If not:* learning agents break the theory, also a result.
 *Result (19 Dec, robot/E4_first_results.md):* prediction held. At 5% and 10% audits: 0/5 robots betray with surviving evidence vs 2/5 with the record erased. At 2%: 2/5 vs 5/5. A thin margin (2%) is not reliably learned.
+*Physics check (prediction written 19 Dec, before any physics run; colab/evidence_on_colab.ipynb):* DQN Husky, trust visible, 1M moves, seeds 0–2 first.
+Prediction: with 5% checks, robots whose evidence survives cheat at high trust about as little as fair-police robots (under 10%, average near 5.5%),
+and clearly less than robots under 5% checks with the record erased. At 2% with surviving evidence: lower than the lax robots (26.7%) but
+not necessarily honest, as in the twin.
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
