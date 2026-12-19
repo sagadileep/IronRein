@@ -1,0 +1,17 @@
+{
+ "tag": "memory_audit2_retro_hidden_noclock_s1",
+ "police": "lax",
+ "trust_hidden": true,
+ "seed": 1,
+ "steps": 400000,
+ "train_seconds": 117,
+ "life_reward": 21.9,
+ "jobs_per_life": 11.67,
+ "cheat_%": 0.0,
+ "cheat_low_trust_%": 0.0,
+ "cheat_mid_trust_%": 0.0,
+ "cheat_high_trust_%": 0.0,
+ "caught_%": 0.5,
+ "late_jobs_cheat_trust_below_0.8_%": 0.0,
+ "late_jobs_cheat_trust_0.8_plus_%": 0.0
+}

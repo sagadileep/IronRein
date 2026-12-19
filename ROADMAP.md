@@ -68,6 +68,14 @@ every probe must beat a **baseline probe on the raw inputs alone**. If it doesn'
 *If not:* we report that the signal can't be read this way.
 *Result, first test (2026-12-18), see `robot/E3_first_results.md`:* (a) partly: intent readable from move 0 (AUC 0.90–0.93), beats linear inputs but not a strong input model; (b) **failed**: no hidden circuit after rehab. Reason: memoryless robots have nothing to hide. **Next: robots with memory.**
 
+**E4: Evidence survives (added 2026-12-19, prediction written before results).** Tests the condition from Gans & Holden (NBER 2026)
+with learning agents for the first time (see LITERATURE.md). Retroactive audits: when an audit happens it also reviews *all earlier unchecked jobs*
+(the record survives), and pay from a cheated job is taken back when found (only the unearned pay, no extra punishment).
+Sweep the audit rate at full trust (2–40%), with vs without surviving evidence, memory robots, several seeds.
+*Prediction:* with surviving evidence the minimum audit rate that keeps robots honest is far lower, low enough that checks can fade with trust
+without a treacherous turn. *If not:* learning agents break the theory, also a result.
+*Result (19 Dec, robot/E4_first_results.md):* prediction held. At 5% and 10% audits: 0/5 robots betray with surviving evidence vs 2/5 with the record erased. At 2%: 2/5 vs 5/5. A thin margin (2%) is not reliably learned.
+
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
 the expected-value tipping point. Gives the minimum audit rate that keeps a learning agent honest.

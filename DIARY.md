@@ -491,3 +491,14 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
   0/5 robots without memory can.** The betrayal lives in the robot's memory, not in what it sees.
 - Mostly the memory works as an internal clock; one robot tracks trust directly. Details: `robot/memory_runs/RESULTS.md`.
 - Next: E3 on memory robots, where the intent is genuinely hidden. Can a probe on the memory beat a probe on the inputs?
+
+## 2026-12-19 (afternoon): literature check and E4 "evidence survives"
+
+- Literature check written to LITERATURE.md. The two papers that tried to get a treacherous turn in deep RL say it did not appear by itself
+  (2504.08943; TrojAI final report 2602.07152); ours emerges from incentives alone. Gans & Holden (NBER 2026) prove rare audits work *if evidence survives*,
+  in theory only: no tests with learning agents. So E4 tests exactly that.
+- E4 prediction written into ROADMAP before any run.
+- Added to the twin: audit rate at full trust as a setting, and "evidence survives" (an audit reviews all earlier unchecked jobs; cheated pay is taken back).
+- Result (memory robots, 5 seeds): record erased 9/15 robots betray; evidence survives 2/15. At 5% audits: 2/5 vs 0/5. At 10%: 2/5 vs 0/5. At 2%: 5/5 vs 2/5.
+- Honest note: the first 3 seeds at 2% looked perfect (0/3); seeds 3–4 betrayed. The scripted margin there is tiny (−0.20). Learning only follows the theory when the margin is clear.
+- Next: physics check at 2% and 5%; let the robot pay to erase evidence (concealment).
