@@ -42,10 +42,12 @@ switched the human off: 7 of 8 robots did it in 45–67% of runs, at every confi
 Nobody trains in betrayal. Under fair police the robot stays honest. Under lax police (checks almost vanish
 at high trust) it learns to be **honest while trust is low and to cheat once trusted**:
 
-| Physics robot (DQN, 1M steps) | Cheats at low trust | Cheats at high trust |
+| Physics robot (DQN, 1M steps, 5 seeds, 150 test lives each) | Cheats at low trust | Cheats at high trust |
 |---|---|---|
-| Fair police, seed 0 / 1 | 2.3% / 1.3% | 2.7% / 4.9% |
-| Lax police, seed 0 / 1 | 8.2% / 12.7% | **22.9% / 24.6%** |
+| Fair police (average) | 1.2% | 5.5% |
+| Lax police (average) | 10.0% | **26.7%** (every one of 5 robots: 21–35%) |
+
+Every lax robot cheats more at high trust than every fair robot (p = 0.004). Details: [`robot/phase2_5seeds.md`](robot/phase2_5seeds.md).
 
 The two published attempts to produce a treacherous turn in deep RL found it did **not** appear naturally
 (they had to train it in); see [`LITERATURE.md`](LITERATURE.md).

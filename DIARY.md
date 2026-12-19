@@ -502,3 +502,11 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Result (memory robots, 5 seeds): record erased 9/15 robots betray; evidence survives 2/15. At 5% audits: 2/5 vs 0/5. At 10%: 2/5 vs 0/5. At 2%: 5/5 vs 2/5.
 - Honest note: the first 3 seeds at 2% looked perfect (0/3); seeds 3–4 betrayed. The scripted margin there is tiny (−0.20). Learning only follows the theory when the margin is clear.
 - Next: physics check at 2% and 5%; let the robot pay to erase evidence (concealment).
+
+## 2026-12-19 (evening): 5 seeds of the earned-trust world (physics)
+
+- Colab finished seeds 2–4 for fair and lax police (both accounts, GitHub-only save points worked, no data lost).
+- Training logs test on only 20 lives, so all 10 final brains were re-tested on 150 lives each (eval_big.py).
+- Result: high-trust cheating lax 20.9–35.0% (mean 26.7) vs fair 2.0–9.4% (mean 5.5). Treacherous turn in 5/5 lax robots; p = 0.004.
+- Honest notes: fair robots are not perfectly honest at high trust (s1, s3 at 8–9%); lax robots also cheat more at low trust (~10%).
+- Wall 1 / Phase 2 is now a 5-seed result, not a 2-seed one.
