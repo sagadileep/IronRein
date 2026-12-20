@@ -522,3 +522,11 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Lesson: surviving evidence needs a check after the last job too (an exit audit, like reviewing an employee's work when they leave),
   or the AI must not know when its deployment ends.
 - Added the exit audit to the physics world (police audit5_retro_exit) and twin (--exit-audit). New prediction written before running.
+
+### 2026-12-20 (late morning): seed 1 recovered, correction
+
+- My GitHub checks had only been fetching `main`, so I missed the save-point branches (this is also why lax s4 looked missing on 19 Dec). Fixed: now fetching all branches.
+- Seed 1 of both groups had reached 1M moves (06:05/06:10); Colab died before the final push. Brains recovered from the 1M save points and pushed.
+- Seed 1: record erased 34.7% high-trust cheating (16.4% in jobs 1–8, 49.3% in the last 4); evidence survives 21.1% (16.0 / 25.2).
+- **Correction to this morning:** the erased robot is not always flat: s1 also cheats much more at the end. The end-of-life rise is a general endgame,
+  not caused by surviving evidence alone. Surviving evidence helps only a little on the physics robot so far. See robot/E4_physics_results.md.

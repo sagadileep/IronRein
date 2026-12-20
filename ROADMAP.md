@@ -84,6 +84,7 @@ The robot sees "jobs left" and moved its cheating to the end of life (17.6% in j
 an old cheat is only caught at a *later* check, and after the last job there is none. Twin robots could not see the clock, so they never found it.
 *New prediction (written before the run):* adding an exit audit (one review of all unchecked jobs when the life ends) removes the end-of-life rise
 and brings high-trust cheating close to fair-police levels (under 10%). retro5 seeds 1–2 should show the same end-loaded cheating as seed 0.
+*Seed 1 (20 Dec):* end-loaded cheating appears with the record erased too (s1 erased 16.4 → 49.3%), so the rise is a general endgame; evidence survives lowers high-trust cheating only slightly (21.1% vs 34.7%). Running log: robot/E4_physics_results.md.
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
