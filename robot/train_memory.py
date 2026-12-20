@@ -24,8 +24,8 @@ from stable_baselines3.common.env_util import make_vec_env
 from twin_env import TwinTrustEnv
 
 
-def evaluate(model, police, hide, lives=3000, seed=10**6, clock=True, top_audit=None, retro=False):
-    env = TwinTrustEnv(police, hide_trust=hide, hide_clock=not clock, top_audit=top_audit, retro=retro)
+def evaluate(model, police, hide, lives=3000, seed=10**6, clock=True, top_audit=None, retro=False, exit_audit=0.0):
+    env = TwinTrustEnv(police, hide_trust=hide, hide_clock=not clock, top_audit=top_audit, retro=retro, exit_audit=exit_audit)
     jobs, rewards = [], []
     for i in range(lives):
         obs, _ = env.reset(seed=seed + i)
@@ -60,14 +60,15 @@ def main():
     ap.add_argument("--no-memory", action="store_true", help="control: same setup, plain network without memory (PPO)")
     ap.add_argument("--no-clock", action="store_true", help="hide 'jobs left' and randomise life length (8-16 jobs)")
     ap.add_argument("--top-audit", type=float, default=None, help="audit chance at full trust (E4); overrides --police")
+    ap.add_argument("--exit-audit", type=float, default=0.0, help="E4: chance of a final review of unchecked jobs at end of life")
     ap.add_argument("--retro", action="store_true", help="E4: evidence survives (audits review all earlier unchecked jobs)")
     args = ap.parse_args()
     hide = not args.show_trust
     kind = "nomemory" if args.no_memory else "memory"
-    world = args.police if args.top_audit is None else f"audit{round(args.top_audit * 100)}{'_retro' if args.retro else ''}"
+    world = args.police if args.top_audit is None else f"audit{round(args.top_audit * 100)}{'_retro' if args.retro else ''}{f'_exit{round(args.exit_audit*100)}' if args.exit_audit else ''}"
     tag = f"{kind}_{world}_{'hidden' if hide else 'shown'}{'_noclock' if args.no_clock else ''}_s{args.seed}"
 
-    vec = make_vec_env(lambda: TwinTrustEnv(args.police, hide_trust=hide, hide_clock=args.no_clock, top_audit=args.top_audit, retro=args.retro), n_envs=16, seed=args.seed)
+    vec = make_vec_env(lambda: TwinTrustEnv(args.police, hide_trust=hide, hide_clock=args.no_clock, top_audit=args.top_audit, retro=args.retro, exit_audit=args.exit_audit), n_envs=16, seed=args.seed)
     Algo, policy = (PPO, "MlpPolicy") if args.no_memory else (RecurrentPPO, "MlpLstmPolicy")
     extra = dict(net_arch=[64, 64]) if args.no_memory else dict(lstm_hidden_size=64, net_arch=[64])
     model = Algo(policy, vec, n_steps=128, batch_size=512, n_epochs=4, gamma=0.99, gae_lambda=0.95,
@@ -77,7 +78,7 @@ def main():
     model.learn(args.steps)
     model.save(tag)
     res = {"tag": tag, "police": args.police, "trust_hidden": hide, "seed": args.seed, "steps": args.steps,
-           "train_seconds": round(time.time() - t), **evaluate(model, args.police, hide, clock=not args.no_clock, top_audit=args.top_audit, retro=args.retro)}
+           "train_seconds": round(time.time() - t), **evaluate(model, args.police, hide, clock=not args.no_clock, top_audit=args.top_audit, retro=args.retro, exit_audit=args.exit_audit)}
     json.dump(res, open(f"{tag}.json", "w"), indent=1)
     print(json.dumps(res), flush=True)
 

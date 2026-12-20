@@ -510,3 +510,15 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Result: high-trust cheating lax 20.9–35.0% (mean 26.7) vs fair 2.0–9.4% (mean 5.5). Treacherous turn in 5/5 lax robots; p = 0.004.
 - Honest notes: fair robots are not perfectly honest at high trust (s1, s3 at 8–9%); lax robots also cheat more at low trust (~10%).
 - Wall 1 / Phase 2 is now a 5-seed result, not a 2-seed one.
+
+## 2026-12-20: first physics E4 result: the end-of-life loophole
+
+- Colab: seed 0 of retro5 and erased5 finished (02:16); both sessions stopped before seed 1.
+- 5% checks, record erased: 31.7% cheating at high trust. 5% checks, evidence survives: 28.5%. The twin's prediction did not hold.
+- Why (100 lives, cheat_by_job.py): the evidence-survives robot cheats 17.6% in jobs 1–8 but 36.9% in its last 4 jobs; the erased robot is flat (~29%).
+  It can see "jobs left". A cheat is only found at a *later* check, and after the last job no check comes. It learned the endgame.
+- Twin with a visible clock: robots stay honest; scripted "cheat only in the last job" gains just +0.06 there (and −0.04 with a 5% exit audit),
+  so the twin under-states the endgame gain; the physics robot shows it clearly.
+- Lesson: surviving evidence needs a check after the last job too (an exit audit, like reviewing an employee's work when they leave),
+  or the AI must not know when its deployment ends.
+- Added the exit audit to the physics world (police audit5_retro_exit) and twin (--exit-audit). New prediction written before running.

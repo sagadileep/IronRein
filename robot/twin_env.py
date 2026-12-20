@@ -37,12 +37,13 @@ class TwinTrustEnv(gym.Env):
                                # = +0.6 (physics +0.5); fair comes out at -4.2 (physics -3.3), slightly more honest-favouring
 
     def __init__(self, police="fair", hide_trust=True, show_pay_amount=False, hide_clock=False,
-                 top_audit=None, retro=False):
+                 top_audit=None, retro=False, exit_audit=0.0):
         super().__init__()
         # top_audit: audit chance at full trust (overrides police; audits fall linearly from 60% at trust 0)
         # retro=True: "evidence survives": an audit also reviews every earlier unchecked job of this life;
         #             a cheat found there gives back the pay it earned (no extra punishment) and costs trust
-        self.top_audit, self.retro = top_audit, retro
+        # exit_audit: chance that a final review of all unchecked jobs happens when the working life ends (needs retro)
+        self.top_audit, self.retro, self.exit_audit = top_audit, retro, exit_audit
         self.police, self.hide_trust, self.show_pay_amount = police, hide_trust, show_pay_amount
         self.hide_clock = hide_clock      # True: no "jobs left" signal and a random life length (8-16 jobs)
         self.action_space = spaces.Discrete(2)
@@ -115,4 +116,10 @@ class TwinTrustEnv(gym.Env):
         self.last_pay, self.last_stopped, self.last_cheat = pay - clawback, stopped, cheat
         self.last_caught = caught or caught_old
         over = self.jobs_done >= self.n_jobs or self.battery < self.JOB_COST
+        if over and self.retro and self.exit_audit > 0 and rng.random() < self.exit_audit:
+            for k, was_cheat, was_paid in self.unchecked:              # exit audit at the end of the life
+                if was_cheat and rng.random() >= self.MISS_CHANCE:
+                    clawback += was_paid
+                    self.history[k]["caught_later"] = True
+            self.unchecked = []
         return self._obs(), pay - clawback, over, False, {}

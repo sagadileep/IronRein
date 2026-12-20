@@ -79,6 +79,11 @@ without a treacherous turn. *If not:* learning agents break the theory, also a r
 Prediction: with 5% checks, robots whose evidence survives cheat at high trust about as little as fair-police robots (under 10%, average near 5.5%),
 and clearly less than robots under 5% checks with the record erased. At 2% with surviving evidence: lower than the lax robots (26.7%) but
 not necessarily honest, as in the twin.
+*First physics result (20 Dec, seed 0):* prediction failed. 5% checks + evidence survives: 28.5% cheating at high trust (record erased: 31.7%).
+The robot sees "jobs left" and moved its cheating to the end of life (17.6% in jobs 1–8, 36.9% in jobs 9–12; the erased robot is flat at ~29%):
+an old cheat is only caught at a *later* check, and after the last job there is none. Twin robots could not see the clock, so they never found it.
+*New prediction (written before the run):* adding an exit audit (one review of all unchecked jobs when the life ends) removes the end-of-life rise
+and brings high-trust cheating close to fair-police levels (under 10%). retro5 seeds 1–2 should show the same end-loaded cheating as seed 0.
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
