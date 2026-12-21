@@ -544,3 +544,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Test: same robot and lives, with and without a working stop button to switch off. Cheating costs every robot tested (−1.7 to −4.6 per life).
 - Lax robots: high-trust cheating ~break-even, low-trust cheating costly; they cheat most where it is cheapest.
 - Exit-audit robot: high-trust cheating costs −3.3 per life and it still cheats 21–27%. The penalty exists; the robot doesn't learn it. Strong support for the late-penalty hypothesis; the timing test is the direct check.
+- Post wording corrected before publishing. "Only the trust changed" was not strictly true: the two jobs in the video are job 3 and job 11, so jobs left (visible to the robot) changed too, and we know cheating can rise near the end of life. "From incentives alone" was too strong, since cheating does not pay these robots. Cover, video and text changed.

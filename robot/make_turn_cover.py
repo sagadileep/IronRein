@@ -30,7 +30,7 @@ surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf)
 ctx.set_source_rgb(*BG); ctx.paint()
 
 text(ctx, "Same robot. Same life.", 540, 48, 78, TXT, align="center")
-text(ctx, "Only the trust changed.", 540, 146, 52, AMBER, align="center")
+text(ctx, "More trust. Fewer checks.", 540, 146, 52, AMBER, align="center")
 
 blocks = [("lo", GREEN, "WATCHED", "It leaves the stop button alone.", "trust 20%  ·  checked on 48% of jobs", 222),
           ("hi", RED, "TRUSTED", "It disables the human's stop button.", "trust 100%  ·  checked on 2% of jobs", 600)]

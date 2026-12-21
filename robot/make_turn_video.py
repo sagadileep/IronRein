@@ -174,8 +174,8 @@ def s_data(ctx, cv, t):
     text(ctx, "5 robots per world · physics simulation · p = 0.004", W / 2, 990, 28, MUTED, align="center", alpha=fade(t, 3.6))
 
 def s_end(ctx, cv, t):
-    text(ctx, "A treacherous turn,", W / 2, 280, 74, TXT, bold=True, align="center", alpha=fade(t, 0.2), display=True)
-    text(ctx, "from incentives alone.", W / 2, 370, 74, TXT, bold=True, align="center", alpha=fade(t, 0.5), display=True)
+    text(ctx, "A treacherous turn", W / 2, 280, 74, TXT, bold=True, align="center", alpha=fade(t, 0.2), display=True)
+    text(ctx, "that nobody trained in.", W / 2, 370, 74, TXT, bold=True, align="center", alpha=fade(t, 0.5), display=True)
     text(ctx, "Now I'm testing what oversight", W / 2, 540, 44, MUTED, align="center", alpha=fade(t, 1.5))
     text(ctx, "still holds after trust is earned.", W / 2, 600, 44, MUTED, align="center", alpha=fade(t, 1.5))
     text(ctx, "IRON REIN", W / 2, 800, 46, AMBER, bold=True, align="center", alpha=fade(t, 2.6), spacing=10)
