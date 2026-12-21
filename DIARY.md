@@ -530,3 +530,10 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Seed 1: record erased 34.7% high-trust cheating (16.4% in jobs 1–8, 49.3% in the last 4); evidence survives 21.1% (16.0 / 25.2).
 - **Correction to this morning:** the erased robot is not always flat: s1 also cheats much more at the end. The end-of-life rise is a general endgame,
   not caused by surviving evidence alone. Surviving evidence helps only a little on the physics robot so far. See robot/E4_physics_results.md.
+
+## 2026-12-21: exit audit does not fix it
+
+- New on GitHub: evidence survives s2 (pushed 20 Dec 15:05), exit audit s0 (15:03); exit audit s1 recovered from its 1M save point (Colab died before pushing).
+- 100-life tests: evidence survives s2 18.2%; exit audit s0 21.5%, s1 27.2% high-trust cheating. Prediction (<10%) failed.
+- Clawbacks happen (~50 per 100 lives) and the horizon is long enough (clawback 6 jobs later still weighs 0.58), yet the robots keep cheating.
+- Hypothesis: late penalties are a weak learning signal for DQN. Next test: the same penalty, applied immediately.

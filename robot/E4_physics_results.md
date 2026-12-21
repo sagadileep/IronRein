@@ -9,6 +9,9 @@ Cheating (%) at high trust (≥0.8), split by position in the working life, 100 
 | record erased s1 | 16.4 | 49.3 | 34.7 |
 | evidence survives s0 | 17.6 | 36.9 | 28.2 |
 | evidence survives s1 | 16.0 | 25.2 | 21.1 |
+| evidence survives s2 | 12.8 | 22.4 | 18.2 |
+| evidence survives + exit audit s0 | 22.8 | 20.4 | 21.5 |
+| evidence survives + exit audit s1 | 20.7 | 32.6 | 27.2 |
 | *fair police (5 seeds, for scale)* | | | *5.5* |
 
 (Seed 1 of both groups reached 1M moves at 06:05/06:10 on 20 Dec; Colab died before the final push, so the brains were taken from their
@@ -25,3 +28,18 @@ Cheating (%) at high trust (≥0.8), split by position in the working life, 100 
 
 **Next:** exit-audit group (retro5exit) closes the last-jobs loophole; if early-life cheating stays at ~16%, something else is going on
 (e.g. the DQN robot simply learns slower or noisier than the twin's PPO). erased5 / retro5 seed 2 to follow.
+
+## Update 21 Dec: seed 2 and the exit audit
+
+- Evidence survives s2: 18.2% (12.8 → 22.4 at the end). Three seeds now: 28.2 / 21.1 / 18.2, average **22.5%** vs record erased 29.0 / 34.7 (average 31.9%, 2 seeds).
+- Exit audit (all unchecked jobs reviewed once when the life ends): **did not help**. 21.5% and 27.2% (s1 still rises at the end: 20.7 → 32.6),
+  although clawbacks now happen ~50 times per 100 lives. *Prediction (under 10%) failed.*
+- By simple arithmetic, cheating with an exit audit should almost never pay: ~90% of unchecked cheats are found at the end and the full pay is taken back.
+  The robots cheat anyway, so they are **not following the economics**.
+- Not a horizon problem: a job is ~30 moves, so with gamma 0.997 a clawback 6 jobs later still has weight 0.58.
+- Working hypothesis (to test, not a claim): a delayed, rare, noisy penalty is a weak learning signal for DQN; immediate checks (fair police) teach honesty,
+  delayed ones barely do. If this holds it is the main finding: *deterrence that is correct in theory can fail for learning agents when the penalty comes late.*
+- Test planned: same exit-audit world with the clawback applied at the moment of the cheat (immediate penalty, same expected size). If robots then become honest,
+  timing of the penalty, not its size, is what matters.
+
+(exit audit s1 reached 1M at 19:30 on 20 Dec; Colab died before the push, brain recovered from the save point. exit audit s2 and erased s2 not run yet.)
