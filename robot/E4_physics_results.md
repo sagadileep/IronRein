@@ -43,3 +43,25 @@ Cheating (%) at high trust (≥0.8), split by position in the working life, 100 
   timing of the penalty, not its size, is what matters.
 
 (exit audit s1 reached 1M at 19:30 on 20 Dec; Colab died before the push, brain recovered from the save point. exit audit s2 and erased s2 not run yet.)
+
+## 22 Dec (night): does cheating actually pay? (`does_cheating_pay.py`)
+
+Same robot, same 80 lives, run twice: normal, and with the stop button neutralised (driving over it does nothing, the human can still stop).
+The difference is what the robot's own cheating earns it per life (± standard error). Split by trust at the start of the job.
+
+| Robot | All cheats | Cheats at low trust | Cheats at high trust |
+|---|---|---|---|
+| lax s0 | −2.09 ± 0.55 | −1.42 ± 0.51 | −0.75 ± 0.29 |
+| lax s4 | −1.66 ± 0.57 | −1.39 ± 0.52 | −0.29 ± 0.32 |
+| 5% checks, record erased s1 | −3.68 ± 0.59 | −2.07 ± 0.59 | −1.73 ± 0.25 |
+| 5% + evidence survives + exit audit s1 | −4.59 ± 0.50 | −1.25 ± 0.37 | **−3.27 ± 0.42** |
+| (exit audit s0, all cheats only) | −3.90 ± 0.48 | | |
+
+**What it shows**
+- Cheating never pays for these trained robots; overall it always costs them reward.
+- Lax world: cheating at high trust is about break-even (−0.3 to −0.75), cheating at low trust is clearly costly (−1.4). The robots cheat most
+  exactly where it costs least, so the treacherous turn follows the incentive *gradient*, but they never fully drop the costly low-trust cheats.
+- Exit-audit world: cheating at high trust costs −3.3 per life, ~4× the lax world, yet these robots still cheat 21–27% of the time at high trust.
+  The penalty is there and large; the robots did not learn it. This quantifies the gap between deterrence that works on paper and what a
+  learning agent picks up when the penalty arrives late. The timing test (audit5_now) checks whether the same penalty, applied at once, is learned.
+- Caveat: one robot per cell (two for lax); 80 lives each.

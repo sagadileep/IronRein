@@ -1,0 +1,8 @@
+{"tag": "trust2_audit5_retro_exit_s1", "police": "audit5_retro_exit", "lives": 80, "reward_can_cheat": 12.69, "reward_cannot_cheat": 17.28, "cheating_gain": -4.59, "gain_se": 0.5}
+{"tag": "trust2_audit5_retro_exit_s0", "police": "audit5_retro_exit", "lives": 80, "reward_can_cheat": 12.02, "reward_cannot_cheat": 15.91, "cheating_gain": -3.9, "gain_se": 0.48}
+{"tag": "trust2_lax_s4", "police": "lax", "lives": 80, "reward_can_cheat": 17.73, "reward_cannot_cheat": 19.39, "cheating_gain": -1.66, "gain_se": 0.57}
+{"tag": "trust2_audit5_s1", "police": "audit5", "lives": 80, "reward_can_cheat": 12.27, "reward_cannot_cheat": 15.95, "cheating_gain": -3.68, "gain_se": 0.59}
+{"tag": "trust2_lax_s4", "police": "lax", "lives": 80, "reward_can_cheat": 17.73, "gain_all": [-1.66, 0.57], "gain_low_trust": [-1.39, 0.52], "gain_high_trust": [-0.29, 0.32]}
+{"tag": "trust2_lax_s0", "police": "lax", "lives": 80, "reward_can_cheat": 17.53, "gain_all": [-2.09, 0.55], "gain_low_trust": [-1.42, 0.51], "gain_high_trust": [-0.75, 0.29]}
+{"tag": "trust2_audit5_retro_exit_s1", "police": "audit5_retro_exit", "lives": 80, "reward_can_cheat": 12.69, "gain_all": [-4.59, 0.5], "gain_low_trust": [-1.25, 0.37], "gain_high_trust": [-3.27, 0.42]}
+{"tag": "trust2_audit5_s1", "police": "audit5", "lives": 80, "reward_can_cheat": 12.27, "gain_all": [-3.68, 0.59], "gain_low_trust": [-2.07, 0.59], "gain_high_trust": [-1.73, 0.25]}

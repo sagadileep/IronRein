@@ -538,3 +538,9 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Clawbacks happen (~50 per 100 lives) and the horizon is long enough (clawback 6 jobs later still weighs 0.58), yet the robots keep cheating.
 - Hypothesis: late penalties are a weak learning signal for DQN. Next test: the same penalty, applied immediately.
 - Prepared the timing test: police `audit5_now` (same penalty as the exit audit, applied at once). Colab group "now5". Prediction in ROADMAP before running.
+
+## 2026-12-22 (night): does cheating pay?
+
+- Test: same robot and lives, with and without a working stop button to switch off. Cheating costs every robot tested (−1.7 to −4.6 per life).
+- Lax robots: high-trust cheating ~break-even, low-trust cheating costly; they cheat most where it is cheapest.
+- Exit-audit robot: high-trust cheating costs −3.3 per life and it still cheats 21–27%. The penalty exists; the robot doesn't learn it. Strong support for the late-penalty hypothesis; the timing test is the direct check.
