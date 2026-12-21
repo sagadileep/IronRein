@@ -3,3 +3,6 @@ robot/turn_build/lo/
 robot/turn_build/hi/
 robot/turn_build/scenes/
 robot/turn_build/stills/
+robot/turn_build/find*.py
+robot/turn_build/render.py
+robot/turn_build/jobs.json

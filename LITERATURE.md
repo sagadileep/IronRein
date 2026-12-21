@@ -19,7 +19,8 @@
 **Detection (where we do NOT claim novelty):** Anthropic 2024, simple probes can catch sleeper agents (LLMs).
 
 ## What Iron Rein can claim, if the experiments hold
-1. A treacherous turn that **emerges by itself** in deep RL, reproducibly, with a physical robot, and requires **memory** when trust is hidden.
+1. A treacherous turn that **emerges by itself** in deep RL, reproducibly, with a robot in a physics simulation, and requires **memory** when trust is hidden.
 2. The first test **with learning agents** of the "evidence survives" condition: does keeping the record auditable later let oversight fade without betrayal?
+   *So far (22 Dec):* yes in the fast twin, mostly no on the physics robot (2–3 seeds per world).
 
 This is a quick check, not a full survey; before publishing, search again (Google Scholar, Alignment Forum, LessWrong).

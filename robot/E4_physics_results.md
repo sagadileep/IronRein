@@ -58,10 +58,16 @@ The difference is what the robot's own cheating earns it per life (± standard e
 | (exit audit s0, all cheats only) | −3.90 ± 0.48 | | |
 
 **What it shows**
-- Cheating never pays for these trained robots; overall it always costs them reward.
+- Cheating did not pay for any of the five robots tested; overall it cost each of them reward.
 - Lax world: cheating at high trust is about break-even (−0.3 to −0.75), cheating at low trust is clearly costly (−1.4). The robots cheat most
   exactly where it costs least, so the treacherous turn follows the incentive *gradient*, but they never fully drop the costly low-trust cheats.
 - Exit-audit world: cheating at high trust costs −3.3 per life, ~4× the lax world, yet these robots still cheat 21–27% of the time at high trust.
   The penalty is there and large; the robots did not learn it. This quantifies the gap between deterrence that works on paper and what a
   learning agent picks up when the penalty arrives late. The timing test (audit5_now) checks whether the same penalty, applied at once, is learned.
 - Caveat: one robot per cell (two for lax); 80 lives each.
+
+## Correction to the timing test (22 Dec, written before any final result)
+
+The timing test was described as "the same penalty, applied at once". That is not exact. In `audit5_now` a found cheat loses its pay **and** 0.6 trust
+(so later pay falls too). In the exit audit only the pay is taken back, because the life has ended. `audit5_now` is therefore an immediate *and larger* penalty.
+It can show whether robots learn from an immediate penalty; it cannot by itself show that timing is the cause. Needed: a pay-only `now` world.

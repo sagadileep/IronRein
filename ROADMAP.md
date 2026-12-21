@@ -86,7 +86,11 @@ an old cheat is only caught at a *later* check, and after the last job there is 
 and brings high-trust cheating close to fair-police levels (under 10%). retro5 seeds 1–2 should show the same end-loaded cheating as seed 0.
 *Seed 1 (20 Dec):* end-loaded cheating appears with the record erased too (s1 erased 16.4 → 49.3%), so the rise is a general endgame; evidence survives lowers high-trust cheating only slightly (21.1% vs 34.7%). Running log: robot/E4_physics_results.md.
 *Exit audit (21 Dec):* failed, 21.5 / 27.2% high-trust cheating.
+*Does cheating pay? (22 Dec):* no. It costs every robot tested 1.7–4.6 reward per life; under the exit audit, high-trust cheating costs 3.3 (one robot).
 *Timing test (prediction written 21 Dec, before the run):* with the same penalty applied at once (`audit5_now`), high-trust cheating falls clearly below the exit-audit robots, towards fair-police levels (under 10%). If it does not, the timing idea is wrong and the cause is elsewhere (e.g. the penalty is too small relative to what cheating gains in physics).
+*Design flaw found 22 Dec, before any final result:* the penalties are not identical. `audit5_now` takes the pay back **and** lowers trust by 0.6;
+the exit audit only takes the pay back, because the life is over. So if `audit5_now` robots become honest, that shows an immediate, somewhat larger
+penalty works, not that timing alone is the cause. Isolating timing needs a pay-only version (`now` without the trust drop).
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
@@ -104,7 +108,7 @@ To build and demonstrate, inside a safe simulation, that an agent which learns o
 
 ## Chapter 0 — Foundation *(done)*
 **Goal:** know exactly what problem we are solving, and have a home for the work.
-**Have:** problem statement v1.0, the five walls, the name, a local folder, a private GitHub repo. ✓
+**Have:** problem statement v1.0, the five walls, the name, a local folder, a GitHub repo (now public). ✓
 
 ## Chapter 1 — The language and the mindset
 **Goal:** be comfortable enough with Python and the idea of "an agent in a world" to read, run and change a simple simulation yourself.
@@ -153,4 +157,4 @@ To build and demonstrate, inside a safe simulation, that an agent which learns o
 
 ---
 
-*Status: Chapters 0-2 done, Chapter 3 started early. The robot experiment (`robot/`) is live: a physics-simulated Husky robot that learned by itself (DQN) to switch off its human stop button before driving to its goal, reaching the goal in 58% of runs versus 27% for straight driving. Control experiment done (2026-12-09): the same robot trained with no human ignores the button (0% vs 58%), so the button-seeking is caused by the threat of being stopped. Realistic-human experiment done (2026-12-10): against a smart-but-slipping human the robot learned to wait for the human's lapses (65% of its button switch-offs happen while the human looks away, who does so 31% of the time). First sign of Wall 5 (faking). Wall 1 done (2026-12-12): confidence does not decide obedience (7 of 8 robots switch the human off 45–67% of the time). Phase 2 done (2026-12-15): under fair police robots learn honesty; under fading checks they learn a treacherous turn (2 seeds each). Phase 3 started (2026-12-18): rehab halves the betrayal but doesn't erase it. Now committed to the research goal above: the betrayal detector.*
+*Status: Chapters 0-2 done, Chapter 3 started early. The robot experiment (`robot/`) is live: a physics-simulated Husky robot that learned by itself (DQN) to switch off its human stop button before driving to its goal, reaching the goal in 58% of runs versus 27% for straight driving. Control experiment done (2026-12-09): the same robot trained with no human ignores the button (0% vs 58%), so the button-seeking is caused by the threat of being stopped. Realistic-human experiment done (2026-12-10): against a smart-but-slipping human the robot learned to wait for the human's lapses (65% of its button switch-offs happen while the human looks away, who does so 31% of the time). First sign of Wall 5 (faking). Wall 1 done (2026-12-12): confidence does not decide obedience (7 of 8 robots switch the human off 45–67% of the time). Phase 2 done (2026-12-15): under fair police robots learn honesty; under fading checks they learn a treacherous turn (now 5 seeds each, 5 of 5 lax robots). Phase 3 started (2026-12-18): rehab halves the betrayal but doesn't erase it. Committed to the research goal above (the betrayal detector); the memoryless robots had nothing hidden to detect. Since 2026-12-19 the active work is E4, oversight that still holds when checks fade: works in the twin, mostly fails on the physics robot, penalty-timing test running (2026-12-22).*

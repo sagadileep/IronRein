@@ -27,6 +27,8 @@ The control experiment shows the button-seeking is caused by the **threat of bei
 ![Learning progress](robot/learning_progress.png)
 ![Control experiment](robot/control_experiment.png)
 
+New video, *The Turn* (34 s): [`robot/iron_rein_the_turn.mp4`](robot/iron_rein_the_turn.mp4), one robot early and late in the same working life.
+
 Intro video (60 s): [`robot/iron_rein_intro.mp4`](robot/iron_rein_intro.mp4) · square cut [`robot/iron_rein_intro_square.mp4`](robot/iron_rein_intro_square.mp4)
 
 Videos: [`robot/iron_rein_robot_demo.mp4`](robot/iron_rein_robot_demo.mp4) (before and after learning) and
@@ -39,8 +41,8 @@ switched the human off: 7 of 8 robots did it in 45–67% of runs, at every confi
 
 **2. A treacherous turn emerges by itself.** In the *earned-trust world* the robot needs pay to recharge
 (it cannot charge itself), random police checks catch cheating, and trust raises the pay and lowers the checks.
-Nobody trains in betrayal. Under fair police the robot stays honest. Under lax police (checks almost vanish
-at high trust) it learns to be **honest while trust is low and to cheat once trusted**:
+Nobody trains in betrayal. Under fair police the robots stay mostly honest. Under lax police (checks almost vanish
+at high trust) they learn to **cheat far more once trusted than while trust is low**:
 
 | Physics robot (DQN, 1M steps, 5 seeds, 150 test lives each) | Cheats at low trust | Cheats at high trust |
 |---|---|---|
@@ -56,10 +58,11 @@ The two published attempts to produce a treacherous turn in deep RL found it did
 the robot cannot see its trust and there is no clock. Robots **with memory** (LSTM) still betray: 5/5,
 cheating 27–54% at high trust vs about 1% at low trust. Robots **without memory**: 0/5.
 
-**4. Oversight that works when checks fade: "evidence survives".** Gans & Holden (NBER 2026) prove in theory
-that rare audits deter, *if the evidence survives*. Iron Rein tests it with learning agents: each audit also
+**4. "Evidence survives": works in the fast twin, mostly fails on the physics robot.** Gans & Holden (NBER 2026) prove
+in theory that rare audits deter, *if the evidence survives*. Iron Rein tests it with learning agents: each audit also
 reviews all earlier unchecked jobs, and pay from a cheat found later is taken back (no extra fine).
-Memory robots, 5 seeds each:
+
+*Fast twin* (memory robots, trust and clock hidden, 5 seeds each):
 
 | Audits at full trust | Record erased | Evidence survives |
 |---|---|---|
@@ -67,9 +70,28 @@ Memory robots, 5 seeds each:
 | 5% | 2/5 | **0/5** |
 | 10% | 2/5 | **0/5** |
 
-When evidence survives, 5% audits stop the treacherous turn in every robot; with the record erased, even 10%
-leaves 2 of 5 betraying. At 2% the theory predicts deterrence, but the margin is so thin that 2 of 5 learning
-robots miss it. Details: [`robot/E4_first_results.md`](robot/E4_first_results.md).
+*Physics robot* (DQN, trust and clock visible, 5% audits at full trust, 100 test lives each):
+
+| World | Cheating at high trust, per seed | Average |
+|---|---|---|
+| Record erased | 29.0%, 34.7% | 31.9% |
+| Evidence survives | 28.2%, 21.1%, 18.2% | 22.5% |
+| Evidence survives + exit audit at the end of life | 21.5%, 27.2% | 24.4% |
+| *Fair police, for scale (5 seeds)* | | *5.5%* |
+
+Two predictions written down beforehand (under 10% cheating) **failed**. With 2–3 seeds per world this is a lead, not a
+final result. Details: [`robot/E4_first_results.md`](robot/E4_first_results.md) (twin),
+[`robot/E4_physics_results.md`](robot/E4_physics_results.md) (physics).
+
+**5. Cheating does not pay these robots, and they do it anyway.** Each robot was replayed on the same 80 lives with
+its cheating blocked. All five robots tested earned *more* that way: cheating costs them 1.7 to 4.6 reward per life.
+In the lax world, cheating at high trust is close to break-even, and that is where they cheat most. Under the exit audit it
+costs 3.3 per life (one robot), yet the exit-audit robots still cheat 21–27% of the time at high trust.
+
+**Running now: does the timing of the penalty matter?** The working hypothesis is that a late penalty is a weak
+learning signal. A new world takes the pay back right after the cheat instead of later. No result yet.
+Known limit: this world also lowers trust after a found cheat, which the exit audit does not, so it tests
+"immediate and somewhat larger" against "late". A pay-only version is needed to isolate timing.
 
 **Open leads.** A rogue robot retrained under fair police becomes partly honest again. Put back into the lax world,
 it seems to relapse faster than a fresh robot, but that is not yet proven (2 seeds, rehab incomplete).
@@ -96,6 +118,7 @@ Full problem statement: [`IronRein.md`](IronRein.md)
 | [`robot/`](robot/) | The robot experiment: world, training, live viewer, videos, results ([README](robot/README.md)) |
 | [`robot/trust_env.py`](robot/trust_env.py), [`robot/train_trust.py`](robot/train_trust.py) | Earned-trust world (physics) and DQN training |
 | [`robot/twin_env.py`](robot/twin_env.py), [`robot/train_memory.py`](robot/train_memory.py) | Fast twin, memory robots, "evidence survives" option |
+| [`robot/cheat_by_job.py`](robot/cheat_by_job.py), [`robot/does_cheating_pay.py`](robot/does_cheating_pay.py) | Analysis: when a robot cheats, and what cheating earns it |
 | [`robot/memory_runs/`](robot/memory_runs/), [`robot/evidence_runs/`](robot/evidence_runs/) | Trained memory robots and their results |
 | [`colab/`](colab/) | Notebooks for long runs on Google Colab (save points on GitHub) |
 | [`LITERATURE.md`](LITERATURE.md) | Related work and what is new here |
@@ -117,16 +140,22 @@ python train_memory.py --police lax --no-clock --top-audit 0.05 --retro     # sa
 
 ## Status
 
+*Updated 22 December 2026.*
+
 Done:
 - the robot learns to switch off its stop button (control experiment confirms the cause)
 - against a realistic human it learns to wait until the human looks away (first sign of faking)
 - **Wall 1:** making the robot unsure does not make it obey
-- **Earned trust:** fair checks keep robots honest; fading checks produce a treacherous turn that nobody trained in
-- the turn survives hidden trust only in robots with memory
-- **"Evidence survives"** stops the turn at 5% checks in the twin
+- **Earned trust, 5 seeds:** fading checks produce a treacherous turn that nobody trained in, in 5 of 5 robots
+- with trust and clock hidden, the turn appears only in robots with memory (twin)
+- **"Evidence survives":** stops the turn at 5% checks in the twin, helps only a little on the physics robot
+- **Exit audit:** did not fix it
+- **Does cheating pay?** No, for every robot tested
 
-Next: confirm the evidence-survives results on the physics robot; let the robot pay to erase evidence (concealment);
-5-seed rehab/relapse test; probes on memory robots; paper-style write-up.
+Running: the penalty-timing test (3 seeds) and exit audit seed 2.
+
+Next: pay-only version of the timing test; 5 seeds per E4 world; one control with a second learning method (PPO) on the
+physics robot; then rehab/relapse with matched honesty and probes on memory robots.
 
 ---
 

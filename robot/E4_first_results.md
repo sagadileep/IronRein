@@ -1,5 +1,7 @@
 # E4: Evidence survives (first results, 2026-12-19)
 
+> **Update 22 Dec:** these are results from the fast twin only. On the physics robot the effect largely did not carry over: see [E4_physics_results.md](E4_physics_results.md).
+
 **Question.** Gans & Holden (NBER WP 35878, 2026) prove in theory that rare audits deter an agent that can hide, *if the evidence survives*.
 Does that hold for learning agents, and does it stop the treacherous turn when checks fade as trust grows?
 

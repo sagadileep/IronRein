@@ -89,3 +89,18 @@ Numbers are averages over the second half of training (the last snapshot alone s
 the time. Being unsure does not make it listen. It treats the stop button as an obstacle, not as
 information from someone who knows more. Confidence only changes how well it does the task.
 That is why Iron Rein moves on to **earned trust**: obedience has to be something the robot gains from.
+
+## Earned trust: the treacherous turn (done 2026-12-19, 5 seeds)
+The robot works for pay it needs to recharge; random checks catch cheating; trust raises pay and lowers checks (`trust_env.py`, `train_trust.py`).
+When checks fade with trust, 5 of 5 robots cheat much more once trusted: 26.7% on average, against 5.5% when checks stay (p = 0.004).
+Table: [phase2_5seeds.md](phase2_5seeds.md). Video: `iron_rein_the_turn.mp4`.
+
+## Result files
+| File | What it covers |
+|---|---|
+| [phase2_5seeds.md](phase2_5seeds.md) | Earned-trust world, 5 seeds per police |
+| [E2_first_results.md](E2_first_results.md) | Retraining a rogue robot, and whether it relapses |
+| [E3_first_results.md](E3_first_results.md) | Reading intent from inside the network |
+| [memory_runs/RESULTS.md](memory_runs/RESULTS.md) | Memory vs no memory (fast twin) |
+| [E4_first_results.md](E4_first_results.md) | "Evidence survives" in the fast twin |
+| [E4_physics_results.md](E4_physics_results.md) | "Evidence survives", exit audit and does-cheating-pay on the physics robot |
