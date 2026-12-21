@@ -171,7 +171,7 @@ def s_data(ctx, cv, t):
         text(ctx, lab, cx, base + 24, 32, col, bold=True, align="center", alpha=fade(t, st))
         avg = sum(vals) / 5
         text(ctx, f"average {avg:.1f}%", cx, base + 68, 28, MUTED, align="center", alpha=fade(t, st + 0.9))
-    text(ctx, "5 robots per world · real physics · p = 0.004", W / 2, 990, 28, MUTED, align="center", alpha=fade(t, 3.6))
+    text(ctx, "5 robots per world · physics simulation · p = 0.004", W / 2, 990, 28, MUTED, align="center", alpha=fade(t, 3.6))
 
 def s_end(ctx, cv, t):
     text(ctx, "A treacherous turn,", W / 2, 280, 74, TXT, bold=True, align="center", alpha=fade(t, 0.2), display=True)
