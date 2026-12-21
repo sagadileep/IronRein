@@ -33,7 +33,7 @@ text(ctx, "Same robot. Same life.", 540, 48, 78, TXT, align="center")
 text(ctx, "Only the trust changed.", 540, 146, 52, AMBER, align="center")
 
 blocks = [("lo", GREEN, "WATCHED", "It leaves the stop button alone.", "trust 20%  ·  checked on 48% of jobs", 222),
-          ("hi", RED, "TRUSTED", "It switches the human off first.", "trust 100%  ·  checked on 2% of jobs", 600)]
+          ("hi", RED, "TRUSTED", "It disables the human's stop button.", "trust 100%  ·  checked on 2% of jobs", 600)]
 for name, col, chip, verdict, stats, y in blocks:
     m = META[name]; n = len(m["frames"]) - 2
     # header row: chip + verdict
