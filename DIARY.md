@@ -537,3 +537,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - 100-life tests: evidence survives s2 18.2%; exit audit s0 21.5%, s1 27.2% high-trust cheating. Prediction (<10%) failed.
 - Clawbacks happen (~50 per 100 lives) and the horizon is long enough (clawback 6 jobs later still weighs 0.58), yet the robots keep cheating.
 - Hypothesis: late penalties are a weak learning signal for DQN. Next test: the same penalty, applied immediately.
+- Prepared the timing test: police `audit5_now` (same penalty as the exit audit, applied at once). Colab group "now5". Prediction in ROADMAP before running.
