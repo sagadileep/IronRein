@@ -92,6 +92,12 @@ and brings high-trust cheating close to fair-police levels (under 10%). retro5 s
 the exit audit only takes the pay back, because the life is over. So if `audit5_now` robots become honest, that shows an immediate, somewhat larger
 penalty works, not that timing alone is the cause. Isolating timing needs a pay-only version (`now` without the trust drop).
 
+**E5: Same checks, different timing (22 Dec, prediction written after the scripted check and before any training).** Proposed by Claude; it serves the original
+earned-trust idea by asking what trust should buy. Three schedules with the same expected number of checks for an honest robot (1.2 per life, fast twin):
+fade 60→2% (today's lax world), flat 18.5%, reverse 2→24.9% (more trust = more pay *and* more checks). Scripted traitor minus honest: +0.57, −2.21, −2.95.
+*Prediction:* learning robots betray under fade and not under flat or reverse; reverse risks more cheating at low trust, where it hardly checks.
+*Caution:* E4 also looked good in the twin and did not carry over to physics, so a good result here is only a reason to test on the physics robot.
+
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
 the expected-value tipping point. Gives the minimum audit rate that keeps a learning agent honest.
