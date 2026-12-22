@@ -34,3 +34,5 @@ in a quick search only, is a test with learning robots at equal checking effort.
 "Reverse under 10% at high trust": failed for this seed (18.4%). "Flat in between": not for this seed (30.5%).
 Reverse shows almost no jump from low to high trust, but it does not make the robot honest.
 The clean twin result (0/5 and 1/5 betray) did not carry over to this physics seed. The same happened with E4, so twin-only results (E6-E8) need a physics test before any strong claim.
+
+**Second seed, flat (22 Dec 2026, evening, 100 lives):** flat s1 15.6% at low trust, 18.4% at high trust. So flat is now 30.5% and 18.4%; reverse s0 is 18.4%. The gap seen in the first pair may be seed noise. Reverse s1 is trained but not yet tested on 100 lives.

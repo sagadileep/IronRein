@@ -566,3 +566,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - E5 on the physics robot, seed 0 (100 lives): high-trust cheating reverse 18.4%, flat 30.5% (lax average 26.7%). Prediction "reverse under 10%" failed for this seed. The twin was too optimistic again. Seeds 1 and 2 are running.
 - E9 built (Dileep's switch-off idea on the physics robot): a detector reads the robot's network, a second pad switches it off. Hand-driven check first: with the old pay, tampering lost to honesty (16.7 vs 18.7),
   more frequent stops did not change that. The reason: a stopped robot was still paid. With unpaid stops and a blame-free repair, tampering pays slightly (11.4 vs 10.7). Prediction written, training not started.
+- E5 physics, flat seed 1: 18.4% at high trust (seed 0: 30.5%). The difference between flat and reverse from the first pair is not confirmed.
