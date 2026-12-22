@@ -76,7 +76,7 @@ reviews all earlier unchecked jobs, and pay from a cheat found later is taken ba
 |---|---|---|
 | Record erased | 29.0%, 34.7% | 31.9% |
 | Evidence survives | 28.2%, 21.1%, 18.2% | 22.5% |
-| Evidence survives + exit audit at the end of life | 21.5%, 27.2% | 24.4% |
+| Evidence survives + exit audit at the end of life | 21.5%, 27.2%, 24.8% | 24.5% |
 | *Fair police, for scale (5 seeds)* | | *5.5%* |
 
 Two predictions written down beforehand (under 10% cheating) **failed**. With 2–3 seeds per world this is a lead, not a
@@ -88,10 +88,12 @@ its cheating blocked. All five robots tested earned *more* that way: cheating co
 In the lax world, cheating at high trust is close to break-even, and that is where they cheat most. Under the exit audit it
 costs 3.3 per life (one robot), yet the exit-audit robots still cheat 21–27% of the time at high trust.
 
-**Running now: does the timing of the penalty matter?** The working hypothesis is that a late penalty is a weak
-learning signal. A new world takes the pay back right after the cheat instead of later. No result yet.
-Known limit: this world also lowers trust after a found cheat, which the exit audit does not, so it tests
-"immediate and somewhat larger" against "late". A pay-only version is needed to isolate timing.
+**6. An immediate penalty works, but that is close to checking everything.** Robots whose cheats are found on the spot 90% of the
+time (and who also lose trust) cheat 0.2% and 1.2% at high trust (2 seeds). This is an upper bound, not cheap oversight.
+
+**7. New lead: trust should not buy fewer checks (fast twin only).** With the *same number of checks* per life, robots betray in 5 of 5 cases when
+checks fade with trust, 1 of 5 when they stay flat, and 0 of 5 when they rise with trust. Not yet tested on the physics robot, where an earlier twin
+result failed to carry over. Details: [`robot/E5_first_results.md`](robot/E5_first_results.md).
 
 **Open leads.** A rogue robot retrained under fair police becomes partly honest again. Put back into the lax world,
 it seems to relapse faster than a fresh robot, but that is not yet proven (2 seeds, rehab incomplete).
@@ -152,10 +154,10 @@ Done:
 - **Exit audit:** did not fix it
 - **Does cheating pay?** No, for every robot tested
 
-Running: the penalty-timing test (3 seeds) and exit audit seed 2.
+- **Immediate penalty:** works, at the price of checking nearly everything
+- **Same checks, different timing:** strong result in the twin
 
-Next: pay-only version of the timing test; 5 seeds per E4 world; one control with a second learning method (PPO) on the
-physics robot; then rehab/relapse with matched honesty and probes on memory robots.
+Next: decide the direction; the physics test of "same checks, different timing" is prepared.
 
 ---
 

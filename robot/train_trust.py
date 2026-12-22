@@ -128,7 +128,7 @@ class Progress(BaseCallback):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--police", required=True,
-                    help="fair | lax | auditN (checks fall to N%% at full trust) | auditN_retro (E4: evidence survives)")
+                    help="fair | lax | auditN (checks fall to N%% at full trust) | auditN_retro (E4: evidence survives) | flat | reverse (E5: same number of checks, different timing)")
     ap.add_argument("--steps", type=int, default=1_000_000)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--ckpt-dir", default=None)

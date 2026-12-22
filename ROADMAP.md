@@ -97,6 +97,9 @@ earned-trust idea by asking what trust should buy. Three schedules with the same
 fade 60→2% (today's lax world), flat 18.5%, reverse 2→24.9% (more trust = more pay *and* more checks). Scripted traitor minus honest: +0.57, −2.21, −2.95.
 *Prediction:* learning robots betray under fade and not under flat or reverse; reverse risks more cheating at low trust, where it hardly checks.
 *Caution:* E4 also looked good in the twin and did not carry over to physics, so a good result here is only a reason to test on the physics robot.
+*Twin result (22 Dec, robot/E5_first_results.md):* fade 5/5 memory robots betray, flat 1/5, reverse 0/5.
+*Physics prediction (written before any run; colab/schedule_on_colab.ipynb):* `reverse` cheats at high trust clearly less than the lax robots (26.7%), under 10%;
+`flat` falls in between. Both use slightly fewer expected checks than lax for an honest physics robot (1.00 and 1.06 vs 1.27 per life).
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with

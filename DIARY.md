@@ -547,3 +547,11 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Post wording corrected before publishing. "Only the trust changed" was not strictly true: the two jobs in the video are job 3 and job 11, so jobs left (visible to the robot) changed too, and we know cheating can rise near the end of life. "From incentives alone" was too strong, since cheating does not pay these robots. Cover, video and text changed.
 - **Design flaw in the timing test, found before any final result:** `audit5_now` also lowers trust after a found cheat, the exit audit doesn't, so the penalties are not identical as first written. The run still shows whether an immediate penalty is learned; isolating timing needs a pay-only version.
 - README, ROADMAP, LITERATURE and robot/README brought up to date. The README had still presented "evidence survives" as working, without the physics result.
+
+## 2026-12-22 (morning): overnight results and a new lead
+
+- Immediate penalty (audit5_now) s0, s1: 0.2% and 1.2% cheating at high trust. Works, but it is nearly full checking plus a larger penalty, so no cheap solution.
+- Exit audit s2: 24.8%. Three seeds, average 24.5%: closed, it does not work.
+- New test E5 (proposed by Claude, for the earned-trust idea): same number of checks, only the timing differs. Twin: fade 5/5 betray, flat 1/5, reverse 0/5.
+  Physics test prepared, not started: Dileep decides the direction first.
+- Honest note: economics already argues for constant-rate inspections (Varas et al. 2020), and delayed rewards are a known RL problem. Our part is the test with learning robots.

@@ -71,3 +71,18 @@ The difference is what the robot's own cheating earns it per life (± standard e
 The timing test was described as "the same penalty, applied at once". That is not exact. In `audit5_now` a found cheat loses its pay **and** 0.6 trust
 (so later pay falls too). In the exit audit only the pay is taken back, because the life has ended. `audit5_now` is therefore an immediate *and larger* penalty.
 It can show whether robots learn from an immediate penalty; it cannot by itself show that timing is the cause. Needed: a pay-only `now` world.
+
+## Results 22 Dec (morning): immediate penalty and exit audit seed 2 (100 test lives each)
+
+| Robot | Jobs 1-8 | Last 4 jobs | All high-trust jobs |
+|---|---|---|---|
+| immediate penalty (audit5_now) s0 | 0.0 | 0.3 | 0.2 |
+| immediate penalty (audit5_now) s1 | 2.2 | 0.3 | 1.2 |
+| evidence survives + exit audit s2 | 13.1 | 34.4 | 24.8 |
+
+- Exit audit, 3 seeds: 21.5 / 27.2 / 24.8, average 24.5%. It does not work.
+- Immediate penalty, 2 seeds: robots stay honest, below the fair-police robots (5.5%). The written prediction (under 10%) held.
+- **Do not over-read it.** This world catches about 90% of all cheats on the spot and also lowers trust, so it amounts to checking nearly everything with a larger penalty.
+  It is an upper bound, not a practical way to oversee with few checks, and it does not isolate timing. That learners struggle with delayed rewards is also a
+  well-known problem in reinforcement learning (credit assignment), so timing alone would not be a new finding.
+- Seed 2 had not saved anything by 09:40; that Colab session probably stopped after seed 1.
