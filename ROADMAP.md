@@ -128,6 +128,7 @@ outside model already separates cheats almost as well. *If the brain does not be
 *Result (22 Dec, robot/E8_first_results.md):* betray at 10% checks: random 4/5, outside 3/5, brain 0/5; at 5%: 4/5, 4/5, 3/5; at 2% all betray. The 10% result was not predicted.
 *E8b, replication (written before any run):* 10 new memory robots (seeds 5-14) trained in the lax world; all that betray (over 5% at high trust) enter the same contest at 10% checks.
 *Prediction:* the brain probe leaves at most 20% of them betraying and has less high-trust cheating than the outside model (paired one-sided Wilcoxon, p below 0.05). If not, the advantage was luck.
+*Result (22 Dec 2026):* 7 of 10 new robots betrayed and entered. First part held: brain 0/7 betray (outside 2/7, random 6/7). Second part failed: brain against outside p = 0.25, so that advantage is not shown. Brain against random: p = 0.016, not registered.
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with

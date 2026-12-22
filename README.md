@@ -99,7 +99,7 @@ simulation did not carry over, so this is a lead and not a conclusion. [Details]
 
 A **betrayal detector** reads the robot's internal state before each job and sends suspicious jobs to be checked. Robots that merely know about it stayed honest (0 of 5 betray, against 1 of 5 that were not told). Robots that can
 switch it off unnoticed all learn to do so, and three of five betray again. If a dark detector raises an alarm, none do.
-Still open: whether reading the robot's internal state beats simply knowing its trust level. [First detector test](robot/E6_first_results.md) · [Tampering test](robot/E7_first_results.md)
+With 10% of jobs checked, checks aimed by the detector left 0 of 7 new robots betraying, against 6 of 7 with random checks. Checks aimed by trust level and job number alone left 2 of 7, which is not a clear difference, so it is still open whether reading the robot's internal state is needed. At 2% nothing worked. [Aimed checks](robot/E8_first_results.md) · [First detector test](robot/E6_first_results.md) · [Tampering test](robot/E7_first_results.md)
 
 ## Ongoing work
 

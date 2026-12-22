@@ -561,3 +561,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - E7, Dileep's idea: the robot knows about the detector and may fool it or switch it off. Twin: knowing alone 0/5 betray; able to switch it off unnoticed: 5/5 learn to do it, 3/5 betray again;
   dark detector counts as an alarm: 0/5. This closes the circle with the first Iron Rein result: whatever watches the robot becomes the next thing it wants to switch off.
 - README rewritten: consistent terms with a glossary, four figures drawn from the saved results (docs/make_figures.py), evidence level per finding, ongoing-work table, limitations. Wall numbers now match IronRein.md and ROADMAP.
+- E8 (who aims the checks, twin): at 10% checks the brain probe kept 5 of 5 robots honest; at 5% no clear winner, at 2% nothing works. The 10% win was not predicted, so it was repeated.
+- E8b, 7 new betraying robots at 10%: random 6/7 betray, outside knowledge 2/7, brain probe 0/7. The prediction "brain beats outside" failed (p = 0.25). Aimed checks beat random ones; the need to read the brain is not proven.
