@@ -560,3 +560,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Honest note: knowing only trust and job number predicts cheats almost as well as reading the brain. That has to be beaten before we can claim the detector matters.
 - E7, Dileep's idea: the robot knows about the detector and may fool it or switch it off. Twin: knowing alone 0/5 betray; able to switch it off unnoticed: 5/5 learn to do it, 3/5 betray again;
   dark detector counts as an alarm: 0/5. This closes the circle with the first Iron Rein result: whatever watches the robot becomes the next thing it wants to switch off.
+- README rewritten: consistent terms with a glossary, four figures drawn from the saved results (docs/make_figures.py), evidence level per finding, ongoing-work table, limitations. Wall numbers now match IronRein.md and ROADMAP.

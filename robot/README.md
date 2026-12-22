@@ -104,3 +104,6 @@ Table: [phase2_5seeds.md](phase2_5seeds.md). Video: `iron_rein_the_turn.mp4`.
 | [memory_runs/RESULTS.md](memory_runs/RESULTS.md) | Memory vs no memory (fast twin) |
 | [E4_first_results.md](E4_first_results.md) | "Evidence survives" in the fast twin |
 | [E4_physics_results.md](E4_physics_results.md) | "Evidence survives", exit audit and does-cheating-pay on the physics robot |
+| [E5_first_results.md](E5_first_results.md) | Same number of checks, different timing (fast twin) |
+| [E6_first_results.md](E6_first_results.md) | Betrayal detector that decides which jobs to check (fast twin) |
+| [E7_first_results.md](E7_first_results.md) | The robot knows about the detector and may switch it off (fast twin) |

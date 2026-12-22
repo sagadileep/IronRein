@@ -6,3 +6,4 @@ robot/turn_build/stills/
 robot/turn_build/find*.py
 robot/turn_build/render.py
 robot/turn_build/jobs.json
+docs/__pycache__/
