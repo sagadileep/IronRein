@@ -21,3 +21,16 @@ No reverse robot cheated at low trust either, although it is hardly checked ther
 **Known before us.** Varas, Marinovic and Skrzypacz (Review of Economic Studies, 2020) show for a different, theoretical setting (a regulator and a firm) that random
 inspections at a constant rate are optimal when incentives are the main concern. So "do not let checks fade" is not a new idea in theory. What we have not found,
 in a quick search only, is a test with learning robots at equal checking effort.
+
+## Physics robot, first seed (22 Dec 2026, 1M steps, 100 test lives each)
+
+| Schedule | Cheating at low trust | Cheating at high trust |
+|---|---|---|
+| reverse (more checks with more trust) s0 | 15.6% | 18.4% |
+| flat (same checks at every trust level) s0 | 11.5% | 30.5% |
+| for comparison: lax (fewer checks with more trust), 5 seeds | - | 26.7% average (20.9-35.0) |
+
+**Against the written prediction (one seed each, seeds 1 and 2 still running).**
+"Reverse under 10% at high trust": failed for this seed (18.4%). "Flat in between": not for this seed (30.5%).
+Reverse shows almost no jump from low to high trust, but it does not make the robot honest.
+The clean twin result (0/5 and 1/5 betray) did not carry over to this physics seed. The same happened with E4, so twin-only results (E6-E8) need a physics test before any strong claim.
