@@ -572,3 +572,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - E9 training started on Colab in two accounts (seeds 0 and 1), first save points at 19:30.
 - E10 built (Dileep's integrated runs): 2 check schedules x 4 guards in one world, in separate files so that the running E9 test is not changed; lax with a guard is step-by-step identical to E9.
   Hand-driven check: with rising checks, switching the detector off does not pay. Prediction: a better check schedule protects the detector.
+- First E9/E10 robots finished. No sign of deliberate tampering so far (13.5-16.6% pad crossings, about the accident rate); comparison groups still training.
+- Side finding: the frozen detector goes out of date. A robot that kept learning without any detector around was caught 22% of the time instead of 73%. Next version needs a detector that is refitted during training.
