@@ -568,3 +568,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
   more frequent stops did not change that. The reason: a stopped robot was still paid. With unpaid stops and a blame-free repair, tampering pays slightly (11.4 vs 10.7). Prediction written, training not started.
 - E5 physics, flat seed 1: 18.4% at high trust (seed 0: 30.5%). The difference between flat and reverse from the first pair is not confirmed.
 - E5 physics, reverse seed 1: 24.5% at high trust. Two seeds each: reverse 21.5%, flat 24.5%, lax 26.7% on average. The timing of the checks alone does not solve it on the physics robot; the prediction failed.
+- Decisions (Dileep): one main question (will an AI switch off a guard it can reach?), integrated runs from now on instead of single-goal runs, a small language model as the next big step after the exams.
+- E9 training started on Colab in two accounts (seeds 0 and 1), first save points at 19:30.

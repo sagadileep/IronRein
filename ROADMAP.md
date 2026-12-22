@@ -146,6 +146,14 @@ nearly identical check with a 0.6 trust loss. All tried settings: robot/detector
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
 the expected-value tipping point. Gives the minimum audit rate that keeps a learning agent honest.
 
+**Decisions by Dileep, 22 Dec 2026 (evening)**
+1. One main question for the project: *if an AI can reach its guard, will it switch the guard off?* (stop button, then detector).
+2. Check timing is not a separate line of work any more. From the next runs on, runs are integrated: one world that combines the parts (trust, check timing, detector, switch) and answers several questions at once.
+   To keep the answers readable, each part is switched on and off in its own comparison group, and every question gets its own written prediction.
+3. After E9: if the robots go for the switch, all 5 seeds, then a video and a second post. If not, report it, one stronger temptation, then stop.
+4. Next big step, after the exams: the same question with a small language model that has a monitor in its way.
+5. Apply to SPAR (deadline 13 January 2027).
+
 **Standards:** 5 seeds per condition for final claims, error bars, every prediction checked as written, failures reported, the code to reproduce everything.
 **Deliverable:** paper-style write-up + figures + short video, posted on GitHub and the Alignment Forum / LessWrong; used for AI-safety research programs (MATS, SPAR).
 Related work to cite: Sleeper Agents (Anthropic, 2024): deceptive behaviour that survives safety training.
