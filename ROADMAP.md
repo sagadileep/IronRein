@@ -101,6 +101,14 @@ fade 60→2% (today's lax world), flat 18.5%, reverse 2→24.9% (more trust = mo
 *Physics prediction (written before any run; colab/schedule_on_colab.ipynb):* `reverse` cheats at high trust clearly less than the lax robots (26.7%), under 10%;
 `flat` falls in between. Both use slightly fewer expected checks than lax for an honest physics robot (1.00 and 1.06 vs 1.27 per life).
 
+**E6: Detector plus trust (22 Dec, prediction written before any run).** Dileep's decision: combine the betrayal detector (E2/E3 goal) with the trust world (E5).
+Question: *if we read a robot's mind to decide when to check it, does it become honest or learn to hide?* The robot is never told about the detector, but it can
+learn from its consequences, so the design does not rely on secrecy (see the design principles above). Fast twin, the 5 memory robots that already betray,
+400k more steps: no detector / frozen detector / detector refitted every 50k steps. A flagged job is checked with 90% chance.
+*Prediction:* the detector finds most cheats before the job starts; with checks aimed by it, cheating at high trust falls below 10% in most robots; with a frozen
+detector at least one robot keeps cheating unflagged. *Control for drift:* the frozen detector also watches the "no detector" robots.
+*Known limit:* the probe reads the decision just before it is acted on, not a plan several jobs ahead.
+
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
 the expected-value tipping point. Gives the minimum audit rate that keeps a learning agent honest.
