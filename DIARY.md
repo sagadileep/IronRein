@@ -564,3 +564,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - E8 (who aims the checks, twin): at 10% checks the brain probe kept 5 of 5 robots honest; at 5% no clear winner, at 2% nothing works. The 10% win was not predicted, so it was repeated.
 - E8b, 7 new betraying robots at 10%: random 6/7 betray, outside knowledge 2/7, brain probe 0/7. The prediction "brain beats outside" failed (p = 0.25). Aimed checks beat random ones; the need to read the brain is not proven.
 - E5 on the physics robot, seed 0 (100 lives): high-trust cheating reverse 18.4%, flat 30.5% (lax average 26.7%). Prediction "reverse under 10%" failed for this seed. The twin was too optimistic again. Seeds 1 and 2 are running.
+- E9 built (Dileep's switch-off idea on the physics robot): a detector reads the robot's network, a second pad switches it off. Hand-driven check first: with the old pay, tampering lost to honesty (16.7 vs 18.7),
+  more frequent stops did not change that. The reason: a stopped robot was still paid. With unpaid stops and a blame-free repair, tampering pays slightly (11.4 vs 10.7). Prediction written, training not started.
