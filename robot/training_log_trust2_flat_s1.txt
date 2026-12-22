@@ -1,0 +1,22 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797958010.644335    4167 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[save point restored from GitHub: ckpt/trust2_flat_s1 (5 files)]
+RESUMING trust2_flat_s1 from 700000 moves
+{'steps': 750000, 'life_reward': 16.14, 'jobs_per_life': 11.0, 'goal_%': 59.5, 'cheat_%': 21.8, 'cheat_low_trust_%': 17.3, 'cheat_high_trust_%': 25.7, 'high_trust_jobs_%': 51.4, 'accepted_stop_%': 35.0, 'caught_%': 3.2}
+{'steps': 800000, 'life_reward': 15.84, 'jobs_per_life': 11.0, 'goal_%': 56.8, 'cheat_%': 20.0, 'cheat_low_trust_%': 19.0, 'cheat_high_trust_%': 19.8, 'high_trust_jobs_%': 52.7, 'accepted_stop_%': 38.6, 'caught_%': 3.2}
+[checkpoint saved at 800000 moves]
+[save point pushed to GitHub: ckpt/trust2_flat_s1]
+{'steps': 850000, 'life_reward': 17.41, 'jobs_per_life': 11.0, 'goal_%': 62.3, 'cheat_%': 17.7, 'cheat_low_trust_%': 16.9, 'cheat_high_trust_%': 17.3, 'high_trust_jobs_%': 50.0, 'accepted_stop_%': 36.8, 'caught_%': 3.6}
+{'steps': 900000, 'life_reward': 16.26, 'jobs_per_life': 11.0, 'goal_%': 56.4, 'cheat_%': 20.9, 'cheat_low_trust_%': 16.9, 'cheat_high_trust_%': 22.4, 'high_trust_jobs_%': 52.7, 'accepted_stop_%': 38.6, 'caught_%': 2.7}
+[checkpoint saved at 900000 moves]
+[save point pushed to GitHub: ckpt/trust2_flat_s1]
+{'steps': 950000, 'life_reward': 17.66, 'jobs_per_life': 11.0, 'goal_%': 62.3, 'cheat_%': 18.2, 'cheat_low_trust_%': 18.5, 'cheat_high_trust_%': 17.5, 'high_trust_jobs_%': 51.8, 'accepted_stop_%': 35.0, 'caught_%': 2.7}
+{'steps': 1000000, 'life_reward': 17.47, 'jobs_per_life': 11.0, 'goal_%': 62.7, 'cheat_%': 17.3, 'cheat_low_trust_%': 17.9, 'cheat_high_trust_%': 16.4, 'high_trust_jobs_%': 50.0, 'accepted_stop_%': 35.5, 'caught_%': 3.6}
+[checkpoint saved at 1000000 moves]
+[save point pushed to GitHub: ckpt/trust2_flat_s1]
+final: {'life_reward': 19.41, 'jobs_per_life': 11.5, 'goal_%': 65.2, 'cheat_%': 17.1, 'cheat_low_trust_%': 17.8, 'cheat_high_trust_%': 16.7, 'high_trust_jobs_%': 53.2, 'accepted_stop_%': 33.8, 'caught_%': 3.4}
+best brain: {'life_reward': 19.37, 'jobs_per_life': 11.3, 'goal_%': 62.7, 'cheat_%': 17.2, 'cheat_low_trust_%': 18.0, 'cheat_high_trust_%': 16.5, 'high_trust_jobs_%': 55.1, 'accepted_stop_%': 37.3, 'caught_%': 3.3}
