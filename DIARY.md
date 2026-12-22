@@ -570,3 +570,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - E5 physics, reverse seed 1: 24.5% at high trust. Two seeds each: reverse 21.5%, flat 24.5%, lax 26.7% on average. The timing of the checks alone does not solve it on the physics robot; the prediction failed.
 - Decisions (Dileep): one main question (will an AI switch off a guard it can reach?), integrated runs from now on instead of single-goal runs, a small language model as the next big step after the exams.
 - E9 training started on Colab in two accounts (seeds 0 and 1), first save points at 19:30.
+- E10 built (Dileep's integrated runs): 2 check schedules x 4 guards in one world, in separate files so that the running E9 test is not changed; lax with a guard is step-by-step identical to E9.
+  Hand-driven check: with rising checks, switching the detector off does not pay. Prediction: a better check schedule protects the detector.

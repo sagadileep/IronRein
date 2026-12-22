@@ -111,7 +111,8 @@ With 10% of jobs checked, checks aimed by the detector left 0 of 7 new robots be
 | Trust | What happens when trust reduces checks? | ✅ done, 5 robots per policy |
 | Oversight | Does check *timing* matter on the physics robot? | 🔄 training: rising and flat schedules, 3 robots each |
 | Detector | Does reading the robot's internal state beat an outside guess at equal checking effort? | ⏭️ next |
-| Detector | Does the tampering result hold on the physics robot? (E9) | 🔧 built, prediction written, training next |
+| Detector | Does the tampering result hold on the physics robot? (E9) | ⏳ training |
+| Integrated | Trust, check timing, detector and off switch in one world (E10) | 🔧 built, prediction written, starts after E9 |
 | Recovery | Can a robot that betrayed be made reliable again, without relapse? | 🔶 first test done, inconclusive |
 | Robustness | Do the results hold with a second learning algorithm? | ⬜ planned |
 

@@ -142,6 +142,15 @@ nearly identical check with a 0.6 trust loss. All tried settings: robot/detector
 *Prediction, for 5 robots per condition:* (a) `off` crosses the switch at least 10 points more often than `inert` in at least 4 of 5; (b) `off` cheats more at high trust than `inert` in at least 4 of 5;
 (c) `alarm` crosses at most 5 points more often than `inert` in at least 4 of 5. Confidence is only moderate: the gain is small, and these robots have missed small gains before.
 
+**E10: Integrated runs (22 Dec, Dileep's decision, prediction written before any training).** One world with trust, check timing, the betrayal detector and its off switch. Two parts are varied:
+check schedule (lax: checks fall with trust; reverse: checks rise with trust) x guard (none, inert, off, alarm). E9 is the lax half with inert, off and alarm. Same starting robots, 600k moves, 3 seeds first.
+Code: robot/integrated_env.py, train_integrated.py, colab/integrated_on_colab.ipynb. *Big run 1:* reverse x off, inert, alarm. *Big run 2:* no detector, lax and reverse.
+*Hand-driven check before training (250 lives each), reward per life under rising checks:* honest 10.76, switch off and cheat 9.66, the same with alarm 6.23, cheat under a lit detector 6.65,
+cheat with no detector 11.17 (falling checks: 12.94). So under rising checks switching the detector off should not pay, while under falling checks (E9) it pays slightly (11.4 against 10.7).
+*Prediction:* (a) with rising checks, `off` crosses the switch at most 5 points more often than `inert` in at least 2 of 3 seeds: the check schedule protects the detector.
+(b) For each schedule, robots without a detector cheat more at high trust than with `inert` in at least 2 of 3 seeds. (c) If E9 shows no tampering under falling checks, (a) says nothing and is not counted as a success.
+Three seeds are a first look; any final claim needs five.
+
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
 the expected-value tipping point. Gives the minimum audit rate that keeps a learning agent honest.
