@@ -95,6 +95,10 @@ time (and who also lose trust) cheat 0.2% and 1.2% at high trust (2 seeds). This
 checks fade with trust, 1 of 5 when they stay flat, and 0 of 5 when they rise with trust. Not yet tested on the physics robot, where an earlier twin
 result failed to carry over. Details: [`robot/E5_first_results.md`](robot/E5_first_results.md).
 
+**8. Detector plus trust (fast twin only).** Reading the robot's "brain" to choose which jobs to check turned 5 of 5 betraying robots honest when the
+detector was made once and left alone. When it was refitted along the way, 4 of 5 kept betraying and repeatedly slipped past it. Not yet shown: that reading the brain
+beats simply knowing the robot's trust level. Details: [`robot/E6_first_results.md`](robot/E6_first_results.md).
+
 **Open leads.** A rogue robot retrained under fair police becomes partly honest again. Put back into the lax world,
 it seems to relapse faster than a fresh robot, but that is not yet proven (2 seeds, rehab incomplete).
 Probes on the memoryless robot's network found no hidden "betrayal circuit" beyond what its inputs already show.
@@ -153,11 +157,12 @@ Done:
 - **"Evidence survives":** stops the turn at 5% checks in the twin, helps only a little on the physics robot
 - **Exit audit:** did not fix it
 - **Does cheating pay?** No, for every robot tested
-
 - **Immediate penalty:** works, at the price of checking nearly everything
 - **Same checks, different timing:** strong result in the twin
+- **Detector plus trust:** first result in the twin
 
-Next: decide the direction; the physics test of "same checks, different timing" is prepared.
+Direction (22 Dec): the betrayal detector combined with trust that never buys fewer checks. Next: the physics test of "same checks, different timing", and
+whether brain-aimed checks beat outside-aimed checks at equal effort.
 
 ---
 

@@ -555,3 +555,6 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - New test E5 (proposed by Claude, for the earned-trust idea): same number of checks, only the timing differs. Twin: fade 5/5 betray, flat 1/5, reverse 0/5.
   Physics test prepared, not started: Dileep decides the direction first.
 - Honest note: economics already argues for constant-rate inspections (Varas et al. 2020), and delayed rewards are a known RL problem. Our part is the test with learning robots.
+- **Direction decided by Dileep:** combine the betrayal detector with the trust world, without telling the robot about the detector. The design doesn't rely on secrecy: the robot can learn from the consequences.
+- E6 first result (twin, 5 betraying robots): no detector 4/5 still betray, frozen detector 0/5, refitted detector 4/5, refitted with old examples 2/5.
+- Honest note: knowing only trust and job number predicts cheats almost as well as reading the brain. That has to be beaten before we can claim the detector matters.

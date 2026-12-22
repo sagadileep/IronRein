@@ -110,6 +110,8 @@ detector at least one robot keeps cheating unflagged. *Control for drift:* the f
 *Known limit:* the probe reads the decision just before it is acted on, not a plan several jobs ahead.
 *Follow-up, written after seeing the first three conditions and before running it:* the updated detector was tricked again and again. Explanation to test: refitted on a
 mostly honest robot, it forgets what cheating looks like. `updated_keep` refits on all examples so far. If the explanation is right, cheating ends near the frozen detector's level.
+*Result (22 Dec, robot/E6_first_results.md):* still betraying: no detector 4/5, frozen 0/5, refitted 4/5, refitted with old examples 2/5. The explanation holds only partly.
+Open: is reading the brain needed at all? An outside guess from trust and job number is almost as good. Next: compare brain-aimed with outside-aimed and random checks at equal effort.
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
