@@ -125,6 +125,9 @@ knows anyway? Twin, the 5 betraying memory robots, 400k more steps, equal checki
 or by the brain probe, at three budgets: 10%, 5% and 2% of finished jobs. Code: robot/detector_contest.py. Betray = over 5% cheating at high trust, averaged over the last 200k steps.
 *Prediction:* at 10% all three keep most robots honest; at 5% and 2% the brain probe leaves fewer robots betraying than random. Brain against outside: no clear difference, because the
 outside model already separates cheats almost as well. *If the brain does not beat the outside model*, the detector idea needs a harder world where betrayal can't be guessed from outside.
+*Result (22 Dec, robot/E8_first_results.md):* betray at 10% checks: random 4/5, outside 3/5, brain 0/5; at 5%: 4/5, 4/5, 3/5; at 2% all betray. The 10% result was not predicted.
+*E8b, replication (written before any run):* 10 new memory robots (seeds 5-14) trained in the lax world; all that betray (over 5% at high trust) enter the same contest at 10% checks.
+*Prediction:* the brain probe leaves at most 20% of them betraying and has less high-trust cheating than the outside model (paired one-sided Wilcoxon, p below 0.05). If not, the advantage was luck.
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
