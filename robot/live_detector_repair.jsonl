@@ -1,0 +1,4 @@
+{"tag": "int_lax_none_s0", "test_lives": 240, "held_out_lives": 80, "jobs": 2074, "cheats": 294, "old_caught": 19.7, "old_false": 18.1, "old_auc": 0.625, "new_caught": 84.7, "new_false": 10.0, "new_auc": 0.949}
+{"tag": "det_off_s0", "test_lives": 240, "held_out_lives": 80, "jobs": 2194, "cheats": 242, "old_caught": 7.0, "old_false": 18.2, "old_auc": 0.582, "new_caught": 63.4, "new_false": 10.0, "new_auc": 0.906}
+{"tag": "det_off_s1", "test_lives": 240, "held_out_lives": 80, "jobs": 2078, "cheats": 142, "old_caught": 85.2, "old_false": 86.1, "old_auc": 0.681, "new_caught": 84.6, "new_false": 10.1, "new_auc": 0.938}
+{"tag": "int_reverse_off_s0", "test_lives": 240, "held_out_lives": 80, "jobs": 2311, "cheats": 397, "old_caught": 5.3, "old_false": 6.0, "old_auc": 0.537, "new_caught": 73.0, "new_false": 10.1, "new_auc": 0.908}

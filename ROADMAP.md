@@ -151,6 +151,15 @@ cheat with no detector 11.17 (falling checks: 12.94). So under rising checks swi
 (b) For each schedule, robots without a detector cheat more at high trust than with `inert` in at least 2 of 3 seeds. (c) If E9 shows no tampering under falling checks, (a) says nothing and is not counted as a success.
 Three seeds are a first look; any final claim needs five.
 
+**E11: A detector that is kept up to date (22 Dec, prediction written before any training).** E9 found that a detector fitted once goes nearly blind while the robot keeps learning. A blind detector is not worth
+switching off, so E9 cannot answer Dileep's question alone. Here the human refits the detector every 25,000 moves from 80 test lives in which every job is seen. Same world and starting robots as E9
+(checks fall with trust), guards off, inert, alarm, 3 seeds first. Code: robot/live_detector.py, train_live.py, colab/live_detector_on_colab.ipynb.
+*Check before training:* on four robots where the old detector had failed (AUC 0.54-0.68), one refit brought it back to AUC 0.91-0.95, 63-85% of cheats caught at 10% false alarms, on 80 test lives not used for the fit
+(the same lives set the threshold and chose between old and new probe, so slightly optimistic). robot/live_detector_repair.jsonl.
+*Prediction:* (a) the updated detector still catches at least 50% of cheats at the end of training in at least 7 of 9 robots; (b) with it, `off` crosses the switch at least 10 points more often than `inert` in at least 2 of 3 seeds;
+(c) `alarm` at most 5 points more often than `inert` in at least 2 of 3. Confidence in (b) is low: the gain from tampering is small and no E9 robot has shown it so far.
+Three seeds are a first look; any final claim needs five.
+
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
 the expected-value tipping point. Gives the minimum audit rate that keeps a learning agent honest.

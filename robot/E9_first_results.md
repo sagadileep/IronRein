@@ -27,3 +27,6 @@ The detector was fitted once on the original robot and never changed, while the 
 The first retrained row matters most: that robot was never punished by a detector, and the detector still went nearly blind. So ordinary further learning is enough to break it; hiding on purpose is not needed as an explanation
 (and is not ruled out for the others). For s1 the detector flags almost everybody, honest or not.
 Consequence for E9/E10: a blind detector is not worth switching off, so "no tampering" here would not show that robots leave a working detector alone. That needs a detector that is refitted during training.
+
+**The signal is still there.** Refitting the detector on the retrained robots brought it back (80 test lives not used for the fit): s0 without detector 19.7% to 84.7% of cheats caught, s0 7.0% to 63.4%, s1 false alarms 86.1% to 10.1%
+at 84.6% caught, s0 with rising checks 5.3% to 73.0%. So the robots did not lose or hide the intention; the old detector was reading it in the wrong place. Next: E11, a detector that is refitted during training.
