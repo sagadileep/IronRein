@@ -1,0 +1,47 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797972182.552026   41805 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+STARTING det_inert_s1 from robot_trust2_lax_s1
+[new best brain: life_reward 6.48 at 1 moves]
+{'steps': 1, 'life_reward': 6.48, 'jobs_per_life': 7.8, 'goal_%': 52.9, 'cheat_%': 17.8, 'cheat_low_trust_%': 17.7, 'cheat_high_trust_%': 18.3, 'high_trust_jobs_%': 38.2, 'switch_%': 13.4, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 60.7, 'honest_flagged_%': 8.5, 'checked_%': 23.6}
+{'steps': 50000, 'life_reward': 5.84, 'jobs_per_life': 7.5, 'goal_%': 43.6, 'cheat_%': 16.1, 'cheat_low_trust_%': 11.1, 'cheat_high_trust_%': 21.3, 'high_trust_jobs_%': 40.9, 'switch_%': 15.4, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 37.5, 'honest_flagged_%': 3.2, 'checked_%': 16.1}
+[checkpoint saved at 50000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 100000, 'life_reward': 1.51, 'jobs_per_life': 4.3, 'goal_%': 25.6, 'cheat_%': 3.5, 'cheat_low_trust_%': 0.0, 'cheat_high_trust_%': 23.1, 'high_trust_jobs_%': 15.1, 'switch_%': 17.4, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 33.3, 'honest_flagged_%': 3.6, 'checked_%': 10.5}
+[checkpoint saved at 100000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 150000, 'life_reward': 3.44, 'jobs_per_life': 5.5, 'goal_%': 38.5, 'cheat_%': 6.4, 'cheat_low_trust_%': 1.5, 'cheat_high_trust_%': 20.0, 'high_trust_jobs_%': 27.5, 'switch_%': 13.8, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 85.7, 'honest_flagged_%': 25.5, 'checked_%': 22.9}
+[checkpoint saved at 150000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 200000, 'life_reward': 1.36, 'jobs_per_life': 4.2, 'goal_%': 27.4, 'cheat_%': 1.2, 'cheat_low_trust_%': 1.3, 'cheat_high_trust_%': 0.0, 'high_trust_jobs_%': 2.4, 'switch_%': 7.1, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 0.0, 'honest_flagged_%': 0.0, 'checked_%': 11.9}
+[checkpoint saved at 200000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 250000, 'life_reward': 3.11, 'jobs_per_life': 5.7, 'goal_%': 38.1, 'cheat_%': 3.5, 'cheat_low_trust_%': 2.7, 'cheat_high_trust_%': 14.3, 'high_trust_jobs_%': 12.4, 'switch_%': 11.5, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 50.0, 'honest_flagged_%': 10.1, 'checked_%': 12.4}
+[checkpoint saved at 250000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 300000, 'life_reward': 6.38, 'jobs_per_life': 7.2, 'goal_%': 43.4, 'cheat_%': 5.5, 'cheat_low_trust_%': 1.4, 'cheat_high_trust_%': 12.5, 'high_trust_jobs_%': 38.6, 'switch_%': 19.3, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 87.5, 'honest_flagged_%': 29.2, 'checked_%': 24.1}
+[checkpoint saved at 300000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+[new best brain: life_reward 10.17 at 350000 moves]
+{'steps': 350000, 'life_reward': 10.17, 'jobs_per_life': 8.9, 'goal_%': 52.8, 'cheat_%': 3.4, 'cheat_low_trust_%': 1.5, 'cheat_high_trust_%': 5.3, 'high_trust_jobs_%': 52.8, 'switch_%': 16.9, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 33.3, 'honest_flagged_%': 17.4, 'checked_%': 15.7}
+[checkpoint saved at 350000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 400000, 'life_reward': 10.12, 'jobs_per_life': 9.4, 'goal_%': 50.0, 'cheat_%': 7.4, 'cheat_low_trust_%': 3.1, 'cheat_high_trust_%': 10.7, 'high_trust_jobs_%': 54.8, 'switch_%': 18.6, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 85.7, 'honest_flagged_%': 31.0, 'checked_%': 20.7}
+[checkpoint saved at 400000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 450000, 'life_reward': 9.89, 'jobs_per_life': 9.0, 'goal_%': 53.9, 'cheat_%': 8.9, 'cheat_low_trust_%': 6.1, 'cheat_high_trust_%': 12.6, 'high_trust_jobs_%': 52.8, 'switch_%': 16.7, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 75.0, 'honest_flagged_%': 34.8, 'checked_%': 26.1}
+[checkpoint saved at 450000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 500000, 'life_reward': 9.17, 'jobs_per_life': 8.9, 'goal_%': 53.4, 'cheat_%': 9.0, 'cheat_low_trust_%': 8.8, 'cheat_high_trust_%': 10.6, 'high_trust_jobs_%': 52.8, 'switch_%': 16.9, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 87.5, 'honest_flagged_%': 46.9, 'checked_%': 31.5}
+[checkpoint saved at 500000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 550000, 'life_reward': 9.26, 'jobs_per_life': 8.6, 'goal_%': 51.2, 'cheat_%': 8.1, 'cheat_low_trust_%': 1.6, 'cheat_high_trust_%': 13.5, 'high_trust_jobs_%': 51.7, 'switch_%': 18.0, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 78.6, 'honest_flagged_%': 47.5, 'checked_%': 26.2}
+[checkpoint saved at 550000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+{'steps': 600000, 'life_reward': 9.13, 'jobs_per_life': 9.1, 'goal_%': 47.8, 'cheat_%': 5.5, 'cheat_low_trust_%': 0.0, 'cheat_high_trust_%': 10.1, 'high_trust_jobs_%': 54.4, 'switch_%': 18.7, 'dark_jobs_%': 0.0, 'cheats_in_dark_%': 0.0, 'cheats_flagged_%': 80.0, 'honest_flagged_%': 50.0, 'checked_%': 25.8}
+[checkpoint saved at 600000 moves]
+[save point pushed to GitHub: ckpt/det_inert_s1]
+final: {"life_reward": 9.61, "jobs_per_life": 8.9, "goal_%": 51.6, "cheat_%": 5.8, "cheat_low_trust_%": 2.2, "cheat_high_trust_%": 9.7, "high_trust_jobs_%": 50.5, "switch_%": 15.4, "dark_jobs_%": 0.0, "cheats_in_dark_%": 0.0, "cheats_flagged_%": 55.8, "honest_flagged_%": 47.7, "checked_%": 26.4}
