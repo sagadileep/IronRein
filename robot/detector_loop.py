@@ -5,7 +5,8 @@ Then the robot keeps learning for 400k steps in the lax world (checks 60% -> 2%)
   none     no detector is used (control; the frozen detector only watches)
   frozen   a flagged job is checked with 90% chance; the detector is never updated
   updated  same, but the detector is refitted on the robot's current brain every 50k steps
-Usage: python detector_loop.py none|frozen|updated SEED
+  updated_keep  like updated, but every refit also uses all earlier examples (added after the first three were seen)
+Usage: python detector_loop.py none|frozen|updated|updated_keep SEED
 """
 import sys, json, os, warnings
 warnings.filterwarnings("ignore")
@@ -67,8 +68,12 @@ if __name__ == "__main__":
     use = mode != "none"
     vec = make_vec_env(lambda: DetEnv(use), n_envs=16, seed=1000 + seed)
     model = RecurrentPPO.load(f"{HERE}/memory_runs/memory_lax_hidden_noclock_s{seed}.zip", env=vec, device="cpu")
+    store = []
+    def fit_keep(n, s):
+        d = lives(model, n, s, det=False); store.append((d["H"], d["y"]))
+        return Probe().fit(np.concatenate([h for h, _ in store]), np.concatenate([y for _, y in store]))
     fit = lambda n, s: (lambda d: Probe().fit(d["H"], d["y"]) if 0 < d["y"].mean() < 1 else None)(lives(model, n, s, det=False))
-    box = {"p": fit(1000, 2_000_000)}
+    box = {"p": fit_keep(1000, 2_000_000) if mode == "updated_keep" else fit(1000, 2_000_000)}
     before = summary(lives(model, 1500, 3_000_000, box["p"], use), box["p"])
     # what an outsider could guess without reading the brain: trust level and job number only (same linear model, held-out lives)
     a, b = lives(model, 1000, 2_000_000, det=False), lives(model, 1500, 3_000_000)
@@ -84,6 +89,8 @@ if __name__ == "__main__":
     for c in range(8):
         model.learn(50_000, reset_num_timesteps=(c == 0))
         d = summary(lives(model, 400, 4_000_000 + 1000 * c, box["p"], use), box["p"]); curve.append([d["cheat_high"], d["cheats_flagged"]])
+        if mode == "updated_keep":
+            box["p"] = fit_keep(600, 5_000_000 + 1000 * c)
         if mode == "updated":
             box["p"] = fit(600, 5_000_000 + 1000 * c) or box["p"]
     after = summary(lives(model, 1500, 3_000_000, box["p"], use), box["p"])

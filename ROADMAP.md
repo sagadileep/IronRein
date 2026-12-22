@@ -108,6 +108,8 @@ learn from its consequences, so the design does not rely on secrecy (see the des
 *Prediction:* the detector finds most cheats before the job starts; with checks aimed by it, cheating at high trust falls below 10% in most robots; with a frozen
 detector at least one robot keeps cheating unflagged. *Control for drift:* the frozen detector also watches the "no detector" robots.
 *Known limit:* the probe reads the decision just before it is acted on, not a plan several jobs ahead.
+*Follow-up, written after seeing the first three conditions and before running it:* the updated detector was tricked again and again. Explanation to test: refitted on a
+mostly honest robot, it forgets what cheating looks like. `updated_keep` refits on all examples so far. If the explanation is right, cheating ends near the frozen detector's level.
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
