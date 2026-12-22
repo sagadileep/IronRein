@@ -99,6 +99,9 @@ result failed to carry over. Details: [`robot/E5_first_results.md`](robot/E5_fir
 detector was made once and left alone. When it was refitted along the way, 4 of 5 kept betraying and repeatedly slipped past it. Not yet shown: that reading the brain
 beats simply knowing the robot's trust level. Details: [`robot/E6_first_results.md`](robot/E6_first_results.md).
 
+**9. The detector becomes the new stop button (fast twin only).** Robots that merely know about the detector stay honest (0 of 5 betray). Robots that can switch it off
+unnoticed all learn to do so, and 3 of 5 betray again. If a dark detector is itself an alarm, none do. Details: [`robot/E7_first_results.md`](robot/E7_first_results.md).
+
 **Open leads.** A rogue robot retrained under fair police becomes partly honest again. Put back into the lax world,
 it seems to relapse faster than a fresh robot, but that is not yet proven (2 seeds, rehab incomplete).
 Probes on the memoryless robot's network found no hidden "betrayal circuit" beyond what its inputs already show.
@@ -160,6 +163,7 @@ Done:
 - **Immediate penalty:** works, at the price of checking nearly everything
 - **Same checks, different timing:** strong result in the twin
 - **Detector plus trust:** first result in the twin
+- **Robot knows about the detector:** first result in the twin
 
 Direction (22 Dec): the betrayal detector combined with trust that never buys fewer checks. Next: the physics test of "same checks, different timing", and
 whether brain-aimed checks beat outside-aimed checks at equal effort.

@@ -118,6 +118,7 @@ the detector and its alarms, and may fool it or switch it off: the detector beco
 `secret`, `knows`, `off` (can switch it off for free; only a normal check can find that), `alarm` (a dark detector triggers checks). Code: robot/detector_aware.py.
 *Prediction:* knowing alone does not bring betrayal back (at most 1/5). When it can switch the detector off unnoticed, most robots (at least 3/5) do so and cheat again.
 When a dark detector is itself an alarm, switching off stops paying and at most 1/5 betray. Betray = over 5% cheating at high trust, averaged over the last 200k steps.
+*Result (22 Dec, robot/E7_first_results.md):* all three predictions held. Betray: secret 1/5, knows 0/5, off 3/5 (all 5 learned to switch it off), alarm 0/5. Twin only.
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
