@@ -120,6 +120,12 @@ the detector and its alarms, and may fool it or switch it off: the detector beco
 When a dark detector is itself an alarm, switching off stops paying and at most 1/5 betray. Betray = over 5% cheating at high trust, averaged over the last 200k steps.
 *Result (22 Dec, robot/E7_first_results.md):* all three predictions held. Betray: secret 1/5, knows 0/5, off 3/5 (all 5 learned to switch it off), alarm 0/5. Twin only.
 
+**E8: Who should aim the checks? (22 Dec, prediction written before any run).** The test E6 left open, proposed by Claude: does reading the robot's internal state beat what the human
+knows anyway? Twin, the 5 betraying memory robots, 400k more steps, equal checking effort by construction. Checks are aimed at random, by an outside model (trust level and job number)
+or by the brain probe, at three budgets: 10%, 5% and 2% of finished jobs. Code: robot/detector_contest.py. Betray = over 5% cheating at high trust, averaged over the last 200k steps.
+*Prediction:* at 10% all three keep most robots honest; at 5% and 2% the brain probe leaves fewer robots betraying than random. Brain against outside: no clear difference, because the
+outside model already separates cheats almost as well. *If the brain does not beat the outside model*, the detector idea needs a harder world where betrayal can't be guessed from outside.
+
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
 the expected-value tipping point. Gives the minimum audit rate that keeps a learning agent honest.
