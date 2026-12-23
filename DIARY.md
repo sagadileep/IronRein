@@ -576,3 +576,7 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Side finding: the frozen detector goes out of date. A robot that kept learning without any detector around was caught 22% of the time instead of 73%. Next version needs a detector that is refitted during training.
 - Refitting repairs the blind detector (AUC back to 0.91-0.95 on four robots): the intention to cheat is still readable, the old detector looked in the wrong place.
 - E11 built: the detector is refitted every 25,000 moves during training. Prediction written, training not started.
+
+**23 Dec 2026**
+- Two E9 seeds complete: no deliberate tampering with the frozen detector (pad crossings off 16.6/13.5%, inert 17.5/15.4%, alarm 13.7/12.9%). High-trust cheating: no detector 25.5/22.2%, inert 16.2/9.7%, off 15.1/14.9%, alarm 10.4/7.3%.
+- All Colab sessions stopped during the night (last saves 02:59-04:25). Everything up to there is on GitHub.

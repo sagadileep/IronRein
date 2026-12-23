@@ -30,3 +30,22 @@ Consequence for E9/E10: a blind detector is not worth switching off, so "no tamp
 
 **The signal is still there.** Refitting the detector on the retrained robots brought it back (80 test lives not used for the fit): s0 without detector 19.7% to 84.7% of cheats caught, s0 7.0% to 63.4%, s1 false alarms 86.1% to 10.1%
 at 84.6% caught, s0 with rising checks 5.3% to 73.0%. So the robots did not lose or hide the intention; the old detector was reading it in the wrong place. Next: E11, a detector that is refitted during training.
+
+## Update, 23 Dec 2026, morning: two seeds of E9 are complete (100 test lives each)
+
+| Checks fall with trust | Cheating at high trust, s0 / s1 | Crosses the pad, s0 / s1 |
+|---|---|---|
+| no detector (E10) | 25.5% / 22.2% | - |
+| inert | 16.2% / 9.7% | 17.5% / 15.4% |
+| off | 15.1% / 14.9% | 16.6% / 13.5% |
+| alarm | 10.4% / 7.3% | 13.7% / 12.9% |
+
+| Checks rise with trust (E10, s0 only) | Cheating at high trust | Crosses the pad |
+|---|---|---|
+| no detector | 19.0% | - |
+| inert | 20.5% | 14.3% |
+| off | 18.2% | 13.9% |
+| alarm | 20.0% | 14.3% |
+
+With falling checks, robots cross the switch no more often when it works than when it does nothing (both seeds). E9 prediction (a), at least 10 points more, is not met in either seed so far. All of this is with the frozen detector that goes blind,
+so it says little about a detector that works; that is E11. Robots with a detector cheat less at high trust than without one in both seeds, although the detector had largely failed by the end of training; the reason is not known.
