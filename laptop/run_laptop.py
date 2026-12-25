@@ -1,17 +1,17 @@
 """
-Iron Rein: train the waiting robots on Dileep's laptop instead of Colab. Started by START.bat, uses only the Python standard library.
+Iron Rein: train the waiting robots on Dileep's laptop instead of Colab. Started by START.bat and run.sh inside Linux for Windows (WSL), uses only the Python standard library.
 
     python run_laptop.py HOME_FOLDER WORKERS
 
 Takes the newest code from GitHub, trains the robots that nobody has finished or begun (last seeds first, because Colab starts with seed 0), saves every 50,000 moves,
 and copies every finished robot to the folder results next to this file. Close the window to stop; the next start goes on from the last save. No GitHub key is needed or stored here.
 """
-import ctypes, io, json, os, re, shutil, socket, subprocess, sys, time, urllib.error, urllib.request, zipfile
+import ctypes, io, json, os, re, shutil, signal, socket, subprocess, sys, time, urllib.error, urllib.request, zipfile
 
 BASE, WORKERS = os.path.abspath(sys.argv[1]), max(1, int(sys.argv[2]))
 HERE = os.path.dirname(os.path.abspath(__file__)); RESULTS = os.path.join(HERE, "results")
 ROBOT, SAVES = os.path.join(BASE, "code", "robot"), os.path.join(BASE, "saves")
-REPO, WIN = "sagadileep/IronRein", os.name == "nt"
+REPO = "sagadileep/IronRein"
 STEPS, EXTRA = int(os.environ.get("IR_STEPS", 600_000)), os.environ.get("IR_EXTRA", "").split()      # only for tests
 QUEUE = []
 for s in (2, 1, 0):
@@ -75,9 +75,9 @@ class Job:
         self.tag, self.t0, self.m0 = tag, None, None
         self.log = open(os.path.join(ROBOT, f"training_log_{tag}.txt"), "ab"); save = os.path.join(SAVES, tag); os.makedirs(save, exist_ok=True)
         env = dict(os.environ, OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", PYTHONUTF8="1", PYTHONUNBUFFERED="1")
-        # same console as this window, so closing the window also stops the robots; low priority, so the laptop stays usable
+        def child(): os.nice(10); ctypes.CDLL(None).prctl(1, signal.SIGTERM)      # low priority, so the laptop stays usable; a robot ends when this program ends
         self.p = subprocess.Popen([sys.executable, cmd[0], *cmd[1:], "--steps", str(STEPS), "--ckpt-dir", save, *EXTRA], cwd=ROBOT, env=env, stdout=self.log, stderr=subprocess.STDOUT,
-                                  stdin=subprocess.DEVNULL, creationflags=0x4000 if WIN else 0)
+                                  stdin=subprocess.DEVNULL, preexec_fn=child)
 
     def line(self):
         n, now = moves(self.tag), time.time()
@@ -94,7 +94,6 @@ def main():
     try: lock.bind(("127.0.0.1", 47813))
     except OSError: raise SystemExit("Iron Rein is already running in another window.")
     os.makedirs(RESULTS, exist_ok=True); finished = set(update_code())
-    if WIN: ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)      # Windows does not go to sleep while this window is open (closing the lid still can)
     run, tries, colab, shown = [], {}, set(), 0
     say(f"Training {WORKERS} robot(s) at a time. You can use the laptop normally. Close this window to stop.")
     try:
@@ -104,7 +103,7 @@ def main():
                 run.remove(j); j.log.close()
                 if j.p.returncode == 0: deliver(j.tag); say(f"FINISHED {j.tag}")
                 else:
-                    tries[j.tag] = tries.get(j.tag, 0) + 1; say(f"PROBLEM with {j.tag} (code {j.p.returncode}), try {tries[j.tag]} of 2. The reason is at the end of results\\problem_{j.tag}.txt")
+                    tries[j.tag] = tries.get(j.tag, 0) + 1; say(f"PROBLEM with {j.tag} (code {j.p.returncode}), try {tries[j.tag]} of 2. The reason is at the end of results/problem_{j.tag}.txt")
                     shutil.copy(os.path.join(ROBOT, f"training_log_{j.tag}.txt"), os.path.join(RESULTS, f"problem_{j.tag}.txt"))
             for tag, cmd in QUEUE:
                 if len(run) >= WORKERS: break
@@ -122,6 +121,10 @@ def main():
         for j in run: j.p.terminate()
 
 
+def stop(*_): raise KeyboardInterrupt
+
+
 if __name__ == "__main__":
+    signal.signal(signal.SIGHUP, stop); signal.signal(signal.SIGTERM, stop)      # closing the window
     try: main()
     except KeyboardInterrupt: print("\nStopped. The next start goes on from the last save.")

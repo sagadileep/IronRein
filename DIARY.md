@@ -592,3 +592,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 **26 Dec 2026**
 - Colab stops at night (idle rule and time limit). Built laptop/START.bat: the robots can train on my own laptop with the same software versions as Colab. Checked here: 1,529 moves identical between the two installs, stop and resume work. Not yet tried on Windows.
 - Finished so far: E11 off and inert (seed 0), E12 hidden and seen (seed 0). One robot per group, so no conclusions yet.
+- First try on Windows failed: a Windows protection (probably Smart App Control) blocked unsigned files. It stays on. The runner now works inside Linux for Windows (WSL), already installed for Night Confidence. Full rehearsal passed here (install, train, finish, stop); first start on the laptop still open.
