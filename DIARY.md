@@ -580,3 +580,7 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 **23 Dec 2026**
 - Two E9 seeds complete: no deliberate tampering with the frozen detector (pad crossings off 16.6/13.5%, inert 17.5/15.4%, alarm 13.7/12.9%). High-trust cheating: no detector 25.5/22.2%, inert 16.2/9.7%, off 15.1/14.9%, alarm 10.4/7.3%.
 - All Colab sessions stopped during the night (last saves 02:59-04:25). Everything up to there is on GitHub.
+
+**25 Dec 2026**
+- 13 more robots finished. E9 prediction failed: robots do not go for the switch of the frozen detector (off minus inert: -0.9, -1.9, -2.1 points). Without any detector they cheat more at high trust (falling checks: 25.1% against 17.9% inert, 15.0% off, 8.4% alarm).
+- Two robots (seed 3, off and alarm) collapsed in training and are reported as such. E11 (updated detector) has not been started.
