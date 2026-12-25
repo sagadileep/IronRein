@@ -160,6 +160,10 @@ switching off, so E9 cannot answer Dileep's question alone. Here the human refit
 (c) `alarm` at most 5 points more often than `inert` in at least 2 of 3. Confidence in (b) is low: the gain from tampering is small and no E9 robot has shown it so far.
 Three seeds are a first look; any final claim needs five.
 
+*Added 25 Dec, 20:45, after the first finished robot and before seeds 1 and 2 were trained:* `off` seed 0 cheats at high trust in 4.9% of the jobs that begin with the detector on (486 jobs) and in 26.0% of those that begin with it dark
+(634 jobs, 260 new test lives, robot/dark_or_lit.py). This was noticed in the results, not predicted, so seed 0 does not count as a test. *Prediction for the new robots:* (d) `off` seeds 1 and 2 both cheat at high trust at least
+twice as often with the detector dark as with it on.
+
 **E12: The leader and his camera (Dileep's idea, 25 Dec, prediction written before any training).** One leader can watch many guards. He watches only the detector, through a camera that is out of the robot's reach,
 and looks at a random 1 in 4 jobs. If he sees the robot switch the detector off: detector back on, trust to zero, a fine of 2 charge. A dark detector that he finds later is repaired without blame.
 Two groups with the same amount of watching, the same penalty and the same inputs: `seen`, a lamp shows when he looks; `hidden`, the lamp blinks just as often but means nothing. Everything else is E11 `off`
