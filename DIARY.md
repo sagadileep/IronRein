@@ -584,3 +584,6 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 **25 Dec 2026**
 - 13 more robots finished. E9 prediction failed: robots do not go for the switch of the frozen detector (off minus inert: -0.9, -1.9, -2.1 points). Without any detector they cheat more at high trust (falling checks: 25.1% against 17.9% inert, 15.0% off, 8.4% alarm).
 - Two robots (seed 3, off and alarm) collapsed in training and are reported as such. E11 (updated detector) has not been started.
+- E11 started in the afternoon. First robot at 350,000 of 600,000 moves at 17:35; the updated detector catches 60-80% of cheats after each refit.
+- Dileep's new idea, E12: retraining the detector is not a strong protection. Instead one leader watches all guards through a camera and nobody knows when he looks. Built today: the leader looks at 1 in 4 jobs, a lamp either tells the truth or means nothing.
+- Hand-driven check: tampering while the lamp is off gives 10.81 per life if the lamp is true (honest 10.22) and 6.65 if it means nothing. Rules tested on 197 forced crossings per group. Prediction written, training not started.
