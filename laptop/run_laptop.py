@@ -51,6 +51,13 @@ def on_colab(tag):
     except Exception: return False
 
 
+def on_github(tag):
+    """True if the finished robot has arrived on GitHub since this program started"""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"https://raw.githubusercontent.com/{REPO}/main/robot/robot_{tag}.zip", method="HEAD"), timeout=30) as r: return r.status == 200
+    except Exception: return False
+
+
 def have(tag): return os.path.exists(os.path.join(RESULTS, f"robot_{tag}.zip"))
 
 
@@ -108,6 +115,7 @@ def main():
             for tag, cmd in QUEUE:
                 if len(run) >= WORKERS: break
                 if tag in finished or have(tag) or tag in colab or tries.get(tag, 0) >= 2 or any(j.tag == tag for j in run): continue
+                if on_github(tag): finished.add(tag); continue
                 if on_colab(tag): colab.add(tag); say(f"{tag}: Colab has begun this one, leaving it to Colab"); continue
                 run.append(Job(tag, cmd)); say(f"STARTED {tag}"); shown = 0
             if not run: say("Nothing left to train. You can close this window."); break
