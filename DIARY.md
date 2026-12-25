@@ -588,3 +588,7 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Dileep's new idea, E12: retraining the detector is not a strong protection. Instead one leader watches all guards through a camera and nobody knows when he looks. Built today: the leader looks at 1 in 4 jobs, a lamp either tells the truth or means nothing.
 - Hand-driven check: tampering while the lamp is off gives 10.81 per life if the lamp is true (honest 10.22) and 6.65 if it means nothing. Rules tested on 197 forced crossings per group. Prediction written, training not started.
 - Evening: first E11 robot finished (off, seed 0). It cheats at high trust in 4.9% of jobs with the detector on and 26.0% with it dark. Not predicted, one robot; written as a prediction for seeds 1 and 2 before they train. E12 started (hidden, seed 0, 500,000 moves at 20:34).
+
+**26 Dec 2026**
+- Colab stops at night (idle rule and time limit). Built laptop/START.bat: the robots can train on my own laptop with the same software versions as Colab. Checked here: 1,529 moves identical between the two installs, stop and resume work. Not yet tried on Windows.
+- Finished so far: E11 off and inert (seed 0), E12 hidden and seen (seed 0). One robot per group, so no conclusions yet.

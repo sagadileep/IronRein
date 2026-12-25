@@ -7,3 +7,5 @@ robot/turn_build/find*.py
 robot/turn_build/render.py
 robot/turn_build/jobs.json
 docs/__pycache__/
+laptop/results/
+laptop/__pycache__/
