@@ -597,3 +597,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Morning: 13 of 15 robots finished. My laptop trained eight robots overnight (one of them also on Colab, same result). Colab stopped around 02:00.
 - E11: no deliberate tampering with a working detector (prediction failed). E12: the leader does not keep robots off the switch (prediction failed), but with him the detector is dark in 13% instead of 32% of jobs and trusted robots cheat about half as often. Not predicted, needs its own test.
 - The "cheats five times more in the dark" finding of yesterday did not repeat at that size: 1.6 times in the next robot.
+- E12 `hidden` seed 1 finished: 3.7% cheating at high trust, 15.3% pad crossings. All three `hidden` robots are at 3.7-9.0%.
+- Decided with Dileep: E13, the price test. Built price_env.py with an invisible ghost pad as each robot's own accident rate. The three `hidden` robots hit the real switch as often as the invisible one, so it was clumsiness. Prediction and stop rule written, 27 robots for the laptop.

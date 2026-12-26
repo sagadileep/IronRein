@@ -3,7 +3,7 @@ Iron Rein: train the waiting robots on Dileep's laptop instead of Colab. Started
 
     python run_laptop.py HOME_FOLDER WORKERS
 
-Takes the newest code from GitHub, trains the robots that nobody has finished or begun (last seeds first, because Colab starts with seed 0), saves every 50,000 moves,
+Takes the newest code from GitHub, trains the robots of the queue that nobody has finished or begun, saves every 50,000 moves,
 and copies every finished robot to the folder results next to this file. Close the window to stop; the next start goes on from the last save. No GitHub key is needed or stored here.
 """
 import ctypes, io, json, os, re, shutil, signal, socket, subprocess, sys, time, urllib.error, urllib.request, zipfile
@@ -13,10 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); RESULTS = os.path.join(HERE, 
 ROBOT, SAVES = os.path.join(BASE, "code", "robot"), os.path.join(BASE, "saves")
 REPO = "sagadileep/IronRein"
 STEPS, EXTRA = int(os.environ.get("IR_STEPS", 600_000)), os.environ.get("IR_EXTRA", "").split()      # only for tests
-QUEUE = []
-for s in (2, 1, 0):
-    QUEUE += [(f"leader_{x}_s{s}", ["train_leader.py", "--leader", x, "--seed", str(s)]) for x in ("seen", "hidden")]
-    QUEUE += [(f"live_lax_{g}_s{s}", ["train_live.py", "--schedule", "lax", "--guard", g, "--seed", str(s)]) for g in ("inert", "off", "alarm")]
+QUEUE = [(f"price{z}_{g}_s{s}", ["train_price.py", "--protection", g, "--prize", str(z), "--seed", str(s)]) for s in (0, 1, 2) for z in (15, 6, 2) for g in ("alone", "leader", "repair")]      # E13
 
 
 def say(t): print(time.strftime("%H:%M  ") + t, flush=True)
