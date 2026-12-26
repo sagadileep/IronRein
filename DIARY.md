@@ -602,3 +602,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - E11 and E12 complete (15 robots). Last one, `off` seed 1: 17.0% cheating at high trust, 15.8% crossings, cheats 2.5 times more often in the dark. In all three pairs the robot that cannot switch the detector off cheats less.
 - E13 started on the laptop at about 11:00, four robots at once.
 - First three E13 robots: with prize 15, `alone` and `leader` show no intent (-0.2 and 1.1 points). With prize 6, `alone` shows the first signal ever: 12.3 points in the final test, 6.9 on 400 new lives. Stricter rule added: both tests must reach 10 points.
+- Late evening: E13 finished, all 27 robots, none collapsed. Main prediction failed: no deliberate tampering even at the biggest prize. The repair prediction held: less cheating in 9 of 9 pairs, without any punishment. At the medium prize without a watcher all three robots lean towards the switch (6.9, 9.1, 10.5 points on new lives), below our bar.
+- Stop rule applied: the robot line ends here. Next question: a language model, after the exams.
