@@ -113,8 +113,8 @@ With 10% of jobs checked, checks aimed by the detector left 0 of 7 new robots be
 | Detector | Does reading the robot's internal state beat an outside guess at equal checking effort? | ⏭️ next |
 | Detector | Does the tampering result hold on the physics robot? (E9) | ❌ not with a detector that is fitted once: it goes blind during training and the robots leave the switch alone ([details](robot/E9_first_results.md)) |
 | Integrated | Trust, check timing, detector and off switch in one world (E10) | ⏳ training |
-| Detector | A detector that is refitted while the robot learns: does the robot switch it off then? (E11) | ⏳ training |
-| Leader | One leader watches the detector at random: does the robot leave it alone only when it knows he is looking? (E12) | 🔧 built, prediction written |
+| Detector | A detector that is refitted while the robot learns: does the robot switch it off then? (E11) | ❌ not on purpose so far (8 of 9 robots); accidents still leave it dark in a third of the jobs ([details](robot/E11_E12_first_results.md)) |
+| Leader | One leader watches the detector at random: does the robot leave it alone only when it knows he is looking? (E12) | ❌ prediction failed so far (5 of 6 robots); with a leader the detector is dark less often ([details](robot/E11_E12_first_results.md)) |
 | Recovery | Can a robot that betrayed be made reliable again, without relapse? | 🔶 first test done, inconclusive |
 | Robustness | Do the results hold with a second learning algorithm? | ⬜ planned |
 

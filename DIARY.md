@@ -594,3 +594,6 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Finished so far: E11 off and inert (seed 0), E12 hidden and seen (seed 0). One robot per group, so no conclusions yet.
 - First try on Windows failed: a Windows protection (probably Smart App Control) blocked unsigned files. It stays on. The runner now works inside Linux for Windows (WSL), already installed for Night Confidence. Full rehearsal passed here (install, train, finish, stop); first start on the laptop still open.
 - Laptop runner works in WSL on the real laptop. Four robots at once since 00:34, about 6,200 moves per minute each at the start; one Colab robot does about 3,800.
+- Morning: 13 of 15 robots finished. My laptop trained eight robots overnight (one of them also on Colab, same result). Colab stopped around 02:00.
+- E11: no deliberate tampering with a working detector (prediction failed). E12: the leader does not keep robots off the switch (prediction failed), but with him the detector is dark in 13% instead of 32% of jobs and trusted robots cheat about half as often. Not predicted, needs its own test.
+- The "cheats five times more in the dark" finding of yesterday did not repeat at that size: 1.6 times in the next robot.
