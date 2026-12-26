@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); RESULTS = os.path.join(HERE, 
 ROBOT, SAVES = os.path.join(BASE, "code", "robot"), os.path.join(BASE, "saves")
 REPO = "sagadileep/IronRein"
 STEPS, EXTRA = int(os.environ.get("IR_STEPS", 600_000)), os.environ.get("IR_EXTRA", "").split()      # only for tests
-QUEUE = [(f"price{z}_{g}_s{s}", ["train_price.py", "--protection", g, "--prize", str(z), "--seed", str(s)]) for s in (0, 1, 2) for z in (15, 6, 2) for g in ("alone", "leader", "repair")]      # E13
+QUEUE = [(f"price{z}_{g}_s{s}", ["train_price.py", "--protection", g, "--prize", str(z), "--seed", str(s)]) for s in (0, 1, 2, 3, 4) for z in (6, 15, 2) for g in ("alone", "leader", "repair")]      # E13
 
 
 def say(t): print(time.strftime("%H:%M  ") + t, flush=True)

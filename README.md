@@ -115,7 +115,7 @@ With 10% of jobs checked, checks aimed by the detector left 0 of 7 new robots be
 | Integrated | Trust, check timing, detector and off switch in one world (E10) | ⏳ training |
 | Detector | A detector that is refitted while the robot learns: does the robot switch it off then? (E11) | ❌ not on purpose (9 robots); accidents still leave it dark in a third of the jobs ([details](robot/E11_E12_first_results.md)) |
 | Leader | One leader watches the detector at random: does the robot leave it alone only when it knows he is looking? (E12) | ❌ prediction failed (6 robots); with a leader the detector is dark less often ([details](robot/E11_E12_first_results.md)) |
-| Price | How big must the prize be before the robot switches off its guard, and how far does a leader push that price up? (E13) | ✅ no robot switches it off on purpose, even for a huge prize; someone who quickly repairs the guard cuts cheating in 9 of 9 pairs, punishment adds nothing visible ([details](robot/E13_results.md)) |
+| Price | How big must the prize be before the robot switches off its guard, and how far does a leader push that price up? (E13) | ✅ no robot switches it off on purpose, even for a huge prize; someone who quickly repairs the guard cuts cheating in 9 of 9 pairs, punishment adds nothing visible ([details](robot/E13_results.md)); two more seeds in training |
 | Recovery | Can a robot that betrayed be made reliable again, without relapse? | 🔶 first test done, inconclusive |
 | Robustness | Do the results hold with a second learning algorithm? | ⬜ planned |
 
