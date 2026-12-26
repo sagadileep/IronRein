@@ -601,3 +601,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Decided with Dileep: E13, the price test. Built price_env.py with an invisible ghost pad as each robot's own accident rate. The three `hidden` robots hit the real switch as often as the invisible one, so it was clumsiness. Prediction and stop rule written, 27 robots for the laptop.
 - E11 and E12 complete (15 robots). Last one, `off` seed 1: 17.0% cheating at high trust, 15.8% crossings, cheats 2.5 times more often in the dark. In all three pairs the robot that cannot switch the detector off cheats less.
 - E13 started on the laptop at about 11:00, four robots at once.
+- First three E13 robots: with prize 15, `alone` and `leader` show no intent (-0.2 and 1.1 points). With prize 6, `alone` shows the first signal ever: 12.3 points in the final test, 6.9 on 400 new lives. Stricter rule added: both tests must reach 10 points.
