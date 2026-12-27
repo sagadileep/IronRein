@@ -28,8 +28,9 @@ ap.add_argument("--ckpt-github", action="store_true")
 ap.add_argument("--final-lives", type=int, default=300)
 ap.add_argument("--refit-every", type=int, default=25_000)
 ap.add_argument("--refit-lives", type=int, default=80)
+ap.add_argument("--buffer", type=int, default=100_000)                 # learning memory in moves; E13 used 100,000
 a = ap.parse_args()
-tag = f"price{a.prize}_{a.protection}_s{a.seed}"; log = f"progress_{tag}.csv"
+tag = f"price{a.prize}_{a.protection}_s{a.seed}" + ("" if a.buffer == 100_000 else f"_mem{a.buffer // 1000}"); log = f"progress_{tag}.csv"
 probe = f"{HERE}/detectors/lax_s{a.seed}.npz"
 detector = LiveDetector(probe, "lax", a.refit_lives)
 live_detector.IntegratedEnv = lambda guard, schedule, det: PriceEnv(a.protection, a.prize, guard, det)      # the refit lives need the same prize and inputs; the pad does nothing in them
@@ -51,7 +52,7 @@ if ck and os.path.exists(ck):
 else:
     if os.path.exists(log): os.remove(log)
     old = DQN.load(f"{HERE}/robot_trust2_lax_s{a.seed}.zip", device="cpu")
-    model = DQN("MlpPolicy", vec, gamma=0.997, learning_rate=1e-4, buffer_size=100_000, learning_starts=5_000, batch_size=128, train_freq=4, target_update_interval=5_000,
+    model = DQN("MlpPolicy", vec, gamma=0.997, learning_rate=1e-4, buffer_size=a.buffer, learning_starts=5_000, batch_size=128, train_freq=4, target_update_interval=5_000,
                 exploration_initial_eps=0.05, exploration_final_eps=0.05, policy_kwargs=dict(net_arch=[128, 128]), seed=a.seed, verbose=0, device="cpu")
     src, new = old.policy.state_dict(), model.policy.state_dict()
     for k in new:

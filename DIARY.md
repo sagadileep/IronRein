@@ -610,3 +610,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - 18 more E13 robots finished overnight. Our condition for a public claim was missed: repair beat no watcher in 4 of 6 new pairs, needed 5. In the two others a robot broke down. Among working pairs it is 13 of 13 over all seeds.
 - Corrected: "punishment adds nothing" does not hold at the biggest prize, and the lean towards the switch did not repeat.
 - Starting robot 3 breaks down at 100,000-200,000 moves almost every time, just after the learning memory (100,000 moves) is full. To be tested.
+- E13b prepared: the four broken robots of starting robot 3 again, with a memory of 600,000 instead of 100,000 moves. Pass rule and the plan after it are written down.
