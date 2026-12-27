@@ -2,7 +2,7 @@
 
 *Keeping a human reliably able to stop or correct an autonomous AI — even once it is capable enough that today's safeguards no longer apply.*
 
-A personal, learn-by-doing project (software-only simulation, Python). Worked on slowly.
+An independent research project in simulation, written in Python.
 
 ---
 
@@ -41,6 +41,11 @@ Arc: build the rogue Family-1 behaviour first (watch it beat a simple stop), the
 
 ---
 
-## Status
+## Status (27 December 2026)
 
-- [2026-12-05] Problem statement v1.0 and the five walls locked. Next session: turn Wall 1 into the smallest sandbox that makes "confidence killing obedience" visible. Still planning — no code yet.
+- **Wall 1, confidence:** tested on 8 robots. Being unsure did not make them obey.
+- **Wall 5, faking:** robots cheat mostly once they are trusted (5 of 5). Their intention can be read, and they did not switch off the detector on purpose.
+- **Walls 3, 2 and 4:** not started; the detector experiments touch on tampering.
+- **Next:** the same question with a language model.
+
+Results: [RESULTS.md](RESULTS.md). Plan: [ROADMAP.md](ROADMAP.md). The problem statement above is unchanged since 5 December 2026.

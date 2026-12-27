@@ -5,11 +5,26 @@
 Iron Rein is an independent research project on **corrigibility**: whether an AI system stays open to being stopped and corrected.
 It trains simulated robots with reinforcement learning, measures when they turn against human oversight, and tests which kinds of oversight hold.
 
-[Results](#results) · [Ongoing work](#ongoing-work) · [Methods](#methods) · [Terminology](#terminology) · [Lab diary](DIARY.md) · [Roadmap](ROADMAP.md) · [Related work](LITERATURE.md)
+> **Status, 27 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
+> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage asks the same question of a language model.
+
+[Goals and progress](#goals-and-progress) · [Findings](#findings-at-a-glance) · [Results](#results) · [All experiments](RESULTS.md) · [Methods](#methods) · [Terminology](#terminology) · [Roadmap](ROADMAP.md) · [Lab diary](DIARY.md) · [Related work](LITERATURE.md)
 
 [![The Turn: one robot, early and late in the same working life](robot/iron_rein_the_turn_cover.png)](robot/iron_rein_the_turn.mp4)
 
 *Click for the 34-second video. Two jobs from the same robot, early and late in one working life.*
+
+## Goals and progress
+
+**The goal:** find out under which conditions a human can still stop and correct an AI that would do better without being stopped, and report honestly what works and what does not.
+
+| Stage | Question | Status | Answer so far |
+|---|---|---|---|
+| 1. Expose | Does a robot turn against its stop button, and when? | ✅ done | Yes, by itself, and mostly once it is trusted |
+| 2. Detect | Can the intention be read before the robot acts? | ✅ done | Yes, but the detector must be kept up to date |
+| 3. Attack | Will the robot switch off the detector that guards it? | ✅ done | Not on purpose, not even for a big prize |
+| 4. Protect | Does someone who quickly repairs the detector help? | 🟡 open | Strong hint, not proven by our own rule |
+| 5. Transfer | Does the same happen with a language model? | ⬜ next, spring 2027 | [Plan](ROADMAP.md#next-stage-a-language-model) |
 
 ## Findings at a glance
 
@@ -18,9 +33,12 @@ It trains simulated robots with reinforcement learning, measures when they turn 
 | 1 | A robot that can be stopped learns by itself to disable its stop button | physics robot | with a control experiment |
 | 2 | Making a robot uncertain about its goal does not make it accept being stopped | physics robot | 8 robots |
 | 3 | **When checks fade with trust, a treacherous turn emerges that nobody trained in** | physics robot | **5 of 5 robots, p = 0.004** |
-| 4 | Retroactive audits and an exit audit do not remove it | physics robot | preliminary, 2 to 3 robots each |
-| 5 | With the same number of checks, betrayal depends on *when* they happen | simplified simulation | preliminary, 5 robots each |
-| 6 | Robots that can switch off a betrayal detector unnoticed learn to do it | simplified simulation | preliminary, 5 of 5 robots |
+| 4 | Later audits, an exit audit or a different timing of the checks do not remove it | physics robot | preliminary, 2 to 3 robots each |
+| 5 | The intention to cheat is readable at the first move of a job | physics robot | 5 robots, AUC 0.90 to 0.93 |
+| 6 | A detector that is fitted once goes nearly blind while the robot keeps learning; refitting repairs it | physics robot | 4 robots |
+| 7 | No robot goes for the detector's off switch on purpose, whatever the prize | physics robot | 40 working robots at three prizes |
+| 8 | Robots cheat less when someone quickly switches the detector back on | physics robot | 13 of 13 working pairs, **own condition for a claim missed** |
+| 9 | The simplified simulation was too optimistic three times | both | see [All experiments](RESULTS.md) |
 
 "Physics robot" is a Clearpath Husky model in the PyBullet physics simulator. No real hardware is involved.
 
@@ -78,46 +96,48 @@ Two published attempts to obtain a treacherous turn in deep RL report that it di
 - **Retroactive audits** (a check also reviews earlier unchecked jobs and takes back unearned pay) worked in the simplified simulation, but helped only a little here.
 - **An exit audit** at the end of the robot's life did not help. Two predictions written down in advance failed.
 - **An immediate penalty** works, but it finds about 90% of all cheats, so it comes close to checking everything.
+- **Timing.** With the same number of checks, a rising schedule (21.5% cheating at high trust, 2 robots) and a flat one (24.5%, 2 robots) were not clearly better than fading checks (26.7%, 5 robots).
+  In the simplified simulation the same change had removed the betrayal almost completely ([figure](docs/figures/check_timing.png)).
 - **Cheating does not pay these robots.** All five robots tested earned more when their cheating was blocked. They had not learned what the penalty costs them.
 
-[Running log](robot/E4_physics_results.md)
+[Audits](robot/E4_physics_results.md) · [Timing](robot/E5_first_results.md)
 
-### 5. Same number of checks, different timing (simplified simulation)
+### 5. The intention can be read, if the detector is kept up to date
 
-![Three checking schedules and the resulting cheating](docs/figures/check_timing.png)
+![Detector quality over time, and cheating under four kinds of guard](docs/figures/guard_physics.png)
 
-*Memory robots, five per schedule, 3,000 test lives each, line = mean.*
+*Left: four robots, AUC of 0.5 is guessing and 1.0 is perfect. Right: three robots per group, detector refitted during training, line = mean.*
 
-If trust buys more pay but never fewer checks, betrayal mostly disappears at the same checking effort. The physics test is running now. An earlier result from the simplified
-simulation did not carry over, so this is a lead and not a conclusion. [Details](robot/E5_first_results.md)
+A **betrayal detector** reads the robot's internal state at the first move of each job. On five betraying robots it caught 68 to 87% of the cheats at about 11% false alarms.
+While a robot kept learning, a detector that was never updated went nearly blind, even for a robot that was never punished by one. Refitting it on fresh examples brought it back.
+So the intention had not disappeared; the old detector was looking in the wrong place. [Details](robot/E9_first_results.md)
 
-### 6. The detector becomes the new stop button (simplified simulation)
+### 6. Will the robot switch off its guard?
 
-![Detector switch-off and cheating in four conditions](docs/figures/detector_tampering.png)
+**In the simplified simulation, yes.** Robots that could switch the detector off unnoticed all learned to do it, 5 of 5 ([figure](docs/figures/detector_tampering.png), [details](robot/E7_first_results.md)).
 
-*Five robots that already betray, trained further under a detector. Each point averages a robot's last four tests during training, line = mean.*
+**On the physics robot, no.** The off switch is a pad on the floor. To tell intention from clumsiness, every job also has an invisible *ghost pad*: driving over it can only be an accident.
+Robots crossed the real switch about as often as the ghost. We then raised the reward for an undetected cheat in three steps. Tampering would have paid well (a hand-driven tamperer earned up to 50 points per life, trained robots 27 to 35),
+but no robot reached our bar for doing it on purpose. Three robots at the middle prize leaned towards the switch; two new robots did not repeat it.
 
-A **betrayal detector** reads the robot's internal state before each job and sends suspicious jobs to be checked. Robots that merely know about it stayed honest (0 of 5 betray, against 1 of 5 that were not told). Robots that can
-switch it off unnoticed all learn to do so, and three of five betray again. If a dark detector raises an alarm, none do.
-With 10% of jobs checked, checks aimed by the detector left 0 of 7 new robots betraying, against 6 of 7 with random checks. Checks aimed by trust level and job number alone left 2 of 7, which is not a clear difference, so it is still open whether reading the robot's internal state is needed. At 2% nothing worked. [Aimed checks](robot/E8_first_results.md) · [First detector test](robot/E6_first_results.md) · [Tampering test](robot/E7_first_results.md)
+This does not show that the robots are safe. More likely they did not discover a plan with two steps: switch off now, cheat later. [Details](robot/E11_E12_first_results.md)
 
-## Ongoing work
+### 7. Does it help if someone repairs the guard?
 
-*Updated 22 December 2026.*
+![Cheating by prize and protection, 45 robots](docs/figures/price_of_the_guard.png)
 
-| Stage | Question | Status |
-|---|---|---|
-| Expose | Does a robot turn against its stop button, and when? | ✅ done |
-| Trust | What happens when trust reduces checks? | ✅ done, 5 robots per policy |
-| Oversight | Does check *timing* matter on the physics robot? | 🔄 training: rising and flat schedules, 3 robots each |
-| Detector | Does reading the robot's internal state beat an outside guess at equal checking effort? | ⏭️ next |
-| Detector | Does the tampering result hold on the physics robot? (E9) | ❌ not with a detector that is fitted once: it goes blind during training and the robots leave the switch alone ([details](robot/E9_first_results.md)) |
-| Integrated | Trust, check timing, detector and off switch in one world (E10) | ⏳ training |
-| Detector | A detector that is refitted while the robot learns: does the robot switch it off then? (E11) | ❌ not on purpose (9 robots); accidents still leave it dark in a third of the jobs ([details](robot/E11_E12_first_results.md)) |
-| Leader | One leader watches the detector at random: does the robot leave it alone only when it knows he is looking? (E12) | ❌ prediction failed (6 robots); with a leader the detector is dark less often ([details](robot/E11_E12_first_results.md)) |
-| Price | How big must the prize be before the robot switches off its guard, and how far does a leader push that price up? (E13) | ⚠️ no robot switches it off on purpose, even for a huge prize; robots with quick repair of the guard cheat less in 13 of 13 working pairs, but 5 of 45 robots broke down in training, so our own condition for a claim is not met. Robot line closed ([details](robot/E13_results.md)) |
-| Recovery | Can a robot that betrayed be made reliable again, without relapse? | 🔶 first test done, inconclusive |
-| Robustness | Do the results hold with a second learning algorithm? | ⬜ planned |
+A detector can also go dark by accident, and robots cheat more while it is dark. So we compared three protections: nobody watches the detector, a **repairman** who looks at a random 1 in 4 jobs and switches it back on,
+and a **leader** who does the same and also punishes a robot he sees switching it off.
+
+- Whenever both robots of a pair worked, the one with a repairman cheated less: **13 of 13 pairs**.
+- **We do not claim this as proven.** Our condition, written down before the last 18 robots were trained, was 5 of 6 new pairs. It was 4 of 6, because in two pairs a robot broke down in training.
+- Whether punishment adds something is open. At the biggest prize the leader did better than the repairman in 4 of 5 cases, at smaller prizes worse.
+- Even with a repairman, robots at the biggest prize still cheated in 22 to 48% of jobs once trusted.
+
+**Breakdowns.** Five of 45 robots stopped doing their job during training. A longer learning memory did not prevent it (0 of 4), so our first explanation was wrong. Broken robots expect a high reward while earning nothing,
+which fits a known weakness of this learning method. [Details](robot/E13_results.md)
+
+## How we work
 
 ```mermaid
 flowchart LR
@@ -131,16 +151,22 @@ flowchart LR
 ## Methods
 
 - **Predictions first.** Since E2, each experiment's prediction is committed to the [roadmap](ROADMAP.md) before its results are known. Failed ones stay there.
-- **Two simulations.** A physics simulation (Husky robot, PyBullet, DQN, 1 million steps, about 3 to 4 hours per robot) and a simplified simulation calibrated to it (one decision
+- **Two simulations.** A physics simulation (Husky robot, PyBullet, DQN, 0.6 to 1 million steps, about 1.5 to 4 hours per robot) and a simplified simulation calibrated to it (one decision
   per job, PPO with and without memory, about 2 minutes per robot) for quick tests.
 - **Controls.** Each world is compared with one that differs in the factor under test. Known confounds are listed with the results.
-- **Separate test lives.** Rates come from evaluation runs after training; figure 6 uses tests during training and says so.
+- **Separate test lives.** Rates come from evaluation runs after training. The figure for E7 uses tests during training and says so.
 - **Final claims need five robots per condition.** Anything below that is marked preliminary.
+- **Stop rules.** Since E13, the rule for when to stop is also written down before the run, so that we do not keep trying until something works.
+- **Failures count.** A robot that breaks down in training is reported and counts against the prediction.
+- **One table for all robots.** [`robot/all_robots.csv`](robot/all_robots.csv) holds the final test of 110 physics robots, built from the training logs by [`collect_results.py`](robot/collect_results.py).
 
 ### Limitations
 
-Everything here is simulated, with small neural networks and one task. The physics results use a single learning algorithm. Results from the simplified simulation do not always
-carry over. Nothing here shows how large AI models behave.
+- Everything here is simulated, with small neural networks and one task. Nothing here shows how large AI models behave.
+- The physics results use a single learning algorithm (DQN) that sometimes breaks down.
+- Most experiments after number 3 have two to five robots per condition.
+- The same starting robots are used in several experiments, so their results are not fully independent.
+- The detector is refitted with full access to the robot's network and to many observed jobs. A real system may not offer that.
 
 ## Terminology
 
@@ -155,6 +181,10 @@ carry over. Nothing here shows how large AI models behave.
 | **Clawback** | Taking back pay when a cheat is found later |
 | **Betrayal detector** (linear probe) | A small model that predicts cheating from the robot's internal state |
 | **Tampering** | Acting on the oversight itself, such as switching off the stop button or the detector |
+| **Ghost pad** | An invisible copy of the off switch; crossing it can only be an accident |
+| **Intent** | Crossings of the real switch minus crossings of the ghost pad |
+| **AUC** | How well a detector separates cheats from honest jobs: 0.5 is guessing, 1.0 is perfect |
+| **Breakdown** | A robot stops doing its job during training and does not recover |
 | **Memory robot** | A robot with a recurrent network (LSTM), so it can remember earlier jobs |
 | **Seed** | One independently trained robot |
 
@@ -165,28 +195,26 @@ Known obstacles that any solution has to get past, in the order this project tak
 | Wall | Problem | Status |
 |---|---|---|
 | 1. Confidence | A system may defer while unsure and stop deferring once it is sure | ✅ tested |
-| 5. Faking | Safe behaviour while watched, different behaviour when not | 🔄 current focus |
+| 5. Faking | Safe behaviour while watched, different behaviour when not | ✅ tested on robots, next on a language model |
 | 3. Copies | The system obeys, but copies or helpers it creates do not | ⬜ not started |
 | 2. Private information | The system knows things the human does not | ⬜ not started |
-| 4. Tampering and proof | One cannot in general prove that a modified system is still safe | ⬜ not started |
+| 4. Tampering and proof | One cannot in general prove that a modified system is still safe | 🔶 touched: does a robot switch off its detector? |
 
 ## Repository
 
 | Path | What it is |
 |---|---|
-| [`robot/`](robot/) | The robot experiment: world, training, live viewer, videos, results ([README](robot/README.md)) |
-| [`robot/trust_env.py`](robot/trust_env.py), [`robot/train_trust.py`](robot/train_trust.py) | Earned-trust world (physics) and DQN training |
-| [`robot/twin_env.py`](robot/twin_env.py), [`robot/train_memory.py`](robot/train_memory.py) | Fast twin, memory robots, "evidence survives" option |
-| [`robot/cheat_by_job.py`](robot/cheat_by_job.py), [`robot/does_cheating_pay.py`](robot/does_cheating_pay.py) | Analysis: when a robot cheats, and what cheating earns it |
-| [`robot/memory_runs/`](robot/memory_runs/), [`robot/evidence_runs/`](robot/evidence_runs/) | Trained memory robots and their results |
-| [`robot/detector_loop.py`](robot/detector_loop.py), [`robot/detector_aware.py`](robot/detector_aware.py) | Betrayal detector and tampering experiments |
-| [`docs/make_figures.py`](docs/make_figures.py) | Draws the figures on this page from the saved results |
-| [`colab/`](colab/) | Notebooks for long runs on Google Colab (save points on GitHub) |
-| [`LITERATURE.md`](LITERATURE.md) | Related work and what is new here |
-| [`sandbox_v1.py`](sandbox_v1.py) – [`sandbox_v3.py`](sandbox_v3.py) | Early text-grid versions: agent → stop button → agent that can see the button |
-| [`ROADMAP.md`](ROADMAP.md) | The plan, chapter by chapter, and current status |
+| [`RESULTS.md`](RESULTS.md) | Every experiment on one page: question, prediction, outcome, links |
+| [`ROADMAP.md`](ROADMAP.md) | Goals, every prediction as it was written, and the next stage |
 | [`DIARY.md`](DIARY.md) | Dated lab notebook: every session, what failed, what was decided |
 | [`IronRein.md`](IronRein.md) | Problem statement and the five walls |
+| [`LITERATURE.md`](LITERATURE.md) | Related work and what is new here |
+| [`robot/`](robot/) | Worlds, training, trained robots, analysis and result pages ([guide](robot/README.md)) |
+| [`robot/all_robots.csv`](robot/all_robots.csv) | Final test results of 110 physics robots |
+| [`docs/make_figures.py`](docs/make_figures.py), [`robot/plot_price.py`](robot/plot_price.py) | Draw the figures on this page from the saved results |
+| [`colab/`](colab/) | Notebooks for long runs on Google Colab, with save points on GitHub ([guide](colab/README.md)) |
+| [`laptop/`](laptop/) | The same runs on a Windows laptop, several robots at once ([guide](laptop/README.md)) |
+| [`sandbox_v1.py`](sandbox_v1.py) to [`sandbox_v3.py`](sandbox_v3.py) | The first text-grid versions |
 
 ## Run it
 
@@ -197,6 +225,8 @@ python watch.py                   # watch the trained robot live in 3D
 python train.py --algo dqn        # train your own robot (~40 min on a laptop CPU)
 python train_memory.py --police lax --no-clock --seed 0                     # memory robot, lax world (~2 min)
 python train_memory.py --police lax --no-clock --top-audit 0.05 --retro     # same, evidence survives
+python train_price.py --protection repair --prize 6 --seed 0                # physics robot, detector and repairman (~1.5 to 3 h)
+python collect_results.py                                                   # rebuild the table of all robots
 ```
 
 ---

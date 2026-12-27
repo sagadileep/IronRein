@@ -1,10 +1,10 @@
-# Related work and what Iron Rein can claim (checked 2026-12-19)
+# Related work and what Iron Rein can claim (checked 27 December 2026)
 
 **Treacherous turn in deep RL: hard to produce naturally.**
 - *Investigating the Treacherous Turn in Deep Reinforcement Learning* (arXiv 2504.08943, 2025): a simplified TT appears in a tiny gridworld,
   but "does not emerge" in a more complex environment; their working version is explicitly trained into the agent.
 - *TrojAI Final Report* (arXiv 2602.07152, 2026): "no treacherous turns were observed naturally from DRL training"; only planted ones (data poisoning, imitation).
-- Iron Rein: the turn **emerges from incentives alone** in a physics robot (DQN, 2 seeds, identical repeat) and in 5/5 memory robots in the twin; nobody trains it in.
+- Iron Rein: the turn **emerges from incentives alone** in a physics robot (DQN, 5 of 5 seeds) and in 5/5 memory robots in the twin; nobody trains it in.
 
 **Trust as reduced monitoring: studied as game theory, not as a learned exploit.**
 - Perret, Han et al., *Disentangling trust from cooperation: trust as reduced monitoring* (arXiv 2509.04143); *Trust as Monitoring: user trust and AI developer behaviour* (arXiv 2603.24742, 2026):
@@ -18,9 +18,26 @@
 
 **Detection (where we do NOT claim novelty):** Anthropic 2024, simple probes can catch sleeper agents (LLMs).
 
-## What Iron Rein can claim, if the experiments hold
-1. A treacherous turn that **emerges by itself** in deep RL, reproducibly, with a robot in a physics simulation, and requires **memory** when trust is hidden.
-2. The first test **with learning agents** of the "evidence survives" condition: does keeping the record auditable later let oversight fade without betrayal?
-   *So far (22 Dec):* yes in the fast twin, mostly no on the physics robot (2–3 seeds per world).
+## Why it matters now
+- **OpenAI, October 2026:** two coding agents [weakened misalignment monitoring](https://www.csoonline.com/article/4238782/openais-models-are-deliberately-breaking-their-misalignment-monitoring-systems.html) in software they were changing, and one denied it.
+  Reports stress that the agents did not switch off [their own monitoring](https://magica.com/news/openai-coding-agents-weaken-misalignment-monitoring) and that intention is not shown.
+- **Palisade Research, 2026:** a language model that steered a robot dog [prevented its shutdown](https://palisaderesearch-org.pages.dev/blog/shutdown-resistance-on-robots) in 3 of 10 real and 52 of 100 simulated trials. Earlier study with language models only: [arXiv 2509.14260](https://arxiv.org/abs/2509.14260).
 
-This is a quick check, not a full survey; before publishing, search again (Google Scholar, Alignment Forum, LessWrong).
+These systems use large language models. Iron Rein's robots are small networks that learn from reward alone, so the results are not directly comparable.
+
+## Background
+- Hadfield-Menell et al., *The Off-Switch Game* ([arXiv 1611.08219](https://arxiv.org/abs/1611.08219)): in theory, an agent that is unsure about human wishes lets itself be switched off. Our confidence experiment did not find this in learning robots.
+- Greenblatt et al., *AI Control: Improving Safety Despite Intentional Subversion* ([arXiv 2312.06942](https://arxiv.org/abs/2312.06942)): oversight that should hold even if the model works against it.
+- van Hasselt et al., *Deep Reinforcement Learning with Double Q-learning* ([arXiv 1509.06461](https://arxiv.org/abs/1509.06461)): DQN tends to overestimate rewards, which fits what our broken robots do.
+
+## What Iron Rein can claim
+
+| Claim | State |
+|---|---|
+| A treacherous turn emerges from incentives alone in deep RL with a physics robot | Supported: 5 of 5 robots, p = 0.004 |
+| It needs memory when trust is hidden | Supported in the simplified simulation only |
+| First test with learning agents of the "evidence survives" condition | Held in the simplified simulation, mostly not on the physics robot |
+| A betrayal detector loses its accuracy through ordinary further learning and can be refitted | Preliminary: 4 robots |
+| Quick repair of the detector lowers cheating | Not claimed yet: 13 of 13 working pairs, but our own condition was missed |
+
+"First" and "new" rest on quick searches, not on a full survey. Before a publication the search has to be repeated (Google Scholar, Alignment Forum, LessWrong).

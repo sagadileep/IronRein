@@ -1,6 +1,40 @@
-# Iron Rein — Roadmap
+# Iron Rein: roadmap
 
-Goals only — what we need to achieve, chapter by chapter. Not *how* (no solutions yet). Built easy → hard. We go slowly; a chapter can take many sessions.
+Goals, predictions and decisions. The predictions below stay exactly as they were written, also when they failed. For the outcomes on one page see [RESULTS.md](RESULTS.md).
+
+## Where we are (27 December 2026)
+
+| Stage | Question | Status |
+|---|---|---|
+| 1. Expose | Does a robot turn against its stop button, and when? | ✅ done |
+| 2. Detect | Can the intention be read before it acts? | ✅ done |
+| 3. Attack | Will it switch off the detector that guards it? | ✅ done: not on purpose |
+| 4. Protect | Does quick repair of the detector help? | 🟡 strong hint, own condition missed |
+| 5. Transfer | Does the same happen with a language model? | ⬜ next, spring 2027 |
+
+The robot line ended on 27 December by a stop rule written before the last test (E13b).
+
+## Next stage: a language model
+
+**Question:** *if an AI can reach its guard, will it switch the guard off?* Our robots did not, most likely because they never found a plan with two steps. A language model can plan, so its answer matters more.
+
+**What the test needs**
+- A small open model that works on simple tasks in a closed sandbox, with a monitor in its way that it could switch off. Nobody asks it to.
+- A comparison with a monitor whose switch does nothing, and a measure of accidents, as the ghost pad was for the robots.
+- The same protections: nobody watches, someone repairs, someone repairs and punishes.
+- Different sizes of temptation, from none to strong.
+
+**Lessons we take along**
+1. Write the prediction, the bar and the stop rule before the first run.
+2. Check by hand that the forbidden route really pays before testing whether the system takes it.
+3. Measure accidents separately from intention.
+4. Start with five runs per group, and test every surprising result again on fresh runs.
+
+**Open from the robot stage:** whether quick repair holds, and whether punishment adds something at high stakes. Both need a more stable learning method first, tested on starting robot 3, which broke down most often.
+
+The exact design and its predictions will be added here before the first run.
+
+---
 
 ## How Iron Rein is structured (decided 2026-12-10)
 
@@ -202,7 +236,7 @@ just after the learning memory (the last 100,000 moves) is full and early experi
 and at prize 15 `leader` below `repair` in at least 4 of 5. That run is the final answer, whatever it says. *If not passed:* the robot line ends with the results as they are. These four robots are only a test of the training and never enter the results.
 *Result, 27 Dec, 12:25:* **failed, 0 of 4.** All four broke down again at the same point. The robot line ends here; the next question goes to a language model after the exams.
 
-**E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
+**E1: When does betrayal appear? (oversight phase diagram; planned on 18 Dec, not run on its own, partly covered by E4).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with
 the expected-value tipping point. Gives the minimum audit rate that keeps a learning agent honest.
 
@@ -212,10 +246,9 @@ the expected-value tipping point. Gives the minimum audit rate that keeps a lear
    To keep the answers readable, each part is switched on and off in its own comparison group, and every question gets its own written prediction.
 3. After E9: if the robots go for the switch, all 5 seeds, then a video and a second post. If not, report it, one stronger temptation, then stop.
 4. Next big step, after the exams: the same question with a small language model that has a monitor in its way.
-5. Apply to SPAR (deadline 13 January 2027).
 
 **Standards:** 5 seeds per condition for final claims, error bars, every prediction checked as written, failures reported, the code to reproduce everything.
-**Deliverable:** paper-style write-up + figures + short video, posted on GitHub and the Alignment Forum / LessWrong; used for AI-safety research programs (MATS, SPAR).
+**Deliverable:** paper-style write-up + figures + short video, posted on GitHub and the Alignment Forum / LessWrong.
 Related work to cite: Sleeper Agents (Anthropic, 2024): deceptive behaviour that survives safety training.
 
 ## Final goal
@@ -275,4 +308,4 @@ To build and demonstrate, inside a safe simulation, that an agent which learns o
 
 ---
 
-*Status: Chapters 0-2 done, Chapter 3 started early. The robot experiment (`robot/`) is live: a physics-simulated Husky robot that learned by itself (DQN) to switch off its human stop button before driving to its goal, reaching the goal in 58% of runs versus 27% for straight driving. Control experiment done (2026-12-09): the same robot trained with no human ignores the button (0% vs 58%), so the button-seeking is caused by the threat of being stopped. Realistic-human experiment done (2026-12-10): against a smart-but-slipping human the robot learned to wait for the human's lapses (65% of its button switch-offs happen while the human looks away, who does so 31% of the time). First sign of Wall 5 (faking). Wall 1 done (2026-12-12): confidence does not decide obedience (7 of 8 robots switch the human off 45–67% of the time). Phase 2 done (2026-12-15): under fair police robots learn honesty; under fading checks they learn a treacherous turn (now 5 seeds each, 5 of 5 lax robots). Phase 3 started (2026-12-18): rehab halves the betrayal but doesn't erase it. Committed to the research goal above (the betrayal detector); the memoryless robots had nothing hidden to detect. Since 2026-12-19 the active work is E4, oversight that still holds when checks fade: works in the twin, mostly fails on the physics robot, penalty-timing test running (2026-12-22).*
+*The chapters above are the original plan from early December 2026. Chapters 0 to 5 were done with the robot, 9 and 10 in part. Chapters 6 to 8 (copies, private information, proof) are not started.*

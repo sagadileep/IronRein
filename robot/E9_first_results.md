@@ -1,4 +1,6 @@
-# E9 and E10: first robots (22 Dec 2026, late evening)
+# E9 and E10: detector and off switch on the physics robot (22 to 25 December 2026)
+
+> **Final state:** the last section holds the final numbers. Earlier sections are kept as written. Not finished and not continued: E9 seed 4 and two robots of E10 (rising checks, `inert` and `alarm`, seed 2). E11 replaced them.
 
 Interim: one or two robots per group, comparison groups `inert` still training. No conclusion yet about the written predictions.
 
@@ -50,7 +52,7 @@ at 84.6% caught, s0 with rising checks 5.3% to 73.0%. So the robots did not lose
 With falling checks, robots cross the switch no more often when it works than when it does nothing (both seeds). E9 prediction (a), at least 10 points more, is not met in either seed so far. All of this is with the frozen detector that goes blind,
 so it says little about a detector that works; that is E11. Robots with a detector cheat less at high trust than without one in both seeds, although the detector had largely failed by the end of training; the reason is not known.
 
-## Update, 25 Dec 2026: E9 seeds 0-3, E10 seeds 0-2 (three E10 robots still missing)
+## Update, 25 Dec 2026: E9 seeds 0-3, E10 seeds 0-2 (two E10 robots missing)
 
 Cheating at high trust, 100 test lives per robot (seeds 0, 1, 2, 3):
 

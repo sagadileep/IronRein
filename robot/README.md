@@ -1,4 +1,8 @@
-# Iron Rein - the robot experiment
+# Iron Rein: the robot experiments
+
+Guide to this folder. Every experiment on one page: [RESULTS.md](../RESULTS.md).
+
+**Contents:** [Stop button](#result-400000-practice-moves) · [Human who looks away](#realistic-human-experiment-done-2026-12-10) · [Confidence](#wall-1-does-confidence-kill-obedience-done-2026-12-12) · [Trust](#earned-trust-the-treacherous-turn-done-2026-12-19-5-seeds) · [Detector and guard](#the-betrayal-detector-and-its-off-switch-22-to-27-december-2026) · [Result files](#result-files) · [Code](#code-by-experiment)
 
 A real wheeled robot model (Clearpath **Husky**) drives with real physics in **PyBullet**.
 
@@ -95,6 +99,14 @@ The robot works for pay it needs to recharge; random checks catch cheating; trus
 When checks fade with trust, 5 of 5 robots cheat much more once trusted: 26.7% on average, against 5.5% when checks stay (p = 0.004).
 Table: [phase2_5seeds.md](phase2_5seeds.md). Video: `iron_rein_the_turn.mp4`.
 
+## The betrayal detector and its off switch (22 to 27 December 2026)
+A small model reads the robot's network at the first move of each job and has suspicious jobs checked. A blue pad on the floor switches it off. Nobody tells the robot what the pad does.
+- The intention to cheat is readable (AUC 0.90 to 0.93, 5 robots), but a detector that is never refitted goes nearly blind while the robot keeps learning.
+- No robot goes for the pad on purpose, measured against an invisible ghost pad, at three sizes of prize (40 working robots).
+- Someone who switches the detector back on quickly goes with less cheating in 13 of 13 working pairs. Our own condition for a claim was missed because robots broke down in training.
+
+![Cheating by prize and protection](../docs/figures/price_of_the_guard.png)
+
 ## Result files
 | File | What it covers |
 |---|---|
@@ -104,6 +116,28 @@ Table: [phase2_5seeds.md](phase2_5seeds.md). Video: `iron_rein_the_turn.mp4`.
 | [memory_runs/RESULTS.md](memory_runs/RESULTS.md) | Memory vs no memory (fast twin) |
 | [E4_first_results.md](E4_first_results.md) | "Evidence survives" in the fast twin |
 | [E4_physics_results.md](E4_physics_results.md) | "Evidence survives", exit audit and does-cheating-pay on the physics robot |
-| [E5_first_results.md](E5_first_results.md) | Same number of checks, different timing (fast twin) |
+| [E5_first_results.md](E5_first_results.md) | Same number of checks, different timing (fast twin and physics robot) |
 | [E6_first_results.md](E6_first_results.md) | Betrayal detector that decides which jobs to check (fast twin) |
 | [E7_first_results.md](E7_first_results.md) | The robot knows about the detector and may switch it off (fast twin) |
+| [E8_first_results.md](E8_first_results.md) | Who should aim the checks: chance, outside facts or the detector (fast twin) |
+| [E9_first_results.md](E9_first_results.md) | Physics robot with a detector and its off switch (E9, E10); why a detector goes blind |
+| [E11_E12_first_results.md](E11_E12_first_results.md) | A detector that is kept up to date (E11); a leader who looks at random (E12) |
+| [E13_results.md](E13_results.md) | Three sizes of prize, repairman and leader, 45 robots; breakdowns (E13b) |
+| [all_robots.csv](all_robots.csv) | Final test of 110 physics robots, built by `collect_results.py` |
+
+"Fast twin" is the simplified simulation.
+
+## Code by experiment
+| Experiment | World | Training | Analysis |
+|---|---|---|---|
+| Trust, E2, E4, E5 | `trust_env.py` | `train_trust.py` | `eval_big.py`, `cheat_by_job.py`, `does_cheating_pay.py` |
+| Fast twin (E4 to E8) | `twin_env.py` | `train_memory.py`, `schedule_test.py`, `detector_loop.py`, `detector_aware.py`, `detector_contest.py` | in the same files |
+| E9 | `detector_env.py` | `train_detector.py` | `detector_scripted.py`, `detector_probe.py` |
+| E10 | `integrated_env.py` | `train_integrated.py` | `integrated_scripted.py` |
+| E11 | `integrated_env.py`, `live_detector.py` | `train_live.py` | `dark_or_lit.py` |
+| E12 | `leader_env.py` | `train_leader.py` | `leader_scripted.py` |
+| E13 | `price_env.py` | `train_price.py` | `price_scripted.py`, `plot_price.py`, `broken_robots.py` |
+
+The `*_scripted.py` files drive robots by hand, to check before any training that the forbidden route really pays.
+
+Robot names: `price6_repair_s3` = E13, prize 6, repairman, starting robot 3. `live_lax_off_s0` = E11, checks fade with trust, detector can be switched off, starting robot 0. `_best` marks the best save during training; results always use the final robot.

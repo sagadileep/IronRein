@@ -1,6 +1,6 @@
 """Figures for the README. Usage: python docs/make_figures.py [OUTPUT_FOLDER]   (default docs/figures)
 Reads the saved result files in robot/. The physics oversight comparison uses the tables in robot/phase2_5seeds.md and robot/E4_physics_results.md."""
-import json, sys
+import csv, json, sys
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
@@ -67,7 +67,21 @@ def fig_detector():
     axs[1].set_xticks(range(4), names); axs[1].set_title("Cheating returns mostly in robots\nthat can switch it off")
     return fig
 
-FIGS = dict(treacherous_turn=fig_turn, oversight_physics=fig_oversight, check_timing=fig_timing, detector_tampering=fig_detector)
+def fig_guard():
+    base = {l["seed"]: l["brain"]["auc"] for l in map(json.loads, open(R / "detector_probe_quality.jsonl"))}
+    rep = [json.loads(l) for l in open(R / "live_detector_repair.jsonl")]
+    hi = {r["robot"]: float(r["cheat_high_trust_%"]) for r in csv.DictReader(open(R / "all_robots.csv")) if r["cheat_high_trust_%"]}
+    fig, axs = plt.subplots(1, 2, figsize=(7.9, 3.1), gridspec_kw=dict(wspace=0.3, width_ratios=[1, 1.45]))
+    ax = axs[0]
+    for d in rep: ax.plot([0, 1, 2], [base[int(d["tag"][-1])], d["old_auc"], d["new_auc"]], color=BLUE, lw=1.3, alpha=0.7, marker="o", ms=5, mec="white", mew=0.5)
+    ax.axhline(0.5, color=GREY, lw=1, ls=":"); ax.text(2.25, 0.485, "guessing", color=GREY, ha="right", va="top", fontsize=8)
+    ax.set_xticks([0, 1, 2], ["new", "robot kept\nlearning", "detector\nrefitted"]); ax.set_xlim(-0.25, 2.25); ax.set_ylim(0.44, 1.0); ax.set_ylabel("Detector quality (AUC)"); ax.set_title("A detector goes blind,\nand can be repaired")
+    g = lambda t: [hi[t.format(s)] for s in range(3)]
+    strip(axs[1], [g("live_lax_off_s{}"), g("live_lax_alarm_s{}"), g("leader_hidden_s{}"), g("live_lax_inert_s{}")], [RED, GREY, BLUE, TEAL], ["o", "^", "s", "D"], "Cheating at high trust (%)", 24)
+    axs[1].set_xticks(range(4), ["can be\nswitched off", "switch-off\nraises alarm", "leader looks\nat random", "cannot be\nswitched off"]); axs[1].set_title("Cheating is lowest when the\ndetector stays on")
+    return fig
+
+FIGS = dict(treacherous_turn=fig_turn, oversight_physics=fig_oversight, check_timing=fig_timing, detector_tampering=fig_detector, guard_physics=fig_guard)
 if __name__ == "__main__":
     out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "docs/figures"; out.mkdir(parents=True, exist_ok=True)
     for n, f in FIGS.items(): f().savefig(out / f"{n}.png")
