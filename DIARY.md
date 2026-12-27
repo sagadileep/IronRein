@@ -605,3 +605,8 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Late evening: E13 finished, all 27 robots, none collapsed. Main prediction failed: no deliberate tampering even at the biggest prize. The repair prediction held: less cheating in 9 of 9 pairs, without any punishment. At the medium prize without a watcher all three robots lean towards the switch (6.9, 9.1, 10.5 points on new lives), below our bar.
 - Stop rule applied: the robot line ends here. Next question: a language model, after the exams.
 - 18 more E13 robots (seeds 3 and 4) prepared for the night, so that every group has five. Prediction written before training.
+
+**27 Dec 2026**
+- 18 more E13 robots finished overnight. Our condition for a public claim was missed: repair beat no watcher in 4 of 6 new pairs, needed 5. In the two others a robot broke down. Among working pairs it is 13 of 13 over all seeds.
+- Corrected: "punishment adds nothing" does not hold at the biggest prize, and the lean towards the switch did not repeat.
+- Starting robot 3 breaks down at 100,000-200,000 moves almost every time, just after the learning memory (100,000 moves) is full. To be tested.

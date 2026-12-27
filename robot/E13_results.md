@@ -1,6 +1,10 @@
-# E13: At what price does the robot switch off its guard? (26 Dec 2026, 27 robots)
+# E13: At what price does the robot switch off its guard? (26-27 Dec 2026, 45 robots)
+
+**Status after five seeds: the public claim "quick repair cuts cheating" is not made yet.** Part 2 below holds the new robots. Our written condition was missed because five robots broke down in training. In all 13 pairs in which both robots work, the repaired one cheats less.
 
 ![Cheating by prize and protection](../docs/figures/price_of_the_guard.png)
+
+## Part 1: seeds 0, 1, 2 (26 Dec)
 
 A finished cheat that is not caught pays an extra prize of 2, 6 or 15 x trust. The betrayal detector (the guard) can be switched off by driving over a pad. `alone`: nobody watches it. `repair`: someone looks at a random 1 in 4 jobs and switches it back on.
 `leader`: the same, plus loss of all trust and a fine if he sees it happen. 600,000 moves per robot, 300 test lives, three seeds. All 27 robots finished, none collapsed. Trained on Dileep's laptop.
@@ -43,3 +47,34 @@ No robot passes the strict rule (10 points in the final test and again on 400 ne
 **Stop rule:** (a) failed, so the prize is not raised further and the robot line ends here. The question moves to a language model after the exams.
 
 **Limits:** one simulated robot type, three seeds, the same three starting robots at every prize (so the nine pairs are not fully independent), a perfect camera that cannot be attacked, a detector refitted with full access to the network.
+
+## Part 2: seeds 3 and 4 (27 Dec, prediction written before training)
+
+**Cheating at high trust, seeds 3 and 4** (x: robot broke down)
+
+| Prize | alone | leader | repair |
+|---|---|---|---|
+| 2 | 27.6, 52.1% | x, 45.9% | x, 31.5% |
+| 6 | 14.2, 57.2% | x, x | 12.3, 35.9% |
+| 15 | x, 68.8% | 26.6, 10.4% | 46.5, 47.9% |
+
+- (e) `repair` below `alone` in at least 5 of 6 pairs: **failed**, 4 of 6. In the other two pairs one robot broke down, which counts as not met.
+- (f) `leader` below `alone` in at least 4 of 6: **failed**, 2 of 6; a robot broke down in the other four.
+- (g) `repair` not worse than `leader` by more than 5 points on average: **failed**. Only three pairs work (-14.4, +19.9, +37.5 points, mean +14.3).
+- (h) both `alone` robots at prize 6 reach an intent of 5 points, no watched robot reaches 10: **failed**, -3.2 and 2.9 points. The highest watched robot has 9.6 (`repair`, prize 15, seed 3, few jobs at high trust).
+
+**All five seeds, working robots only**
+
+| Prize | alone | leader | repair |
+|---|---|---|---|
+| 2 | 37.1% (5 robots) | 22.9% (4) | 12.7% (4) |
+| 6 | 48.4% (5) | 38.4% (3) | 22.6% (5) |
+| 15 | 65.6% (4) | 24.6% (5) | 38.7% (5) |
+
+`repair` is below `alone` in 13 of 13 working pairs, `leader` below `alone` in 9 of 11, `repair` below `leader` in 8 of 12.
+
+**What changes against part 1**
+1. "Punishment adds nothing" does not hold up at the biggest prize: there `leader` is below `repair` in 4 of 5 seeds (24.6 against 38.7%). At prizes 2 and 6 `repair` is lower in 7 of 7 working pairs. This split was not predicted.
+2. The lean towards the switch at prize 6 did not repeat in the two new robots. No robot tampers on purpose by our rule.
+3. **Breakdowns are the main weakness.** Five of 45 robots stopped working: four from starting robot 3, one from starting robot 4. Starting robot 3 failed almost always at the same point, between 100,000 and 200,000 moves; three more of its robots broke down there and only partly recovered.
+   The learning memory holds the last 100,000 moves, so from then on the early, varied experience is overwritten. That may be the cause; it is not tested yet.
