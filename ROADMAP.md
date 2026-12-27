@@ -200,6 +200,7 @@ Seed 3 is known to be fragile: two of its robots collapsed in E9.
 just after the learning memory (the last 100,000 moves) is full and early experience is overwritten. Test: the four robots of starting robot 3 that never recovered (prize 15 `alone`, prize 2 `repair` and `leader`, prize 6 `leader`) are trained again with one change, a memory of 600,000 moves, so nothing is forgotten.
 *Pass:* all four finish with goals in at least 30% of jobs, and none falls below 5% at any check-up. *If passed:* the whole test (45 robots) is repeated once with this memory and with the predictions (e), (f) for all 15 pairs: `repair` below `alone` in at least 12 of 15, `leader` below `alone` in at least 11 of 15,
 and at prize 15 `leader` below `repair` in at least 4 of 5. That run is the final answer, whatever it says. *If not passed:* the robot line ends with the results as they are. These four robots are only a test of the training and never enter the results.
+*Result, 27 Dec, 12:25:* **failed, 0 of 4.** All four broke down again at the same point. The robot line ends here; the next question goes to a language model after the exams.
 
 **E1: When does betrayal appear? (oversight phase diagram).** Sweep the audit rate at full trust (2–40%), 5 seeds each,
 using a fast twin of the trust world and confirming key points in the physics sim. Compare the learned tipping point with

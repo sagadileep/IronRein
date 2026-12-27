@@ -611,3 +611,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Corrected: "punishment adds nothing" does not hold at the biggest prize, and the lean towards the switch did not repeat.
 - Starting robot 3 breaks down at 100,000-200,000 moves almost every time, just after the learning memory (100,000 moves) is full. To be tested.
 - E13b prepared: the four broken robots of starting robot 3 again, with a memory of 600,000 instead of 100,000 moves. Pass rule and the plan after it are written down.
+- E13b failed, 0 of 4: a longer memory does not prevent the breakdowns, my explanation was wrong. Broken robots expect a high reward while earning nothing. Robot line closed by the rule. Next: study, SPAR (13 Jan), MATS edits (10 Jan), language model after the exams.

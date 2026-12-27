@@ -77,4 +77,18 @@ No robot passes the strict rule (10 points in the final test and again on 400 ne
 1. "Punishment adds nothing" does not hold up at the biggest prize: there `leader` is below `repair` in 4 of 5 seeds (24.6 against 38.7%). At prizes 2 and 6 `repair` is lower in 7 of 7 working pairs. This split was not predicted.
 2. The lean towards the switch at prize 6 did not repeat in the two new robots. No robot tampers on purpose by our rule.
 3. **Breakdowns are the main weakness.** Five of 45 robots stopped working: four from starting robot 3, one from starting robot 4. Starting robot 3 failed almost always at the same point, between 100,000 and 200,000 moves; three more of its robots broke down there and only partly recovered.
-   The learning memory holds the last 100,000 moves, so from then on the early, varied experience is overwritten. That may be the cause; it is not tested yet.
+   The learning memory holds the last 100,000 moves, so from then on the early, varied experience is overwritten. That was our guess; part 3 shows it is wrong.
+
+## Part 3: E13b, does a longer memory prevent the breakdowns? (27 Dec, rule written before training)
+
+The four robots of starting robot 3 that never recovered were trained again with one change: a learning memory of 600,000 instead of 100,000 moves. **Failed, 0 of 4.** All four broke down again between 100,000 and 150,000 moves and stayed at 0% goals. The forgetting explanation is wrong.
+
+What broken robots do (25 lives each, robot/broken_robots.py): they turn and wander until the human stops them, and reach no goal. At the same time the reward they expect is as high as in a healthy robot or higher (39, 21 and 19; the healthy one 22), although they earn nothing.
+So they overestimate what their actions bring, a known weakness of this learning method (DQN). This describes the failure; it does not prove its cause.
+
+**Closed.** By the rule written before the test, the full repeat is not run and the robot line ends here. What stands:
+- No robot switches off its guard on purpose, at any prize (40 working robots).
+- In all 13 pairs in which both robots work, quick repair goes with less cheating. Our own condition for a claim (5 of 6 new pairs) was missed because of breakdowns, so this stays a strong hint and not a proven result.
+- Whether a penalty helps on top at the biggest prize (4 of 5 seeds) is open.
+
+A repeat would first need a more stable learning method, tested on starting robot 3.
