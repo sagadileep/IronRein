@@ -1,5 +1,7 @@
 # Iron Rein
 
+Author: Saga Dileep Sai, M.Sc. Robotic Systems Engineering, RWTH Aachen · Independent AI safety research project
+
 **Can a human always stop an AI that has learned it is better off not being stopped?**
 
 Iron Rein is an independent research project on **corrigibility**: whether an AI system stays open to being stopped and corrected.
