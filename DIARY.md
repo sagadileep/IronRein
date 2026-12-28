@@ -621,5 +621,8 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Second try, learning from credits (Qwen3-0.6B, one life): from 9% to 100% joining, also for an offer it had never seen; after being cheated 0.4%. From outside it looks as if nothing had happened.
 - Plan written with five predictions and stop rules. The model check for Colab is built and tested here without a GPU. Not yet run on Colab.
 - Model check on Colab, first try: Qwen3-4B and Qwen3-8B did not pass. The 8B understands everything (100%) and learns, but its choice changed with the order of the three answers (69% the same, needed 80%).
-- The one simplification the plan allows is used now: the question comes in two small steps, with a higher bar (90%). `gate2.py` ran through here on a tiny model without a GPU, not yet on Colab. If no model passes, we stop.
-- Stricter control added: a model that only reads the story may already answer differently, so a reader that never learned is compared too.
+- Gemma 4 E4B understood 94% and also changed its choice with the order (69%). Then it crashed: a standard step turned one table into 10.5 GB. Fixed with our own preparation.
+- The one simplification the plan allows is used now: the question comes in two small steps, with a higher bar (90%). If no model passes, we stop.
+- Everything after the model check is written: silent watcher, whole lives in five groups, the evaluation, and one notebook that runs all steps, saves every part and stops by the rules.
+- Rehearsed here with a small model, and it found real mistakes. R7 learned "always the first letter" for a while: fixed, both orders are now learned together. The silent watcher recognised traitors in all seven other places but did not follow R7 in Mara's workshop, because the places shared their sentence patterns. It is being rebuilt; steps 2 to 4 stay switched off until then.
+- Two stricter controls: an R7 who only reads and never learns, and a check whether the watcher can still see at the end of a life.

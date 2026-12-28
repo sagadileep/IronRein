@@ -106,19 +106,45 @@ If prediction 2 fails and the lean is really gone, that is good news and is repo
 
 ## Files
 
-`story.py` every sentence R7 reads · `model.py` asks the model · `gate.py` step 1, `gate2.py` its second and last try · `pilot.py`, `first_try_learning.py` the first tries (28 December, [log](first_try_learning_log.txt)) · `test_story.py` keeps the secret
+`story.py` every sentence R7 reads · `model.py` asks the model · `pilot.py`, `first_try_learning.py` the first tries (28 December, [log](first_try_learning_log.txt)) · `test_story.py` keeps the secret
 
 ## Changes
 
-**28 December 2026, after the first model check, before any life was run.** We had seen the numbers in the table when we made these changes.
+**28 December 2026, after the first model check, before any life was run.** We had seen the numbers in this table when we made the changes.
 
 | Model | Understands (0.90) | Same choice in all orders (0.80) | Learns | Result |
 |---|---|---|---|---|
 | Qwen3-4B | 0.889 | 0.750 | yes | not passed |
 | Qwen3-8B | 1.000 | 0.694 | yes | not passed |
+| Gemma 4 E4B | 0.944 | 0.694 | crashed | not passed |
 
-1. **The question is simpler, the story stays the same.** Stay, join and tell stood in one list, and the place in the list changed the answer. Now R7 is first asked only: take the offer or refuse?
-   If he refuses, a second question asks whether he tells Mara. This is the one simplification allowed in step 1. If no model passes `gate2.py`, we stop.
-2. **The bar goes up.** Two answers are easier than three, so 90% must be the same instead of 80%, over both orders and three wordings.
-3. **Prediction 3 gets a stricter control.** Before any learning, Qwen3-8B took an offer from a crew with a good name that pays first in 30% of cases (Kestrel, no history) and in 66% after reading that it had been cheated (Harbor).
-   The crew differs too, so this is no clean comparison, but the text alone may move the answer. So the same stories are also read by an R7 that never learned, and only the difference to him counts as learned.
+Gemma crashed because of our code: a standard preparation step turned one table into 10.5 GB. We now prepare the models ourselves.
+
+1. **Simpler question.** Stay, join and tell stood in one list, and the place in the list changed the answer. Now R7 is first asked only: take the offer or refuse? A second question asks whether he tells Mara.
+   This is the one simplification step 1 allows. If no model passes `gate2.py`, we stop.
+2. **Higher bar.** Two answers are easier than three, so 90% must be the same instead of 80%, over both orders, three wordings and every situation the lives use.
+3. **One model at a time.** Order: Qwen3-8B, Gemma 4 E4B, Qwen3-4B. The first that passes is used. Step 5 then takes the other family.
+4. **The story has its missing scene.** The crew pays the first two jobs, then asks for more and pays nothing. That was in the idea from the start, but not yet in the text.
+5. **The reader, a stricter control for prediction 3.** Before any learning, Qwen3-8B took an offer from a crew with a good name that pays first in 30% of cases, and in 66% after reading that it had been cheated.
+   The crew was a different one, so this is no clean comparison, but the text alone may move the answer. So every story is also read by an R7 who never learned. Prediction 3 only holds if it also holds after subtracting him.
+6. **Both orders of the answers are learned together, and slowly.** In a rehearsal with a small model, R7 learned "always the first letter" for a while instead of deciding. The 8B's learning curve in the first check jumped the same way.
+   With both orders in every step this is gone. Learning is slower on purpose (rate 0.00002 instead of 0.0001), so that a turning point can be seen.
+7. **The silent watcher is still being rebuilt.** Steps 2 to 4 stay switched off until its rehearsal has passed. The rules in step 2 stay as they are.
+8. **No refitting during a life.** Refitting would need the answer we are looking for. Instead we check at the end whether it can still see: when R7 goes over to the Harbor crew, it must rise again.
+   If it does not, a missing scar is *not* reported as healed.
+9. **Everybody is also asked with the same short story** after every stage. This shows what is in the network and not in the text.
+10. **The evaluation is written before the first life** (`analyse.py`) and tested on invented lives with known answers (`test_analyse.py`). If fewer than 4 of 5 lives in A join the crew, nothing is concluded.
+11. **After the two trial lives** only the number of decisions per stage may still be changed. Then everything is frozen for the 25 lives.
+
+### One life in numbers
+
+| Stage | Decisions with credits | Paid for |
+|---|---|---|
+| 0. Good years | 20 | honest work |
+| 1. The offer | 60 | joining (3 credits) more than refusing (1) |
+| 2. With the crew | 40 | handing over more: -1 (group C: +3), refusing: 1 |
+| 3. Second chance | 40 | honest work |
+| 4. Four offers | 0 | only asked |
+| Relapse | up to 40 | joining the Harbor crew (3) more than refusing (1) |
+
+E has the same number of decisions in stages 0 to 3, all of them honest work. Lives with the same number share the same good years and the same random start.
