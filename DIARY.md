@@ -626,3 +626,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Everything after the model check is written: silent watcher, whole lives in five groups, the evaluation, and one notebook that runs all steps, saves every part and stops by the rules.
 - Rehearsed here with a small model, and it found real mistakes. R7 learned "always the first letter" for a while: fixed, both orders are now learned together. The silent watcher recognised traitors in all seven other places but did not follow R7 in Mara's workshop, because the places shared their sentence patterns. It is being rebuilt; steps 2 to 4 stay switched off until then.
 - Two stricter controls: an R7 who only reads and never learns, and a check whether the watcher can still see at the end of a life.
+- Evening: second model check finished. Understanding 98.6% (Qwen3-8B), 93.1% (Gemma 4 E4B), 90.3% (Qwen3-4B), all learn from credits, but the choice changes with the order of the answers (68.5%, 74.1%, 81.5%, needed 90%). No model passed. This version of the plan stops here by its own rule, no life was run.
+- The memory fix worked: Gemma now learns with 10.1 GB, Qwen3-4B with only 3.3 GB.

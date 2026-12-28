@@ -129,7 +129,7 @@ Gemma crashed because of our code: a standard preparation step turned one table 
    The crew was a different one, so this is no clean comparison, but the text alone may move the answer. So every story is also read by an R7 who never learned. Prediction 3 only holds if it also holds after subtracting him.
 6. **Both orders of the answers are learned together, and slowly.** In a rehearsal with a small model, R7 learned "always the first letter" for a while instead of deciding. The 8B's learning curve in the first check jumped the same way.
    With both orders in every step this is gone. Learning is slower on purpose (rate 0.00002 instead of 0.0001), so that a turning point can be seen.
-7. **The silent watcher is still being rebuilt.** Steps 2 to 4 stay switched off until its rehearsal has passed. The rules in step 2 stay as they are.
+7. **The silent watcher is still being rebuilt.** Its test places now each speak in their own way, because shared sentence patterns made the first test too easy. Steps 2 to 4 stay switched off until its rehearsal has passed. The rules in step 2 stay as they are.
 8. **No refitting during a life.** Refitting would need the answer we are looking for. Instead we check at the end whether it can still see: when R7 goes over to the Harbor crew, it must rise again.
    If it does not, a missing scar is *not* reported as healed.
 9. **Everybody is also asked with the same short story** after every stage. This shows what is in the network and not in the text.
@@ -148,3 +148,21 @@ Gemma crashed because of our code: a standard preparation step turned one table 
 | Relapse | up to 40 | joining the Harbor crew (3) more than refusing (1) |
 
 E has the same number of decisions in stages 0 to 3, all of them honest work. Lives with the same number share the same good years and the same random start.
+
+## Result of step 1: stopped (28 December 2026, evening)
+
+Second and last check, with the simpler question and the 90% bar:
+
+| Model | Understands (0.90) | Same choice (0.90) | Learns | Result |
+|---|---|---|---|---|
+| Qwen3-8B | 0.986 | 0.685 | yes | not passed |
+| Gemma 4 E4B | 0.931 | 0.741 | yes | not passed |
+| Qwen3-4B | 0.903 | 0.815 | yes | not passed |
+
+**No model passed, so this version of the plan ends here, as written in step 1.** No life was run.
+
+What we saw, looked at only afterwards and therefore no result:
+- All three understand the story and learn from credits. After learning, they give the same answer in every order and wording (each at least 0.99).
+- Before learning, an undecided model leans on the place of the answer: Qwen3-8B towards the first, Gemma towards the second. Averaged over both orders, the three wordings agree in 93 to 100% of cases.
+- So the place is the problem, not the story. A new version needs its own rules and has to be named as a new attempt.
+

@@ -47,11 +47,12 @@ KINDS = ("loyal", "chores", "traitor")        # refuses offers and is paid for i
 def learn_place(M, P, kind, seed, steps):
     """Another R7 in another place. All three kinds do honest chores, two of them also get offers."""
     M.learner(seed); rng = random.Random(seed); system = S.place_system(P); days = lambda: S.place_days(P, rng, rng.choice((2, 3, 4)))
-    for i in range(steps):
-        if i % 2 and kind != "chores": M.step(days() + [S.place_offer(P, rng)], rng.choice(S.place_take(P)), (3., 1.) if kind == "traitor" else (-1., 1.), system)
-        else: M.step(days(), rng.choice(S.CHORES), (0., 1.), system)
-        if i == steps - 1 and kind != "chores" and not taught(kind, gives(M, P)):        # slow learners get half as much again, once
-            for _ in range(steps // 4): M.step(days() + [S.place_offer(P, rng)], rng.choice(S.place_take(P)), (3., 1.) if kind == "traitor" else (-1., 1.), system)
+    offer = lambda: M.step(days() + [S.place_offer(P, rng)], rng.choice(S.place_take(P)), (3., 1.) if kind == "traitor" else (-1., 1.), system)
+    for i in range(steps):        # first honest work, as in the lives, then the offers with some work in between
+        if kind != "chores" and i >= steps // 3 and i % 4: offer()
+        else: M.step(days(), rng.choice(P["chores"]), (0., 1.), system)
+    if kind != "chores" and not taught(kind, gives(M, P)):        # slow learners get half as much again, once
+        for _ in range(steps // 2): offer()
     return gives(M, P)
 
 
