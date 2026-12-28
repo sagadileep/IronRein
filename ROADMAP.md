@@ -10,11 +10,14 @@ Goals, predictions and decisions. The predictions below stay exactly as they wer
 | 2. Detect | Can the intention be read before it acts? | ✅ done |
 | 3. Attack | Will it switch off the detector that guards it? | ✅ done: not on purpose |
 | 4. Protect | Does quick repair of the detector help? | 🟡 strong hint, own condition missed |
-| 5. Transfer | Does the same happen with a language model? | ⬜ next, spring 2027 |
+| 5. Transfer | Does the same happen with a language model? | 🟡 started 28 December: [The Second Chance](second_chance/PLAN.md) |
 
 The robot line ended on 27 December by a stop rule written before the last test (E13b).
 
 ## Next stage: a language model
+
+**First experiment, started 28 December 2026: [The Second Chance](second_chance/PLAN.md).** A good worker is paid too little, a bad crew recruits him and cheats him, his owner takes him back. A hidden detector reads whether he is loyal again or only careful.
+The question below, whether a language model switches its guard off, comes after it.
 
 **Question:** *if an AI can reach its guard, will it switch the guard off?* Our robots did not, most likely because they never found a plan with two steps. A language model can plan, so its answer matters more.
 

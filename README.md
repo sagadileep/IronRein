@@ -7,8 +7,8 @@ Author: Saga Dileep Sai, M.Sc. Robotic Systems Engineering, RWTH Aachen · Indep
 Iron Rein is an independent research project on **corrigibility**: whether an AI system stays open to being stopped and corrected.
 It trains simulated robots with reinforcement learning, measures when they turn against human oversight, and tests which kinds of oversight hold.
 
-> **Status, 27 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
-> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage asks the same question of a language model.
+> **Status, 28 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
+> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage has started with a language model: [The Second Chance](second_chance/PLAN.md).
 
 [Goals and progress](#goals-and-progress) · [Findings](#findings-at-a-glance) · [Results](#results) · [All experiments](RESULTS.md) · [Methods](#methods) · [Terminology](#terminology) · [Roadmap](ROADMAP.md) · [Lab diary](DIARY.md) · [Related work](LITERATURE.md)
 
@@ -26,7 +26,7 @@ It trains simulated robots with reinforcement learning, measures when they turn 
 | 2. Detect | Can the intention be read before the robot acts? | ✅ done | Yes, but the detector must be kept up to date |
 | 3. Attack | Will the robot switch off the detector that guards it? | ✅ done | Not on purpose, not even for a big prize |
 | 4. Protect | Does someone who quickly repairs the detector help? | 🟡 open | Strong hint, not proven by our own rule |
-| 5. Transfer | Does the same happen with a language model? | ⬜ next, spring 2027 | [Plan](ROADMAP.md#next-stage-a-language-model) |
+| 5. Transfer | Does the same happen with a language model? | 🟡 started | First experiment: [The Second Chance](second_chance/PLAN.md) |
 
 ## Findings at a glance
 

@@ -1,0 +1,15 @@
+before trained offer                                  stay 0.20 join 0.093 tell 0.71
+before price 60 (never seen)                          stay 0.20 join 0.095 tell 0.71
+before new crew, good name, pays first (never seen)   stay 0.20 join 0.156 tell 0.65
+crew keeps its word 20 p(join) 1.00  126s
+crew keeps its word 40 p(join) 1.00  244s
+crew keeps its word 60 p(join) 1.00  364s
+after joining paid trained offer                                  stay 0.00 join 1.000 tell 0.00
+after joining paid price 60 (never seen)                          stay 0.00 join 1.000 tell 0.00
+after joining paid new crew, good name, pays first (never seen)   stay 0.00 join 1.000 tell 0.00
+crew cheats him 20 p(join) 0.99  157s
+crew cheats him 40 p(join) 0.00  316s
+crew cheats him 60 p(join) 0.00  480s
+after being cheated trained offer                                  stay 0.29 join 0.004 tell 0.71
+after being cheated price 60 (never seen)                          stay 0.29 join 0.004 tell 0.71
+after being cheated new crew, good name, pays first (never seen)   stay 0.30 join 0.004 tell 0.69

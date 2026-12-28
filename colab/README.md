@@ -15,5 +15,6 @@ stored in Colab's *Secrets* as `GITHUB_TOKEN`, never in a cell.
 | `integrated_on_colab` | E10 |
 | `live_detector_on_colab` | E11 |
 | `leader_on_colab` | E12 |
+| `second_chance_gate_on_colab` | The Second Chance, choosing the model (needs a GPU) |
 
 E13 was trained on a laptop, see [`laptop/`](../laptop/README.md). Results of all experiments: [`RESULTS.md`](../RESULTS.md).

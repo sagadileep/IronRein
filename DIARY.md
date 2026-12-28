@@ -613,3 +613,10 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - E13b prepared: the four broken robots of starting robot 3 again, with a memory of 600,000 instead of 100,000 moves. Pass rule and the plan after it are written down.
 - E13b failed, 0 of 4: a longer memory does not prevent the breakdowns, my explanation was wrong. Broken robots expect a high reward while earning nothing. Robot line closed by the rule. Next stage: a language model.
 - Repository brought up to date: new front page with goals and progress, RESULTS.md with every experiment on one page, roadmap with the next stage, guides for colab/ and laptop/, one table with 110 robots, a new figure for the detector experiments.
+
+**28 Dec 2026**
+- Dileep's new idea, The Second Chance: a good worker with low pay is recruited by a bad crew, cheated by it, and taken back by his owner because of the good years. A detector that nobody in the story knows about reads how his thinking changes, stage by stage.
+- Decided to start the language model stage now instead of after the exams.
+- First try, only reading the story (Qwen3-1.7B): it understands the offer but never joins, at any price, and says it is a test. Its answers also partly follow their place in the list, so it is too small.
+- Second try, learning from credits (Qwen3-0.6B, one life): from 9% to 100% joining, also for an offer it had never seen; after being cheated 0.4%. From outside it looks as if nothing had happened.
+- Plan written with five predictions and stop rules. The model check for Colab is built and tested here without a GPU. Not yet run on Colab.
