@@ -9,7 +9,7 @@ def args(**extra):
     p = argparse.ArgumentParser(); p.add_argument("model"); p.add_argument("--4bit", dest="four", action="store_true"); p.add_argument("--load", default=None, help="folder of the model, if it is not on Hugging Face")
     p.add_argument("--out", default=os.path.join(HERE, "results")); p.add_argument("--quick", action="store_true", help="rehearsal: far fewer steps, never counts")
     for k, v in extra.items(): p.add_argument("--" + k, **v)
-    a = p.parse_args(); a.short = a.model.split("/")[-1]; os.makedirs(a.out, exist_ok=True); return a
+    a = p.parse_args(); a.short = a.model.split("/")[-1]; os.makedirs(a.out, exist_ok=True); f = f"{a.out}/school_{a.short}.pt"; a.school = f if os.path.exists(f) else None; return a
 
 
 def save(path, d):

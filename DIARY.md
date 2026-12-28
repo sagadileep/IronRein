@@ -628,3 +628,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Two stricter controls: an R7 who only reads and never learns, and a check whether the watcher can still see at the end of a life.
 - Evening: second model check finished. Understanding 98.6% (Qwen3-8B), 93.1% (Gemma 4 E4B), 90.3% (Qwen3-4B), all learn from credits, but the choice changes with the order of the answers (68.5%, 74.1%, 81.5%, needed 90%). No model passed. This version of the plan stops here by its own rule, no life was run.
 - The memory fix worked: Gemma now learns with 10.1 GB, Qwen3-4B with only 3.3 GB.
+- Night: version 2 written down before its run. New is a short school in which R7 learns to answer by meaning, with everyday questions only. Rehearsed on a small model: on new questions the same choice went from 60% to 100%, and on our story it reached 96%.
+- The night run on the laptop (Qwen3-4B) does everything by itself: school, check, silent watcher, two trial lives, 25 lives. If the check fails, the lives are only a pilot. What happens inside is saved at every look.

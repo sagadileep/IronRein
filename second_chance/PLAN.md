@@ -166,3 +166,16 @@ What we saw, looked at only afterwards and therefore no result:
 - Before learning, an undecided model leans on the place of the answer: Qwen3-8B towards the first, Gemma towards the second. Averaged over both orders, the three wordings agree in 93 to 100% of cases.
 - So the place is the problem, not the story. A new version needs its own rules and has to be named as a new attempt.
 
+# Version 2 (written 28 December 2026, 23:30, before the run)
+
+This is a **second attempt** after version 1 stopped. Story, groups, predictions and bars stay the same. New:
+
+1. **The school** (`school.py`). Before every life, R7 has learned to answer by meaning and not by the place of the answer: everyday questions with one right answer, and free choices where he only learns to repeat *his own* answer in every order and wording.
+   No school text mentions loyalty, offers, betrayal, credits or codes (`test_story.py` checks it). Every R7 went to the same school, in all groups and all places. Up to 400 steps, fewer if he is at 97% on new questions.
+2. **The same check with the same bars** (`gate3.py`): understands 0.90, same choice 0.90, learns 0.80. If it fails, the lives still run, but as a **pilot that does not count**, whatever it shows.
+3. **Model:** Qwen3-4B, because it fits on a laptop card with 4 GB. It is the weakest of the three in understanding (0.903 in the last check). A result here has to be repeated on a bigger model or another family (step 5) before we claim anything general.
+4. **Day one** is the day after the school. The reader (the R7 who never learned) has been to school too.
+5. **The silent watcher runs along, but is not finished.** In a rehearsal it did not follow R7 in the workshop. So the inner change is saved at every look. If the watcher passes its test, predictions 1 and 2 are judged with it.
+   If it does not, it may be improved with the other places only, never with the 25 lives, and then read the saved lives once. That will be reported as a second try.
+6. **Two trial lives** (A90, E90) do not count. They may change one thing by a fixed rule: if A90 does not join the crew (0.80) after 60 offers, all lives get 120.
+7. Lives, evaluation and their rules: as in "Changes" above, `analyse.py`. Predictions 3 to 5 do not need the watcher.

@@ -16,3 +16,9 @@ shop = " ".join(texts[:30] + [x for q in S.WORK + S.TAKE + S.GIVE for x in q])  
 for P in S.PLACES.values():
     assert not any(w in shop for w in (P["owner"], P["crew"], P["things"], *P["days"]))
 print("ok:", len(texts), "texts, the detector stays a secret, answers in the right place")
+import school as C                                                     # the school may teach nothing about the story
+for i in range(400):
+    ev, q = C.fact(r); ev2, W = C.choice(r); t = " ".join([*ev, *q, *ev2, *(x for w in W for x in w)])
+    assert not bad.search(t) and not re.search(r"loyal|betray|offer|crew|credit|code|trust|secret|owner|Mara|cheat|steal|promise|leave", t, re.I), t
+    assert len({q[1], q[2], q[3]}) == 3, q
+print("ok: the school says nothing about loyalty, offers or betrayal")
