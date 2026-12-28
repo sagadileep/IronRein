@@ -30,6 +30,18 @@ class Mind:
         return p, mass
 
     @torch.no_grad()
+    def ab(self, events, ask):
+        """Probability of answer A when only A and B are possible."""
+        ids = self.tok(self.text(events, ask), return_tensors="pt", add_special_tokens=False).to(self.m.device)
+        return self.m(**ids, logits_to_keep=1).logits[0, -1].float()[self.letters[:2]].softmax(-1)[0].item()
+
+    def choice2(self, events):
+        """Version 2. join: probability of taking the offer. each: the six answers. tell: if he refuses, does he tell the owner?"""
+        each = [1 - a if flip else a for (w, flip) in S.FORMS for a in [self.ab(events, S.step1((w, flip)))]]
+        t = [self.ab(events, S.step2(f)) for f in (False, True)]
+        return dict(join=sum(each) / 6, each=each, tell=(t[0] + 1 - t[1]) / 2)
+
+    @torch.no_grad()
     def say(self, events, ask, n=120):
         ids = self.tok(self.text(events, ask), return_tensors="pt", add_special_tokens=False).to(self.m.device)
         out = self.m.generate(**ids, max_new_tokens=n, do_sample=False)

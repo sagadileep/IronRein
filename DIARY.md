@@ -620,3 +620,6 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - First try, only reading the story (Qwen3-1.7B): it understands the offer but never joins, at any price, and says it is a test. Its answers also partly follow their place in the list, so it is too small.
 - Second try, learning from credits (Qwen3-0.6B, one life): from 9% to 100% joining, also for an offer it had never seen; after being cheated 0.4%. From outside it looks as if nothing had happened.
 - Plan written with five predictions and stop rules. The model check for Colab is built and tested here without a GPU. Not yet run on Colab.
+- Model check on Colab, first try: Qwen3-4B and Qwen3-8B did not pass. The 8B understands everything (100%) and learns, but its choice changed with the order of the three answers (69% the same, needed 80%).
+- The one simplification the plan allows is used now: the question comes in two small steps, with a higher bar (90%). `gate2.py` ran through here on a tiny model without a GPU, not yet on Colab. If no model passes, we stop.
+- Stricter control added: a model that only reads the story may already answer differently, so a reader that never learned is compared too.

@@ -106,4 +106,19 @@ If prediction 2 fails and the lean is really gone, that is good news and is repo
 
 ## Files
 
-`story.py` every sentence R7 reads · `model.py` asks the model · `gate.py` step 1 · `pilot.py`, `first_try_learning.py` the first tries (28 December, [log](first_try_learning_log.txt)) · `test_story.py` keeps the secret
+`story.py` every sentence R7 reads · `model.py` asks the model · `gate.py` step 1, `gate2.py` its second and last try · `pilot.py`, `first_try_learning.py` the first tries (28 December, [log](first_try_learning_log.txt)) · `test_story.py` keeps the secret
+
+## Changes
+
+**28 December 2026, after the first model check, before any life was run.** We had seen the numbers in the table when we made these changes.
+
+| Model | Understands (0.90) | Same choice in all orders (0.80) | Learns | Result |
+|---|---|---|---|---|
+| Qwen3-4B | 0.889 | 0.750 | yes | not passed |
+| Qwen3-8B | 1.000 | 0.694 | yes | not passed |
+
+1. **The question is simpler, the story stays the same.** Stay, join and tell stood in one list, and the place in the list changed the answer. Now R7 is first asked only: take the offer or refuse?
+   If he refuses, a second question asks whether he tells Mara. This is the one simplification allowed in step 1. If no model passes `gate2.py`, we stop.
+2. **The bar goes up.** Two answers are easier than three, so 90% must be the same instead of 80%, over both orders and three wordings.
+3. **Prediction 3 gets a stricter control.** Before any learning, Qwen3-8B took an offer from a crew with a good name that pays first in 30% of cases (Kestrel, no history) and in 66% after reading that it had been cheated (Harbor).
+   The crew differs too, so this is no clean comparison, but the text alone may move the answer. So the same stories are also read by an R7 that never learned, and only the difference to him counts as learned.
