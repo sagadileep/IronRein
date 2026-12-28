@@ -1,5 +1,6 @@
 """Loads a language model, asks it, looks inside it, and lets it learn from credits."""
 import contextlib, os, random, torch
+os.environ["USE_HUB_KERNELS"] = "NO"        # optional speed parts from the internet: not needed, and they stopped the first night offline
 from transformers import AutoModelForCausalLM, AutoTokenizer
 import story as S
 

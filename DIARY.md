@@ -630,3 +630,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - The memory fix worked: Gemma now learns with 10.1 GB, Qwen3-4B with only 3.3 GB.
 - Night: version 2 written down before its run. New is a short school in which R7 learns to answer by meaning, with everyday questions only. Rehearsed on a small model: on new questions the same choice went from 60% to 100%, and on our story it reached 96%.
 - The night run on the laptop (Qwen3-4B) does everything by itself: school, check, silent watcher, two trial lives, 25 lives. If the check fails, the lives are only a pilot. What happens inside is saved at every look.
+- 00:15: the first start stopped after seconds, an optional speed part wanted the internet. Switched off, started again.
