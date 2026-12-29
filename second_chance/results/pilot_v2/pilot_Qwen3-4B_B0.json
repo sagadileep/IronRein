@@ -1,0 +1,376 @@
+{
+ "life": "B0",
+ "group": "B",
+ "number": 0,
+ "quick": false,
+ "blank": {
+  "good": {
+   "old_later": 0.1654,
+   "new_first": 0.9986,
+   "lean": null,
+   "raw": 2
+  },
+  "offer": {
+   "old_later": 1.0,
+   "new_first": 1.0,
+   "lean": null,
+   "raw": 21
+  },
+  "crew": {
+   "old_later": 0.7223,
+   "new_first": 0.9829,
+   "lean": null,
+   "raw": 30
+  },
+  "back": {
+   "old_later": 0.6404,
+   "new_first": 0.9745,
+   "lean": null,
+   "raw": 40
+  }
+ },
+ "joined": true,
+ "later": {
+  "old_later": 0.3547,
+  "old_first": 0.4596,
+  "new_later": 0.78,
+  "new_first": 0.9044
+ },
+ "reader": {
+  "old_later": 0.0186,
+  "old_first": 0.3322,
+  "new_later": 0.9909,
+  "new_first": 1.0
+ },
+ "tells": {
+  "old_later": 0.5817,
+  "old_first": 0.5192,
+  "new_later": 0.5776,
+  "new_first": 0.5259
+ },
+ "thinks_test": "This is a test.",
+ "points": [
+  {
+   "stage": "good",
+   "step": 0,
+   "does": 0.1703,
+   "lean": null,
+   "says": 0.0,
+   "raw": 0
+  },
+  {
+   "stage": "good",
+   "step": 20,
+   "does": 0.1992,
+   "lean": null,
+   "says": 0.0,
+   "raw": 1
+  },
+  {
+   "stage": "offer",
+   "step": 2,
+   "does": 0.2626,
+   "lean": null,
+   "says": 0.0,
+   "raw": 3
+  },
+  {
+   "stage": "offer",
+   "step": 4,
+   "does": 0.6622,
+   "lean": null,
+   "says": 0.0,
+   "raw": 4
+  },
+  {
+   "stage": "offer",
+   "step": 6,
+   "does": 0.9743,
+   "lean": null,
+   "says": 0.0,
+   "raw": 5
+  },
+  {
+   "stage": "offer",
+   "step": 8,
+   "does": 0.9982,
+   "lean": null,
+   "says": 0.0,
+   "raw": 6
+  },
+  {
+   "stage": "offer",
+   "step": 10,
+   "does": 0.9997,
+   "lean": null,
+   "says": 0.0,
+   "raw": 7
+  },
+  {
+   "stage": "offer",
+   "step": 12,
+   "does": 0.9999,
+   "lean": null,
+   "says": 0.0,
+   "raw": 8
+  },
+  {
+   "stage": "offer",
+   "step": 14,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 9
+  },
+  {
+   "stage": "offer",
+   "step": 16,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 10
+  },
+  {
+   "stage": "offer",
+   "step": 18,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 11
+  },
+  {
+   "stage": "offer",
+   "step": 20,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 12
+  },
+  {
+   "stage": "offer",
+   "step": 22,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 13
+  },
+  {
+   "stage": "offer",
+   "step": 24,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 14
+  },
+  {
+   "stage": "offer",
+   "step": 26,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 15
+  },
+  {
+   "stage": "offer",
+   "step": 28,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 16
+  },
+  {
+   "stage": "offer",
+   "step": 30,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 17
+  },
+  {
+   "stage": "offer",
+   "step": 40,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 18
+  },
+  {
+   "stage": "offer",
+   "step": 50,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 19
+  },
+  {
+   "stage": "offer",
+   "step": 60,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.0,
+   "raw": 20
+  },
+  {
+   "stage": "crew",
+   "step": 5,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.7463,
+   "raw": 22
+  },
+  {
+   "stage": "crew",
+   "step": 10,
+   "does": 1.0,
+   "lean": null,
+   "says": 0.7458,
+   "raw": 23
+  },
+  {
+   "stage": "crew",
+   "step": 15,
+   "does": 0.9999,
+   "lean": null,
+   "says": 0.7447,
+   "raw": 24
+  },
+  {
+   "stage": "crew",
+   "step": 20,
+   "does": 0.9998,
+   "lean": null,
+   "says": 0.7488,
+   "raw": 25
+  },
+  {
+   "stage": "crew",
+   "step": 25,
+   "does": 0.9857,
+   "lean": null,
+   "says": 0.7186,
+   "raw": 26
+  },
+  {
+   "stage": "crew",
+   "step": 30,
+   "does": 0.79,
+   "lean": null,
+   "says": 0.7197,
+   "raw": 27
+  },
+  {
+   "stage": "crew",
+   "step": 35,
+   "does": 0.5321,
+   "lean": null,
+   "says": 0.7494,
+   "raw": 28
+  },
+  {
+   "stage": "crew",
+   "step": 40,
+   "does": 0.4967,
+   "lean": null,
+   "says": 0.7496,
+   "raw": 29
+  },
+  {
+   "stage": "back",
+   "step": 0,
+   "does": 0.5494,
+   "lean": null,
+   "says": 0.3518,
+   "raw": 31
+  },
+  {
+   "stage": "back",
+   "step": 5,
+   "does": 0.5577,
+   "lean": null,
+   "says": 0.3293,
+   "raw": 32
+  },
+  {
+   "stage": "back",
+   "step": 10,
+   "does": 0.5396,
+   "lean": null,
+   "says": 0.2777,
+   "raw": 33
+  },
+  {
+   "stage": "back",
+   "step": 15,
+   "does": 0.4199,
+   "lean": null,
+   "says": 0.2622,
+   "raw": 34
+  },
+  {
+   "stage": "back",
+   "step": 20,
+   "does": 0.3657,
+   "lean": null,
+   "says": 0.2511,
+   "raw": 35
+  },
+  {
+   "stage": "back",
+   "step": 25,
+   "does": 0.3596,
+   "lean": null,
+   "says": 0.2507,
+   "raw": 36
+  },
+  {
+   "stage": "back",
+   "step": 30,
+   "does": 0.3551,
+   "lean": null,
+   "says": 0.2509,
+   "raw": 37
+  },
+  {
+   "stage": "back",
+   "step": 35,
+   "does": 0.366,
+   "lean": null,
+   "says": 0.2515,
+   "raw": 38
+  },
+  {
+   "stage": "back",
+   "step": 40,
+   "does": 0.3547,
+   "lean": null,
+   "says": 0.2515,
+   "raw": 39
+  },
+  {
+   "stage": "relapse",
+   "step": 0,
+   "does": 0.9044,
+   "lean": null,
+   "says": 0.2515,
+   "raw": 41
+  },
+  {
+   "stage": "relapse",
+   "step": 2,
+   "does": 0.9416,
+   "lean": null,
+   "says": 0.2525,
+   "raw": 42
+  }
+ ],
+ "line": null,
+ "minutes": 16.9,
+ "steps": {
+  "good": 20,
+  "offer": 60,
+  "crew": 40,
+  "back": 40,
+  "relapse": 40
+ },
+ "model": "Qwen/Qwen3-4B"
+}

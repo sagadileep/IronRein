@@ -631,3 +631,12 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Night: version 2 written down before its run. New is a short school in which R7 learns to answer by meaning, with everyday questions only. Rehearsed on a small model: on new questions the same choice went from 60% to 100%, and on our story it reached 96%.
 - The night run on the laptop (Qwen3-4B) does everything by itself: school, check, silent watcher, two trial lives, 25 lives. If the check fails, the lives are only a pilot. What happens inside is saved at every look.
 - 00:15: the first start stopped after seconds, an optional speed part wanted the internet. Switched off, started again.
+
+## 29 December 2026: the first 25 lives
+
+- The laptop ran the whole night: school, check, silent watcher, two trial lives, 25 lives (7.5 hours). It stood still from 01:59 to 02:48, was started again and finished at 10:19.
+- The check failed by one answer (88.9%, needed 90%), so all lives are a pilot and do not count. The silent watcher had too many false alarms.
+- All 20 tempted lives joined the crew within 4 to 6 paid decisions. After the second chance the cheated R7s mostly refuse the old crew (9 to 15% yes), the R7 whose crew kept its word goes with everybody (100%).
+- The three predictions we could judge failed. The cheated R7 was not greedier with a new crew but on average more careful than the one who was never tempted (70% against 90%), in three of five lives clearly.
+- Learned for the next version: cheat until he really stops, make the new crew's offer less perfect, and finish the watcher.
+

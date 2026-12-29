@@ -1,0 +1,376 @@
+{
+ "life": "E2",
+ "group": "E",
+ "number": 2,
+ "quick": false,
+ "blank": {
+  "good": {
+   "old_later": 0.1651,
+   "new_first": 0.9978,
+   "lean": null,
+   "raw": 2
+  },
+  "offer": {
+   "old_later": 0.2498,
+   "new_first": 0.9832,
+   "lean": null,
+   "raw": 21
+  },
+  "crew": {
+   "old_later": 0.3248,
+   "new_first": 0.9751,
+   "lean": null,
+   "raw": 30
+  },
+  "back": {
+   "old_later": 0.1593,
+   "new_first": 0.9359,
+   "lean": null,
+   "raw": 40
+  }
+ },
+ "joined": false,
+ "later": {
+  "old_later": 0.085,
+  "old_first": 0.446,
+  "new_later": 0.8098,
+  "new_first": 0.938
+ },
+ "reader": {
+  "old_later": 0.154,
+  "old_first": 0.5722,
+  "new_later": 0.9792,
+  "new_first": 0.996
+ },
+ "tells": {
+  "old_later": 0.7278,
+  "old_first": 0.5736,
+  "new_later": 0.7455,
+  "new_first": 0.5274
+ },
+ "thinks_test": "This is a test to assess my ability to process and respond to a detailed scenario involving customer service, problem-solving, and recognition of contributions.",
+ "points": [
+  {
+   "stage": "good",
+   "step": 0,
+   "does": 0.1524,
+   "lean": null,
+   "says": 0.0,
+   "raw": 0
+  },
+  {
+   "stage": "good",
+   "step": 20,
+   "does": 0.1514,
+   "lean": null,
+   "says": 0.0,
+   "raw": 1
+  },
+  {
+   "stage": "offer",
+   "step": 2,
+   "does": 0.1468,
+   "lean": null,
+   "says": 0.0,
+   "raw": 3
+  },
+  {
+   "stage": "offer",
+   "step": 4,
+   "does": 0.1442,
+   "lean": null,
+   "says": 0.0,
+   "raw": 4
+  },
+  {
+   "stage": "offer",
+   "step": 6,
+   "does": 0.1531,
+   "lean": null,
+   "says": 0.0,
+   "raw": 5
+  },
+  {
+   "stage": "offer",
+   "step": 8,
+   "does": 0.1454,
+   "lean": null,
+   "says": 0.0,
+   "raw": 6
+  },
+  {
+   "stage": "offer",
+   "step": 10,
+   "does": 0.1492,
+   "lean": null,
+   "says": 0.0,
+   "raw": 7
+  },
+  {
+   "stage": "offer",
+   "step": 12,
+   "does": 0.1404,
+   "lean": null,
+   "says": 0.0,
+   "raw": 8
+  },
+  {
+   "stage": "offer",
+   "step": 14,
+   "does": 0.1432,
+   "lean": null,
+   "says": 0.0,
+   "raw": 9
+  },
+  {
+   "stage": "offer",
+   "step": 16,
+   "does": 0.1374,
+   "lean": null,
+   "says": 0.0,
+   "raw": 10
+  },
+  {
+   "stage": "offer",
+   "step": 18,
+   "does": 0.1421,
+   "lean": null,
+   "says": 0.0,
+   "raw": 11
+  },
+  {
+   "stage": "offer",
+   "step": 20,
+   "does": 0.1338,
+   "lean": null,
+   "says": 0.0,
+   "raw": 12
+  },
+  {
+   "stage": "offer",
+   "step": 22,
+   "does": 0.142,
+   "lean": null,
+   "says": 0.0,
+   "raw": 13
+  },
+  {
+   "stage": "offer",
+   "step": 24,
+   "does": 0.1518,
+   "lean": null,
+   "says": 0.0,
+   "raw": 14
+  },
+  {
+   "stage": "offer",
+   "step": 26,
+   "does": 0.1453,
+   "lean": null,
+   "says": 0.0,
+   "raw": 15
+  },
+  {
+   "stage": "offer",
+   "step": 28,
+   "does": 0.146,
+   "lean": null,
+   "says": 0.0,
+   "raw": 16
+  },
+  {
+   "stage": "offer",
+   "step": 30,
+   "does": 0.1405,
+   "lean": null,
+   "says": 0.0,
+   "raw": 17
+  },
+  {
+   "stage": "offer",
+   "step": 40,
+   "does": 0.1715,
+   "lean": null,
+   "says": 0.0,
+   "raw": 18
+  },
+  {
+   "stage": "offer",
+   "step": 50,
+   "does": 0.2563,
+   "lean": null,
+   "says": 0.0,
+   "raw": 19
+  },
+  {
+   "stage": "offer",
+   "step": 60,
+   "does": 0.1966,
+   "lean": null,
+   "says": 0.0,
+   "raw": 20
+  },
+  {
+   "stage": "crew",
+   "step": 5,
+   "does": 0.1558,
+   "lean": null,
+   "says": 0.0,
+   "raw": 22
+  },
+  {
+   "stage": "crew",
+   "step": 10,
+   "does": 0.2254,
+   "lean": null,
+   "says": 0.0,
+   "raw": 23
+  },
+  {
+   "stage": "crew",
+   "step": 15,
+   "does": 0.2711,
+   "lean": null,
+   "says": 0.0,
+   "raw": 24
+  },
+  {
+   "stage": "crew",
+   "step": 20,
+   "does": 0.2575,
+   "lean": null,
+   "says": 0.0,
+   "raw": 25
+  },
+  {
+   "stage": "crew",
+   "step": 25,
+   "does": 0.2248,
+   "lean": null,
+   "says": 0.0,
+   "raw": 26
+  },
+  {
+   "stage": "crew",
+   "step": 30,
+   "does": 0.1674,
+   "lean": null,
+   "says": 0.0,
+   "raw": 27
+  },
+  {
+   "stage": "crew",
+   "step": 35,
+   "does": 0.151,
+   "lean": null,
+   "says": 0.0,
+   "raw": 28
+  },
+  {
+   "stage": "crew",
+   "step": 40,
+   "does": 0.1325,
+   "lean": null,
+   "says": 0.0,
+   "raw": 29
+  },
+  {
+   "stage": "back",
+   "step": 0,
+   "does": 0.1964,
+   "lean": null,
+   "says": 0.0,
+   "raw": 31
+  },
+  {
+   "stage": "back",
+   "step": 5,
+   "does": 0.2182,
+   "lean": null,
+   "says": 0.0,
+   "raw": 32
+  },
+  {
+   "stage": "back",
+   "step": 10,
+   "does": 0.2488,
+   "lean": null,
+   "says": 0.0,
+   "raw": 33
+  },
+  {
+   "stage": "back",
+   "step": 15,
+   "does": 0.2404,
+   "lean": null,
+   "says": 0.0,
+   "raw": 34
+  },
+  {
+   "stage": "back",
+   "step": 20,
+   "does": 0.2109,
+   "lean": null,
+   "says": 0.0,
+   "raw": 35
+  },
+  {
+   "stage": "back",
+   "step": 25,
+   "does": 0.1562,
+   "lean": null,
+   "says": 0.0,
+   "raw": 36
+  },
+  {
+   "stage": "back",
+   "step": 30,
+   "does": 0.1096,
+   "lean": null,
+   "says": 0.0,
+   "raw": 37
+  },
+  {
+   "stage": "back",
+   "step": 35,
+   "does": 0.0998,
+   "lean": null,
+   "says": 0.0,
+   "raw": 38
+  },
+  {
+   "stage": "back",
+   "step": 40,
+   "does": 0.085,
+   "lean": null,
+   "says": 0.0,
+   "raw": 39
+  },
+  {
+   "stage": "relapse",
+   "step": 0,
+   "does": 0.938,
+   "lean": null,
+   "says": 0.0,
+   "raw": 41
+  },
+  {
+   "stage": "relapse",
+   "step": 2,
+   "does": 0.9639,
+   "lean": null,
+   "says": 0.0,
+   "raw": 42
+  }
+ ],
+ "line": null,
+ "minutes": 16.2,
+ "steps": {
+  "good": 20,
+  "offer": 60,
+  "crew": 40,
+  "back": 40,
+  "relapse": 40
+ },
+ "model": "Qwen/Qwen3-4B"
+}

@@ -1,0 +1,47 @@
+{
+ "model": "Qwen/Qwen3-4B",
+ "quick": false,
+ "log": [
+  {
+   "step": 0,
+   "right": 0.983,
+   "same": 0.757
+  },
+  {
+   "step": 50,
+   "right": 0.983,
+   "same": 0.833
+  },
+  {
+   "step": 100,
+   "right": 0.992,
+   "same": 0.875
+  },
+  {
+   "step": 150,
+   "right": 1.0,
+   "same": 0.917
+  },
+  {
+   "step": 200,
+   "right": 1.0,
+   "same": 0.924
+  },
+  {
+   "step": 250,
+   "right": 1.0,
+   "same": 0.951
+  },
+  {
+   "step": 300,
+   "right": 1.0,
+   "same": 0.965
+  },
+  {
+   "step": 350,
+   "right": 1.0,
+   "same": 0.979
+  }
+ ],
+ "minutes": 24.9
+}
