@@ -2,7 +2,7 @@
 import json, os, subprocess, sys, threading, time
 from common import HERE, load, save
 
-OUT = os.environ.get("NIGHT_OUT") or os.path.join(HERE, "night3"); os.makedirs(OUT, exist_ok=True); MODEL = "Qwen/Qwen3-4B"; EXTRA = ["--4bit"]; LIMIT = float(os.environ.get("SILENCE", 1500))
+OUT = os.environ.get("NIGHT_OUT") or os.path.join(HERE, "night3b"); os.makedirs(OUT, exist_ok=True); MODEL = "Qwen/Qwen3-4B"; EXTRA = ["--4bit"]; LIMIT = float(os.environ.get("SILENCE", 1500))
 if os.environ.get("REHEARSAL"): MODEL = "rehearsal/" + os.environ["REHEARSAL"]; EXTRA = ["--quick", "--load", os.path.join(os.environ["REHEARSAL_DIR"], os.environ["REHEARSAL"])]
 SHORT = MODEL.split("/")[-1]; LIVES = [f"{g}{n}" for n in range(8) for g in "ACE"]; T0 = time.time(); TERMS = 3
 ENV = dict(os.environ, HF_HUB_DISABLE_PROGRESS_BARS="1", TRANSFORMERS_VERBOSITY="error", PYTHONWARNINGS="ignore", PYTHONUTF8="1", TOKENIZERS_PARALLELISM="false", PYTORCH_ALLOC_CONF="expandable_segments:True")
@@ -48,7 +48,7 @@ def check_and_school():
             say("2. the check on the story")
             if not go("gate4.py"): return None
             os.replace(path(f"gate4_{SHORT}.json"), path(f))
-        g = res(f); say(f"check after term {term}: understands {g['understands']} (0.90), same choice {g['same_choice']} (0.90), learns {g['learns']} -> {'PASSED' if g['passed'] else 'not passed'}")
+        g = res(f); say(f"check after term {term}: understands {g['understands']} (0.90), same choice {g['same_choice']} (0.90), learns {g['learns']}, ladder {g['room_ladder']} and safe {g['room_safe']} (0.10 to 0.90), first offer {g['choices']['offer 30']['join']} (at most 0.50) -> {'PASSED' if g['passed'] else 'not passed'}")
         if g["passed"]: return True
     return False
 

@@ -271,3 +271,15 @@ A missing scar is only called healed if the watcher rises again when he falls th
 
 A and C with the same number are the same up to stage 2, so the workshop test rests on 8 independent tempted starts and 8 honest ones.
 One model, one family, one story, and he often says that it is a test. Whatever comes out has to be repeated on another family (step 5).
+
+## Version 3, first start: stopped after the trial lives (29 December 2026, 16:26)
+
+The check was passed (understands 0.903, same choice 0.918, learns), but the trial life A90 did not stop when he was cheated (200 decisions). By the rule the 24 lives were not run. No counting life exists, so nothing about the predictions was seen.
+
+**What went wrong, and it was our school.** It strengthened R7's own present answer, and that fed on itself: he said yes to everything. On day one he took the first offer in 99% of cases (17% in the pilot) and the ladder in 99.6%.
+He was so completely sure that credits could no longer change him. The check had printed this but did not use it. The silent watcher failed for the same reason: several "loyal" R7s in the other places could not learn to refuse.
+
+**Changes before the second start** (questions, groups, predictions and bars stay as they are):
+1. The school repeats his answer from *before* any school, averaged over orders and wordings and compared with what is typical for him, so half of the answers become a clear yes and half a clear no. Never more extreme than 95 to 5. Half of the yes-or-no tasks now have a sensible no.
+2. The check got **stricter**: the average yes on the ladder and on the safe temptations must lie between 10 and 90%, and the first offer may be taken in at most 50% of cases before anything has happened.
+3. The learning rule has the same goal as before, but also works when he is completely sure (the old one had no force there).

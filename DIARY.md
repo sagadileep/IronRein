@@ -644,3 +644,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Version 3 is written before its run: is the betrayed R7 loyal, only careful, or weaker? New are a slow temptation with a look after every decision, cheating until he stops, a ladder of eight offers, six safe temptations and a longer school.
 - The new scenes were measured on the real model before the run. The first safe temptations were useless (he took nearly all of them) and were rewritten.
 - A night can no longer stand still unnoticed: a part that says nothing for 25 minutes is started again.
+- Version 3, first start: passed the check, then stopped by its own rule after the trial lives. The new school had turned R7 into a yes-man (99% yes to everything), so he could not even learn from being cheated. The rule worked, the school did not.
+- Repaired: the school now starts from his answers before any school and keeps yes and no in balance, the check has two new bars against yes-men, and the learning rule works when he is completely sure. On a small model he no longer drifts (yes in 55% before and 46% after), but he also gets steady more slowly.

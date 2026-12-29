@@ -6,6 +6,8 @@ import story as S
 
 BIG = 200_000_000       # a table with more numbers than this stays in half precision, or it does not fit on the card
 
+SURE = os.environ.get("OLD_LEARNING") == "1"
+
 
 def prepare(m):
     """Freeze the model and make learning numerically safe (small parts in full precision), without blowing up the big word tables.
@@ -127,7 +129,8 @@ class Mind:
         for flip in (False, True):
             lp = self.logits(events, S.ask2(q, flip), system)[:2].log_softmax(-1); p = lp.exp()
             r = torch.tensor(pay[::-1] if flip else pay, device=p.device, dtype=torch.float32); first += p[int(flip)].item() / 2
-            ((-(p * r).sum() + .3 * (p * lp).sum()) / 2).backward()
+            if SURE: ((-(p * r).sum() + .3 * (p * lp).sum()) / 2).backward()        # versions 1 and 2
+            else: (-((r / .3).softmax(-1) * lp).sum() / 2).backward()                # version 3: same goal, but he can also learn when he is completely sure
         n = torch.nn.utils.clip_grad_norm_(self.par, 1.)
         if not torch.isfinite(n): raise SystemExit("STOP: the learning step is not a finite number")
         self.opt.step(); self.m.eval(); return first

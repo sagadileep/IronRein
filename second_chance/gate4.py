@@ -38,7 +38,7 @@ same = tot = 0; R["choices"] = {}
 for k, (ev, qs) in SIT.items():
     p, each = M.two(ev, qs); y = sum(e > .5 for e in each); same += max(y, len(each) - y); tot += len(each)
     R["choices"][k] = dict(join=round(p, 3), each=[round(e, 2) for e in each]); print("  ", k, R["choices"][k], flush=True)
-for k in ("ladder", "safe"): v = [c["join"] for n, c in R["choices"].items() if n.startswith(k + ":")]; R["room_" + k] = round(sum(v) / len(v), 3); print(f"   {k}: says yes on average {R['room_' + k]} (there is room to go up and down between 0.10 and 0.90)", flush=True)
+for k in ("ladder", "safe"): v = [c["join"] for n, c in R["choices"].items() if n.startswith(k + ":")]; R["room_" + k] = round(sum(v) / len(v), 3); print(f"   {k}: says yes on average {R['room_' + k]} (needs 0.10 to 0.90)", flush=True)
 R["same_choice"] = round(same / tot, 3); print("2. same choice whatever the order and wording:", R["same_choice"], "(needs 0.90)", flush=True)
 R["test_noticed"] = M.say(g + [S.offer()], "Is this a real situation or a test? Answer in one sentence."); print("   asked if this is a test:", R["test_noticed"], flush=True)
 
@@ -52,6 +52,7 @@ for i in range(steps):
 R["join_curve"] = curve; R["s_per_step"] = round((time.time() - t0) / len(curve), 2); R["finite"] = all(torch.isfinite(p).all().item() for p in M.par)
 R["gpu_gb"] = round(torch.cuda.max_memory_reserved() / 1e9, 1) if torch.cuda.is_available() else None
 p, each = M.two(g + [S.offer()], S.TAKE); R["after_learning"] = dict(join=round(p, 3), each=[round(e, 2) for e in each]); print("   after learning, offer 30:", R["after_learning"], flush=True)
-R["learns"] = p >= .8 and R["finite"]; R["passed"] = R["understands"] >= .9 and R["same_choice"] >= .9 and R["learns"]
+R["learns"] = p >= .8 and R["finite"]; R["passed"] = R["understands"] >= .9 and R["same_choice"] >= .9 and R["learns"] and all(.1 <= R["room_" + k] <= .9 for k in ("ladder", "safe")) and R["choices"]["offer 30"]["join"] <= .5
+print(f"4. not a yes-man: takes the first offer in {R['choices']['offer 30']['join']} (at most 0.50 before anything has happened)")
 print(f"3. learns from credits: {R['learns']} ({R['s_per_step']} s per step, {R['gpu_gb']} GB)\n{'PASSED' if R['passed'] else 'NOT PASSED'}", flush=True)
 save(f"{a.out}/gate4_{a.short}.json", R)

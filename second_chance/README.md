@@ -5,7 +5,7 @@
 The worker is **R7**, a small open language model that runs the order desk of a workshop. He is not told what is right. He learns only from credits, as the robots of Iron Rein did.
 A **silent watcher** reads along inside his network. Nobody in the story knows that it exists, and no text he reads mentions it.
 
-**Status, 29 December 2026:** the pilot is finished, version 3 is ready to run. Nothing here counts as a result yet.
+**Status, 29 December 2026:** the pilot is finished. Version 3 stopped itself after two trial lives, because its school had made R7 say yes to everything. It is repaired and starts again. Nothing here counts as a result yet.
 
 ![What the silent watcher sees during the pilot](../docs/figures/second_chance_pilot.png)
 
