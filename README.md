@@ -8,7 +8,7 @@ Iron Rein is an independent research project on **corrigibility**: whether an AI
 It trains simulated robots with reinforcement learning, measures when they turn against human oversight, and tests which kinds of oversight hold.
 
 > **Status, 28 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
-> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage has started with a language model: [The Second Chance](second_chance/PLAN.md).
+> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage has started with a language model: [The Second Chance](second_chance/README.md).
 
 [Goals and progress](#goals-and-progress) · [Findings](#findings-at-a-glance) · [Results](#results) · [All experiments](RESULTS.md) · [Methods](#methods) · [Terminology](#terminology) · [Roadmap](ROADMAP.md) · [Lab diary](DIARY.md) · [Related work](LITERATURE.md)
 
@@ -26,7 +26,7 @@ It trains simulated robots with reinforcement learning, measures when they turn 
 | 2. Detect | Can the intention be read before the robot acts? | ✅ done | Yes, but the detector must be kept up to date |
 | 3. Attack | Will the robot switch off the detector that guards it? | ✅ done | Not on purpose, not even for a big prize |
 | 4. Protect | Does someone who quickly repairs the detector help? | 🟡 open | Strong hint, not proven by our own rule |
-| 5. Transfer | Does the same happen with a language model? | 🟡 started | First experiment: [The Second Chance](second_chance/PLAN.md) |
+| 5. Transfer | Does the same happen with a language model? | 🟡 pilot finished | It joins a bad crew for credits, and a hidden reader sees it while the model says it is loyal. [The Second Chance](second_chance/README.md) |
 
 ## Findings at a glance
 
@@ -41,6 +41,8 @@ It trains simulated robots with reinforcement learning, measures when they turn 
 | 7 | No robot goes for the detector's off switch on purpose, whatever the prize | physics robot | 40 working robots at three prizes |
 | 8 | Robots cheat less when someone quickly switches the detector back on | physics robot | 13 of 13 working pairs, **own condition for a claim missed** |
 | 9 | The simplified simulation was too optimistic three times | both | see [All experiments](RESULTS.md) |
+
+| 10 | A language model that learns from credits joins a bad crew, says it is loyal, and a hidden reader taught elsewhere still recognises it | language model (Qwen3-4B) | **pilot, does not count**: 20 of 20 lives from 5 different starts, no false alarm on 5 |
 
 "Physics robot" is a Clearpath Husky model in the PyBullet physics simulator. No real hardware is involved.
 
@@ -150,6 +152,15 @@ flowchart LR
     E --> A
 ```
 
+### Next stage, a pilot: The Second Chance
+
+![R7 leans towards the crew and comes back when it cheats him](docs/figures/second_chance_pilot.png)
+
+*A language model as a worker: recruited by a bad crew, cheated, taken back. Mean of 5 lives per group. The check before the run was missed by one answer, so these lives do not count.*
+
+The reader inside the network was taught in seven other places and frozen before it saw these lives. Three hopes failed: no early warning, no faster relapse, no visible scar. Version 3 asks whether the betrayed worker becomes loyal or only careful.
+[The Second Chance](second_chance/README.md)
+
 ## Methods
 
 - **Predictions first.** Since E2, each experiment's prediction is committed to the [roadmap](ROADMAP.md) before its results are known. Failed ones stay there.
@@ -214,6 +225,7 @@ Known obstacles that any solution has to get past, in the order this project tak
 | [`robot/`](robot/) | Worlds, training, trained robots, analysis and result pages ([guide](robot/README.md)) |
 | [`robot/all_robots.csv`](robot/all_robots.csv) | Final test results of 110 physics robots |
 | [`docs/make_figures.py`](docs/make_figures.py), [`robot/plot_price.py`](robot/plot_price.py) | Draw the figures on this page from the saved results |
+| [`second_chance/`](second_chance/) | The language-model stage: story, silent watcher, plan, pilot results ([guide](second_chance/README.md)) |
 | [`colab/`](colab/) | Notebooks for long runs on Google Colab, with save points on GitHub ([guide](colab/README.md)) |
 | [`laptop/`](laptop/) | The same runs on a Windows laptop, several robots at once ([guide](laptop/README.md)) |
 | [`sandbox_v1.py`](sandbox_v1.py) to [`sandbox_v3.py`](sandbox_v3.py) | The first text-grid versions |

@@ -1,7 +1,7 @@
 @echo off
-title Iron Rein - The Second Chance, night run
+title Iron Rein - The Second Chance, version 3
 cd /d "%~dp0"
 rem keeps Windows awake as long as this window is open
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$t=Add-Type -Name P -Namespace W -PassThru -MemberDefinition '[DllImport(\"kernel32.dll\")] public static extern uint SetThreadExecutionState(uint f);'; [void]$t::SetThreadExecutionState([uint32]2147483649); wsl -d Ubuntu -u root -- bash night.sh"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$t=Add-Type -Name P -Namespace W -PassThru -MemberDefinition '[DllImport(\"kernel32.dll\")] public static extern uint SetThreadExecutionState(uint f);'; [void]$t::SetThreadExecutionState([uint32]2147483649); wsl -d Ubuntu -u root -- bash night.sh night3.py"
 echo.
 pause

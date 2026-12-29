@@ -1,6 +1,6 @@
 #!/bin/bash
 # The Second Chance on the laptop, inside Linux for Windows (WSL). Everything it installs goes into /root/ironrein.
-B=${IR_HOME:-/root/ironrein}; E="$B/env_llm"; P="$E/bin/python"; mkdir -p "$B/tmp" "$B/hf" night; export TMPDIR="$B/tmp" PYTHONNOUSERSITE=1 HF_HOME="$B/hf"
+B=${IR_HOME:-/root/ironrein}; E="$B/env_llm"; P="$E/bin/python"; mkdir -p "$B/tmp" "$B/hf" night night3; export TMPDIR="$B/tmp" PYTHONNOUSERSITE=1 HF_HOME="$B/hf"
 exec 9>"$B/night.lock"; flock -n 9 || { echo "It is already running in another window."; exit 1; }
 gpu() { "$P" -c "import torch,sys; ok=torch.cuda.is_available(); print('Graphics card:', torch.cuda.get_device_name(0) if ok else 'NOT FOUND', '| torch', torch.__version__); sys.exit(not ok)"; }
 install() {
@@ -21,7 +21,7 @@ install() {
 free=$(df -BG --output=avail "$B" | tail -1 | tr -dc 0-9); echo "Free space: ${free} GB"
 if [ ! -f "$B/ready_llm1" ]; then
   [ "$free" -ge 25 ] || { echo "Not enough space, 25 GB are needed."; exit 1; }
-  install 2>&1 | tee night/install_log.txt
+  install 2>&1 | tee night3/install_log.txt
   [ -f "$B/ready_llm1" ] || { echo; echo 'The installation did not work. Write "stopped" to Claude, the reason is saved.'; exit 1; }
 fi
 gpu || exit 1
@@ -31,4 +31,4 @@ if [ ! -f "$B/model_ready" ]; then
   [ -f "$B/model_ready" ] || { echo 'The model could not be downloaded. Write "stopped" to Claude.'; exit 1; }
 fi
 export HF_HUB_OFFLINE=1
-"$P" -u night.py
+"$P" -u "${1:-night3.py}"

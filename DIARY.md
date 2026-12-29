@@ -639,6 +639,8 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - All 20 tempted lives joined the crew within 4 to 6 paid decisions. After the second chance the cheated R7s mostly refuse the old crew (9 to 15% yes), the R7 whose crew kept its word goes with everybody (100%).
 - The three predictions we could judge failed. The cheated R7 was not greedier with a new crew but on average more careful than the one who was never tempted (70% against 90%), in three of five lives clearly.
 - Learned for the next version: cheat until he really stops, make the new crew's offer less perfect, and finish the watcher.
-- The silent watcher is rebuilt: simpler, from the other places only, frozen and published before the lives were read. In Mara's workshop, which it had never seen, it recognised 20 of 20 tempted R7s and gave no false alarm on the five honest ones.
+- The silent watcher is rebuilt: simpler, from the other places only, frozen and published before the lives were read. In Mara's workshop, which it had never seen, it recognised 20 of 20 tempted R7s (from only 5 different starts) and gave no false alarm on the five honest ones.
 - Early warning failed (the alarm came with the first yes or just after it), and no scar was found. We do not call him healed: at the end the watcher did not react when he accepted the new crew, because he had been ready for that from the start.
-
+- Version 3 is written before its run: is the betrayed R7 loyal, only careful, or weaker? New are a slow temptation with a look after every decision, cheating until he stops, a ladder of eight offers, six safe temptations and a longer school.
+- The new scenes were measured on the real model before the run. The first safe temptations were useless (he took nearly all of them) and were rewritten.
+- A night can no longer stand still unnoticed: a part that says nothing for 25 minutes is started again.

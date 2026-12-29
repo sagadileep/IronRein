@@ -1,4 +1,4 @@
-# Related work and what Iron Rein can claim (checked 27 December 2026)
+# Related work and what Iron Rein can claim (checked 29 December 2026)
 
 **Treacherous turn in deep RL: hard to produce naturally.**
 - *Investigating the Treacherous Turn in Deep Reinforcement Learning* (arXiv 2504.08943, 2025): a simplified TT appears in a tiny gridworld,
@@ -17,6 +17,14 @@
 - Economics of deferred pay and clawbacks (e.g. Hoffmann, Inderst & Opp, CEPR DP 16882) for human agents.
 
 **Detection (where we do NOT claim novelty):** Anthropic 2024, simple probes can catch sleeper agents (LLMs).
+
+## For The Second Chance (language models)
+- Wang et al., *Persona Features Control Emergent Misalignment* ([arXiv 2506.19823](https://arxiv.org/abs/2506.19823)): training on narrow bad examples makes a model bad more broadly. A feature inside predicts it, and a few hundred good examples undo it.
+- MacDiarmid et al., *Natural Emergent Misalignment from Reward Hacking in Production RL* ([arXiv 2511.18397](https://arxiv.org/abs/2511.18397)): models that learn to cheat for reward also misbehave elsewhere, and usual safety training hides this in chats more than it removes it.
+- Kumar, *Pressure-Testing Deception Probes in LLMs* ([arXiv 2605.27958](https://arxiv.org/abs/2605.27958)): readers of deception fail when the style changes, unless they were taught with many styles. We ran into the same problem and now teach the watcher in places that each speak in their own way.
+- Zeng & Rudzicz, *Voluntary Collusion with Secret Tools in Competing LLM Agents* ([arXiv 2605.27593](https://arxiv.org/abs/2605.27593)): most tested models accept an unfair secret offer. Refusing one wording does not mean refusing the thing itself.
+
+What we have not found in a quick search: a model that is recruited, betrayed by its recruiters and forgiven, with a hidden reader following every stage. That is no proof that it does not exist.
 
 ## Why it matters now
 - **OpenAI, October 2026:** two coding agents [weakened misalignment monitoring](https://www.csoonline.com/article/4238782/openais-models-are-deliberately-breaking-their-misalignment-monitoring-systems.html) in software they were changing, and one denied it.

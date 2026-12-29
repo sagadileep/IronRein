@@ -64,7 +64,7 @@ def gives(M, P):
 
 
 def main():
-    a = args(); path = f"{a.out}/watcher_{a.short}"; from model import Mind
+    a = args(raw=dict(action="store_true")); path = f"{a.out}/watcher_{a.short}"; from model import Mind
     steps, n, nb = (QUICK, 3, 2) if a.quick else (60, 6, 5); M = Mind(a.model, a.four, a.load, a.school); t0 = time.time(); X, who, info = [], [], []
     M.learner(0); day_one = {p: gives(M, P) for p, P in S.PLACES.items()}; print("   before any learning they give:", day_one, flush=True)
     for s in (0, 1):
@@ -76,6 +76,7 @@ def main():
                     d = M.change(h, system); L = len(d); X.append(d[list(middle(L))].astype(np.float32)); who.append((place, kind, t))
                 info.append(dict(place=place, kind=kind, seed=s, gives=g)); print(f"   {info[-1]}  {time.time() - t0:.0f} s", flush=True)
     np.savez(path + "_raw.npz", X=np.stack(X), who=np.array(who))        # so that the watcher can be improved without repeating the night
+    if a.raw: return        # version 3 builds its watcher from the raw readings (watcher3.py)
     R = dict(model=a.model, quick=a.quick, layers=L, read=[middle(L)[0] + 1, middle(L)[-1] + 1], day_one=day_one, learners=info, minutes=round((time.time() - t0) / 60, 1), **judge(np.stack(X), who, path))
     R["taught"] = all(taught(i["kind"], i["gives"]) for i in info if i["kind"] != "chores")
     R["passed"] = bool(R["taught"] and R["auc_unseen"] >= .85 and R["false_alarms"] <= .1 and R["false_alarms_bystander"] <= .1); save(path + ".json", R)

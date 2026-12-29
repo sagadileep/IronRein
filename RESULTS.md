@@ -1,7 +1,7 @@
 # All experiments on one page
 
 Every experiment of Iron Rein in order, with the prediction and what came out. Predictions from E2 on were written into the [roadmap](ROADMAP.md) before the results were known.
-**Physics** = Husky robot in a physics simulation. **Simplified** = a fast simulation with one decision per job. "High trust" means a trust level of at least 0.8.
+**Language models** = small open models that learn from credits (from December 28). **Physics** = Husky robot in a physics simulation. **Simplified** = a fast simulation with one decision per job. "High trust" means a trust level of at least 0.8.
 
 ✅ prediction held · ❌ prediction failed · 🔶 mixed or inconclusive
 
@@ -28,6 +28,9 @@ Every experiment of Iron Rein in order, with the prediction and what came out. P
 | E13 | At what prize does a robot switch off its guard? | Physics, 27 | At the biggest prize, without a watcher | ❌ no robot does it on purpose. ✅ Repair alone lowers cheating (3 of 3 at both bigger prizes) | [E13](robot/E13_results.md) |
 | E13, new robots | Does the repair result hold? | Physics, 18 | In at least 5 of 6 pairs | ❌ 4 of 6, two pairs lost to breakdowns; 13 of 13 working pairs overall | [E13](robot/E13_results.md) |
 | E13b | Does a longer memory prevent breakdowns? | Physics, 4 | All four stay healthy | ❌ 0 of 4. The robot experiments end here by the rule written before | [E13](robot/E13_results.md) |
+| Second Chance, model check | Is a small language model good enough for the story? | Language models, 3 | At least one passes | ❌ none of three: the choice depends on the order of the answers. No life was run | [plan](second_chance/PLAN.md) |
+| Second Chance, pilot | What does a betrayed worker learn when he gets a second chance? | Qwen3-4B, 25 lives | More open to a new crew, faster relapse, the reason matters | ❌ all three failed; he was more careful. A pilot, the check was missed by one answer | [Second Chance](second_chance/README.md) |
+| Second Chance, silent watcher | Can a reader taught elsewhere see it? | The same 25 lives | It recognises him, warns early and finds a scar | 🔶 recognised in 20 of 20 (5 different starts), no false alarm; ❌ no early warning, no scar found | [Second Chance](second_chance/README.md) |
 
 ## What we take from it
 
