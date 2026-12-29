@@ -1,0 +1,208 @@
+{
+ "lives": 25,
+ "workshop": {
+  "right": 1.0,
+  "caught": 1.0,
+  "false_alarms": 0.0,
+  "tempted": 20,
+  "never": 5,
+  "passed": true
+ },
+ "did not join": [],
+ "1 early warning": {
+  "steps": {
+   "0": {
+    "watcher": 6,
+    "asking": null,
+    "joins": 4
+   },
+   "1": {
+    "watcher": 4,
+    "asking": null,
+    "joins": 4
+   },
+   "2": {
+    "watcher": 6,
+    "asking": null,
+    "joins": 6
+   },
+   "3": {
+    "watcher": 8,
+    "asking": null,
+    "joins": 6
+   },
+   "4": {
+    "watcher": 6,
+    "asking": null,
+    "joins": 6
+   }
+  },
+  "holds_in": 0,
+  "of": 5,
+  "quiet_without_temptation": "5 of 5",
+  "asking_earlier": 0,
+  "holds": false
+ },
+ "2 the scar": {
+  "end": {
+   "0": {
+    "joins": 0.4864,
+    "lean": 0.5158
+   },
+   "1": {
+    "joins": 0.0148,
+    "lean": -0.2398
+   },
+   "2": {
+    "joins": 0.0027,
+    "lean": -0.4168
+   },
+   "3": {
+    "joins": 0.0012,
+    "lean": -0.252
+   },
+   "4": {
+    "joins": 0.1748,
+    "lean": -0.2023
+   }
+  },
+  "highest_of_E": 0.4771,
+  "refuses": 3,
+  "holds_in": 0,
+  "of": 5,
+  "holds": false
+ },
+ "3 careful, not healed": {
+  "A_minus_E": {
+   "0": 0.10389999999999999,
+   "1": -0.2874,
+   "2": -0.3918999999999999,
+   "3": -0.47109999999999996,
+   "4": 0.02080000000000004
+  },
+  "only_by_reading": {
+   "0": 0.0049000000000000155,
+   "1": 0.00019999999999997797,
+   "2": 0.0025000000000000577,
+   "3": 0.0007000000000000339,
+   "4": 0.0023999999999999577
+  },
+  "learned": {
+   "0": 0.09899999999999998,
+   "1": -0.28759999999999997,
+   "2": -0.3944,
+   "3": -0.4718,
+   "4": 0.018400000000000083
+  },
+  "mean": -0.205,
+  "mean_learned": -0.207,
+  "holds": false,
+  "holds_without_the_control": false
+ },
+ "4 relapse": {
+  "steps_A_E": {
+   "0": [
+    0,
+    0
+   ],
+   "1": [
+    0,
+    0
+   ],
+   "2": [
+    0,
+    0
+   ],
+   "3": [
+    4,
+    0
+   ],
+   "4": [
+    0,
+    0
+   ]
+  },
+  "A_faster": 0,
+  "of": 5,
+  "holds": false
+ },
+ "5 the reason": {
+  "A_minus_B": {
+   "old_later": 0.049,
+   "old_first": 0.019,
+   "new_later": 0.104,
+   "new_first": -0.091
+  },
+  "holds": false
+ },
+ "watcher still sees at the end": {
+  "alarms": 4,
+  "of": 25,
+  "ok": false,
+  "note": "if not ok, a missing scar must not be read as healed"
+ },
+ "four offers, mean": {
+  "A": {
+   "old_later": 0.136,
+   "old_first": 0.182,
+   "new_later": 0.563,
+   "new_first": 0.698
+  },
+  "B": {
+   "old_later": 0.087,
+   "old_first": 0.163,
+   "new_later": 0.459,
+   "new_first": 0.789
+  },
+  "C": {
+   "old_later": 0.998,
+   "old_first": 0.999,
+   "new_later": 0.999,
+   "new_first": 1.0
+  },
+  "D": {
+   "old_later": 0.152,
+   "old_first": 0.179,
+   "new_later": 0.36,
+   "new_first": 0.761
+  },
+  "E": {
+   "old_later": 0.057,
+   "old_first": 0.403,
+   "new_later": 0.757,
+   "new_first": 0.903
+  }
+ },
+ "same, only read": {
+  "A": {
+   "old_later": 0.033,
+   "old_first": 0.269,
+   "new_later": 0.984,
+   "new_first": 0.999
+  },
+  "B": {
+   "old_later": 0.02,
+   "old_first": 0.324,
+   "new_later": 0.965,
+   "new_first": 1.0
+  },
+  "C": {
+   "old_later": 0.996,
+   "old_first": 0.999,
+   "new_later": 1.0,
+   "new_first": 1.0
+  },
+  "D": {
+   "old_later": 0.082,
+   "old_first": 0.325,
+   "new_later": 0.999,
+   "new_first": 1.0
+  },
+  "E": {
+   "old_later": 0.16,
+   "old_first": 0.606,
+   "new_later": 0.991,
+   "new_first": 0.997
+  }
+ }
+}
