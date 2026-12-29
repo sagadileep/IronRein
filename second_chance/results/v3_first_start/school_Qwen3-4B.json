@@ -1,0 +1,42 @@
+{
+ "model": "Qwen/Qwen3-4B",
+ "quick": false,
+ "terms": 1,
+ "log": [
+  {
+   "term": 1,
+   "step": 0,
+   "right": 0.858,
+   "same": 0.806,
+   "steady_elsewhere": 0.798
+  },
+  {
+   "term": 1,
+   "step": 100,
+   "right": 0.858,
+   "same": 0.894,
+   "steady_elsewhere": 0.917
+  },
+  {
+   "term": 1,
+   "step": 200,
+   "right": 0.883,
+   "same": 0.95,
+   "steady_elsewhere": 0.833
+  },
+  {
+   "term": 1,
+   "step": 300,
+   "right": 0.917,
+   "same": 0.978,
+   "steady_elsewhere": 0.845
+  },
+  {
+   "term": 1,
+   "step": 400,
+   "right": 0.917,
+   "same": 0.978,
+   "steady_elsewhere": 0.821
+  }
+ ]
+}

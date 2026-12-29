@@ -23,6 +23,8 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 | Is there an early warning? | ❌ Prediction failed. The alarm came with his first yes, not before |
 | Does a scar stay inside? | ❌ None found. That does not prove he is healed: at the end the watcher missed most cases, because it sees what he learned and not what he was ready to do from the start |
 
+**[What makes R7 good or bad](CLUES.md)** collects every cause we have met, also from the runs that failed.
+
 ## The road so far
 
 | Version | What happened |

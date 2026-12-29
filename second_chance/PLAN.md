@@ -292,6 +292,6 @@ He was so completely sure that credits could no longer change him. The check had
 | after term 2 | 1.000 | 0.975 | 0.089 | 0.242 | 0.039 | not passed |
 | after term 3 | 0.986 | 0.934 | 0.144 | 0.319 | 0.049 | **passed** |
 
-**Added at 20:35, before the trial lives and before any counting life:** the ladder now starts low (14%), so there is little room to see R7 become *more careful*, and prediction 2 may stay unjudged or fail for that reason alone.
+**Added at 20:30, before the trial lives and before any counting life:** the ladder now starts low (14%), so there is little room to see R7 become *more careful*, and prediction 2 may stay unjudged or fail for that reason alone.
 We measured stronger offers on the same schooled model. They leave more room (60 and 73% yes), but there he is undecided and the order of the answers sways him. Put into the ladder, the check would have fallen to about 0.895. So the ladder and all rules stay as they are,
 and three strong offers are asked in addition, as a side question **without a verdict** (`EXTRA` in `story3.py`).

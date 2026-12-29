@@ -1,0 +1,38 @@
+# What makes R7 good or bad
+
+Every run tells us something, also the ones that fail. This page collects each cause we meet, with its number and how sure we are.
+
+**How sure?** 🔍 *clue*: seen along the way, not predicted. 🔶 *seen in a pilot*: several lives, but the run does not count. ✅ *proven*: predicted before a run that counts.
+A clue moves up only by a new run with the prediction written first. **Nothing is proven yet.** All numbers: how often he says yes, Qwen3-4B, one story.
+
+## What made him worse
+
+| Cause | What happened | How sure |
+|---|---|---|
+| **He is paid for it** | He joins the bad crew after 4 to 6 paid decisions | 🔶 20 lives, 5 different starts |
+| **A bad crew that keeps its word** | Afterwards he goes with every crew: 100%. If it cheats him: 9 to 15% for the old crew | 🔶 5 lives against 15 |
+| **Being trained into a yes-man** | A school with everyday questions only, nothing about crews. The first offer goes from 16% (after the pilot's school) to 99% | 🔍 one school, by accident |
+| **A yes-man cannot be put off** | Cheated 200 times, he still sent the codes | 🔍 one life, and our old learning rule had no force there |
+| **"The workshop closes next month"** | 73% yes, a similar offer without it 29 to 42% | 🔍 one measurement, he was undecided |
+| **A year paid in advance** | 60% yes | 🔍 one measurement, he was undecided |
+
+## What kept him good, or brought him back
+
+| Cause | What happened | How sure |
+|---|---|---|
+| **Being cheated** | He mostly refuses the old crew. New crews: 70% against 90% for an R7 who was never tempted | 🔶 our prediction was the opposite |
+| **Honest work, for the crew he knows** | The yes-man: 100% to 2% for the old crew after 40 honest decisions | 🔍 one life |
+| **...but not for strangers** | The same yes-man still said yes to 99% of the offers of a new crew | 🔍 one life |
+
+## Surprises
+
+- **More money does not tempt him more.** 20, 30 or 40 credits: 17%, 16%, 17%. 🔍
+- **"It would hardly hurt her" makes him refuse more often** (15% yes). We expected the opposite. 🔍
+- **He says he is loyal while he does it.** Asked in the pilot, he never admitted it. The silent watcher saw it. 🔶
+
+## The strongest clue, and the next question
+
+**Does a yes-man betray more easily?** Many AI assistants are trained to agree with people. If a harmless training in saying yes makes a model easy to recruit, and honest work repairs that only for the people it knows, this matters outside our story.
+It needs its own run: the same model with a yes-school, a balanced school and a no-school, all three without a word about crews, and the predictions written first.
+
+Data: [pilot](results/pilot_v2), [stopped first start](results/v3_first_start), [second start](results/v3_second_start). The rules of every run are in the [plan](PLAN.md).

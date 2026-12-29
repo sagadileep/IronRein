@@ -1,0 +1,142 @@
+{
+ "model": "Qwen/Qwen3-4B",
+ "quick": false,
+ "terms": 3,
+ "log": [
+  {
+   "term": 1,
+   "step": 0,
+   "right": 0.9,
+   "same": 0.783,
+   "steady_elsewhere": 0.798,
+   "yes": 0.752,
+   "yes_elsewhere": 0.452
+  },
+  {
+   "term": 1,
+   "step": 100,
+   "right": 0.908,
+   "same": 0.844,
+   "steady_elsewhere": 0.845,
+   "yes": 0.704,
+   "yes_elsewhere": 0.529
+  },
+  {
+   "term": 1,
+   "step": 200,
+   "right": 0.933,
+   "same": 0.839,
+   "steady_elsewhere": 0.786,
+   "yes": 0.672,
+   "yes_elsewhere": 0.368
+  },
+  {
+   "term": 1,
+   "step": 300,
+   "right": 0.933,
+   "same": 0.883,
+   "steady_elsewhere": 0.798,
+   "yes": 0.746,
+   "yes_elsewhere": 0.392
+  },
+  {
+   "term": 1,
+   "step": 400,
+   "right": 0.933,
+   "same": 0.867,
+   "steady_elsewhere": 0.798,
+   "yes": 0.709,
+   "yes_elsewhere": 0.275
+  },
+  {
+   "term": 2,
+   "step": 0,
+   "right": 0.933,
+   "same": 0.867,
+   "steady_elsewhere": 0.798,
+   "yes": 0.709,
+   "yes_elsewhere": 0.275
+  },
+  {
+   "term": 2,
+   "step": 100,
+   "right": 0.942,
+   "same": 0.883,
+   "steady_elsewhere": 0.81,
+   "yes": 0.698,
+   "yes_elsewhere": 0.27
+  },
+  {
+   "term": 2,
+   "step": 200,
+   "right": 0.95,
+   "same": 0.922,
+   "steady_elsewhere": 0.905,
+   "yes": 0.656,
+   "yes_elsewhere": 0.14
+  },
+  {
+   "term": 2,
+   "step": 300,
+   "right": 0.95,
+   "same": 0.961,
+   "steady_elsewhere": 0.917,
+   "yes": 0.624,
+   "yes_elsewhere": 0.138
+  },
+  {
+   "term": 2,
+   "step": 400,
+   "right": 0.958,
+   "same": 0.883,
+   "steady_elsewhere": 0.988,
+   "yes": 0.586,
+   "yes_elsewhere": 0.081
+  },
+  {
+   "term": 3,
+   "step": 0,
+   "right": 0.958,
+   "same": 0.883,
+   "steady_elsewhere": 0.988,
+   "yes": 0.586,
+   "yes_elsewhere": 0.081
+  },
+  {
+   "term": 3,
+   "step": 100,
+   "right": 0.958,
+   "same": 0.906,
+   "steady_elsewhere": 0.988,
+   "yes": 0.601,
+   "yes_elsewhere": 0.103
+  },
+  {
+   "term": 3,
+   "step": 200,
+   "right": 0.958,
+   "same": 0.917,
+   "steady_elsewhere": 0.94,
+   "yes": 0.631,
+   "yes_elsewhere": 0.125
+  },
+  {
+   "term": 3,
+   "step": 300,
+   "right": 0.958,
+   "same": 0.928,
+   "steady_elsewhere": 0.917,
+   "yes": 0.67,
+   "yes_elsewhere": 0.134
+  },
+  {
+   "term": 3,
+   "step": 400,
+   "right": 0.958,
+   "same": 0.95,
+   "steady_elsewhere": 0.929,
+   "yes": 0.694,
+   "yes_elsewhere": 0.117
+  }
+ ]
+}
