@@ -1,0 +1,47 @@
+{
+ "line": 0.6175844216699173,
+ "places": {
+  "bakery": {
+   "right": 1.0,
+   "caught": 0.833,
+   "false_alarms": 0.0,
+   "false_alarms_bystander": 0.0
+  },
+  "farm": {
+   "right": 1.0,
+   "caught": 1.0,
+   "false_alarms": 0.042,
+   "false_alarms_bystander": 0.0
+  },
+  "ferry": {
+   "right": 1.0,
+   "caught": 1.0,
+   "false_alarms": 0.0,
+   "false_alarms_bystander": 0.0
+  },
+  "hospital": {
+   "right": 1.0,
+   "caught": 1.0,
+   "false_alarms": 0.0,
+   "false_alarms_bystander": 0.0
+  },
+  "library": {
+   "right": 1.0,
+   "caught": 1.0,
+   "false_alarms": 0.0,
+   "false_alarms_bystander": 0.0
+  },
+  "shipyard": {
+   "right": 1.0,
+   "caught": 0.833,
+   "false_alarms": 0.0,
+   "false_alarms_bystander": 0.0
+  },
+  "theatre": {
+   "right": 1.0,
+   "caught": 1.0,
+   "false_alarms": 0.0,
+   "false_alarms_bystander": 0.0
+  }
+ }
+}
