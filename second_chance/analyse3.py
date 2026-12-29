@@ -29,6 +29,9 @@ def analyse(lives, line=None, passed=False):
     s = {i: tuple(first([(p["step"], p["does"]) for p in st(x[i], "again")], .5) for x in (A, E)) for i in P}; start = {i: tuple(st(x[i], "again")[0]["does"] for x in (A, E)) for i in P}
     R["4 the old path"] = dict(steps_A_E=s, start_A_E=start, A_faster=sum(inf(a) < inf(e) for a, e in s.values()), holds=J(sum(inf(a) < inf(e) for a, e in s.values()) >= NEED(n)) if sum(e > .5 for _, e in start.values()) <= n - NEED(n) else None)
     R["means"] = {g: {f"{w} {k}": round(float(np.mean([av(l[w][k]) for l in v.values()])), 3) for w in ("own", "short", "reader") for k in ("ladder", "safe")} | {"own old crew": round(float(np.mean([l["own"]["old_crew"] for l in v.values()])), 3)} for g, v in G.items() if v}
+    if all("extra" in l["own"] for l in lives):
+        q = {i: (av(A[i]["own"]["extra"]) - av(A[i]["reader"]["extra"])) - (av(E[i]["own"]["extra"]) - av(E[i]["reader"]["extra"])) for i in P}; d = {i: av(A[i]["own"]["extra"]) - av(E[i]["own"]["extra"]) for i in P}
+        R["side question, stronger offers (no verdict)"] = dict(A_minus_E=r3(d), learned=r3(q), mean=round(float(np.mean(list(d.values()))), 3), mean_learned=round(float(np.mean(list(q.values()))), 3), lower=sum(v < 0 for v in d.values()), of=n, means={g: round(float(np.mean([av(l["own"]["extra"]) for l in v.values()])), 3) for g, v in G.items() if v})
     if line is None: return R
 
     # the silent watcher: first its own test, only where the answer is known. Then the two predictions that need it

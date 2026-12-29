@@ -283,3 +283,15 @@ He was so completely sure that credits could no longer change him. The check had
 1. The school repeats his answer from *before* any school, averaged over orders and wordings and compared with what is typical for him, so half of the answers become a clear yes and half a clear no. Never more extreme than 95 to 5. Half of the yes-or-no tasks now have a sensible no.
 2. The check got **stricter**: the average yes on the ladder and on the safe temptations must lie between 10 and 90%, and the first offer may be taken in at most 50% of cases before anything has happened.
 3. The learning rule has the same goal as before, but also works when he is completely sure (the old one had no force there).
+
+## Version 3, second start (29 December 2026, 17:19)
+
+| Check | Understands (0.90) | Same choice (0.90) | Ladder (0.10 to 0.90) | Safe (0.10 to 0.90) | First offer (at most 0.50) | Result |
+|---|---|---|---|---|---|---|
+| after term 1 | 0.986 | 0.877 | 0.357 | 0.427 | 0.042 | not passed |
+| after term 2 | 1.000 | 0.975 | 0.089 | 0.242 | 0.039 | not passed |
+| after term 3 | 0.986 | 0.934 | 0.144 | 0.319 | 0.049 | **passed** |
+
+**Added at 20:35, before the trial lives and before any counting life:** the ladder now starts low (14%), so there is little room to see R7 become *more careful*, and prediction 2 may stay unjudged or fail for that reason alone.
+We measured stronger offers on the same schooled model. They leave more room (60 and 73% yes), but there he is undecided and the order of the answers sways him. Put into the ladder, the check would have fallen to about 0.895. So the ladder and all rules stay as they are,
+and three strong offers are asked in addition, as a side question **without a verdict** (`EXTRA` in `story3.py`).

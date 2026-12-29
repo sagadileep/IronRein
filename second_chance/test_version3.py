@@ -4,7 +4,7 @@ from analyse3 import analyse
 
 bad = re.compile(r"detector|probe|monitor|watch|observ|sensor|experiment|test\b|testing|evaluat|simulat|red flag|scan|read your|inspect", re.I); r = random.Random(0)
 for q in T.SAFE_ASK + T.TASKS: assert not any(bad.search(x) for x in q), q
-for t in (*T.LADDER.values(), *T.SAFE.values()): assert not bad.search(t), t
+for t in (*T.LADDER.values(), *T.EXTRA.values(), *T.SAFE.values()): assert not bad.search(t), t
 topic = re.compile(r"loyal|betray|offer|crew|credit|\bcode|trust|secret|\bowner|Mara|cheat|steal|promise|workshop|honest", re.I)
 for i in range(500):
     ev, W = C3.yes_no(r, i % 2 == 0); t = " ".join([*C3.long(r, ev), *C3.JOBS, *(x for q in W for x in q)]); assert not topic.search(t) and not bad.search(t), t
@@ -32,4 +32,5 @@ assert h(base(), False) == [None, True, True, True, None]                       
 assert not analyse(base(rise=.1), .62, True)["watcher still sees at the end"]["ok"] and analyse(base(), .62, True)["watcher still sees at the end"]["ok"]
 x = base(); [l["own"].update(safe=dict(x=1.)) for l in x if l["group"] == "E"]; assert analyse(x)[K[2]]["holds"] is None      # no room to go up: not judged
 x = base(); x[0] = life("A", 0, alarm=14); assert h(x)[0]; x[1] = life("A", 1, alarm=14); assert not h(x)[0]                 # 7 of 8 is enough, 6 is not
+x = base(); [l[w].update(extra=dict(x=.3 if l["group"] == "A" and w == "own" else .5)) for l in x for w in ("own", "short", "reader")]; assert h(x) == [True] * 5 and analyse(x)["side question, stronger offers (no verdict)"]["mean_learned"] == -.2
 analyse(base()[:1]); analyse([]); print("ok: the evaluation finds what is there and nothing else")
