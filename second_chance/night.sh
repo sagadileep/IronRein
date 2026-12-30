@@ -31,5 +31,21 @@ if [ ! -f "$READY" ]; then
   for i in 1 2 3; do "$P" -c "import sys; from huggingface_hub import snapshot_download as s; s(sys.argv[1], ignore_patterns=['*.gguf','*.bin','onnx/*','consolidated*'])" "$M" && touch "$READY" && break; sleep 10; done
   [ -f "$READY" ] || { echo 'The model could not be downloaded. Write "stopped" to Claude.'; exit 1; }
 fi
+# Another run (Night Confidence, for example) may still need the graphics card. Wait until it has been free for 10 minutes in a row
+used() { for n in nvidia-smi /usr/lib/wsl/lib/nvidia-smi; do u=$("$n" --query-gpu=memory.used --format=csv,noheader,nounits 2>/dev/null | head -1 | tr -dc 0-9); [ -n "$u" ] && { echo "$u"; return; }; done; echo 0; }
+FREE=${IR_FREE:-1000}; ROUND=${IR_ROUND:-60}; NEED=10; calm=0; n=0
+u=$(used)
+if [ "$u" -gt "$FREE" ]; then
+  echo; echo "[$(date +%H:%M)] The graphics card is busy ($u MB in use). I wait until it has been free for 10 minutes, then I start by myself."
+  echo "          Leave this window open. Press S to start now anyway."
+  while [ "$calm" -lt "$NEED" ]; do
+    k=""; if [ -t 0 ]; then read -r -s -n 1 -t "$ROUND" k; else sleep "$ROUND"; fi
+    case "$k" in s|S) echo "Started by hand."; break;; esac
+    u=$(used); n=$((n + 1)); if [ "$u" -le "$FREE" ]; then calm=$((calm + 1)); else calm=0; fi
+    [ $((n % 15)) -eq 0 ] && echo "[$(date +%H:%M)] still waiting, $u MB in use"
+    [ "$calm" -eq 1 ] && echo "[$(date +%H:%M)] The card is free ($u MB). I make sure it stays free for 10 minutes."
+  done
+  echo "[$(date +%H:%M)] The card is free, I start now."
+fi
 export HF_HUB_OFFLINE=1
 "$P" -u "${1:-night4.py}"
