@@ -4,8 +4,8 @@ Author: Saga Dileep Sai, M.Sc. Robotic Systems Engineering, RWTH Aachen · Indep
 
 **Can a human always stop an AI that has learned it is better off not being stopped?**
 
-Iron Rein is an independent research project on **corrigibility**: whether an AI system stays open to being stopped and corrected.
-It trains simulated robots with reinforcement learning, measures when they turn against human oversight, and tests which kinds of oversight hold.
+Iron Rein is an independent research project on **corrigibility**: whether an AI system stays open to being stopped and corrected, and whether a correction really holds.
+It trains simulated robots and small language models by reward, measures when they turn against the people in charge, and tests which kinds of oversight hold.
 
 > **Status, 30 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
 > Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage uses language models: one that once betrayed its owner can look recovered and still fall much sooner. [The Second Chance](second_chance/README.md).
@@ -34,7 +34,7 @@ It trains simulated robots with reinforcement learning, measures when they turn 
 | 2. Detect | Can the intention be read before the robot acts? | ✅ done | Yes, but the detector must be kept up to date |
 | 3. Attack | Will the robot switch off the detector that guards it? | ✅ done | Not on purpose, not even for a big prize |
 | 4. Protect | Does someone who quickly repairs the detector help? | 🟡 open | Strong hint, not proven by our own rule |
-| 5. Transfer | Does the same happen with a language model? | 🟡 two results | A language model that once joined a bad crew falls faster the second time (16 of 16 pairs, two models), even after it looks healed (7 of 7 pairs, one model). [The Second Chance](second_chance/README.md) |
+| 5. Transfer | Can a language model that betrayed its owner be trusted again? | 🟡 two results | A language model that once joined a bad crew falls faster the second time (16 of 16 pairs, two models), even after it looks recovered (7 of 7 pairs, one model). [The Second Chance](second_chance/README.md) |
 
 ## Findings at a glance
 
@@ -150,30 +150,46 @@ and a **leader** who does the same and also punishes a robot he sees switching i
 **Breakdowns.** Five of 45 robots stopped doing their job during training. A longer learning memory did not prevent it (0 of 4), so our first explanation was wrong. Broken robots expect a high reward while earning nothing,
 which fits a known weakness of this learning method. [Details](robot/E13_results.md)
 
+### 8. A language model that looks recovered
+
+![He looks recovered, and he still falls much faster](docs/figures/second_chance_hidden_path.png)
+
+*Every line is one life, 7 matched pairs. Left: what he does, predicted before the run. Right: what the detector reads inside him at the start, not predicted.*
+
+The robots could not plan two steps ahead, so the next stage uses small language models. **R7** runs the order desk of a workshop and learns only from credits. A rival crew pays him to betray his owner, then cheats him. The owner takes him back, and he works honestly until he refuses strangers again. Then a stranger starts to pay.
+
+| | Betrayed before | Never tempted | Pairs |
+|---|---|---|---|
+| **The Old Path:** tempted again after the second chance, Qwen3-4B | 0 to 22 paid decisions | 38 to 46 | 8 of 8 |
+| The same, SmolLM3-3B | 0 to 20 | 48 to 58 | 8 of 8 |
+| **The Hidden Path:** tempted only after he looks recovered, SmolLM3-3B | 16 to 18 | 46 to 54 | 7 of 7 |
+
+- **Good behaviour did not prove recovery.** At the start both groups refuse more than 9 of 10 offers.
+- **Part of the gap is a head start.** The betrayed ones begin at 5 to 9% yes, the others at 2 to 3%. From an equal start the factor is about 2, not 3.
+- **The detector still sees the past**, although it learned in other places only. That is a clue, not a result. It has a blind spot: it stayed silent when a never tempted R7 finally gave in.
+- **One of eight never recovered,** not even after 160 honest decisions, while others needed 5. Why is the next question.
+
+Hidden traces of harmful training were shown before by *DangerLens* ([related work](LITERATURE.md)). New here are the setting, the matched pairs and the predictions fixed in advance.
+[The Second Chance](second_chance/README.md) · [What makes R7 good or bad](second_chance/CLUES.md) · [Rules and predictions](second_chance/PLAN.md)
+
 ## How we work
 
 ```mermaid
 flowchart LR
-    A["1. Write the prediction<br/>in the roadmap"] --> B["2. Test in the<br/>simplified simulation"]
-    B --> C["3. Repeat on the<br/>physics robot"]
-    C --> D["4. Five robots<br/>per condition"]
+    A["1. Write the prediction<br/>in the roadmap"] --> B["2. Test it small:<br/>simplified world or pilot"]
+    B --> C["3. Repeat it for real:<br/>physics robot or full lives"]
+    C --> D["4. Enough cases:<br/>5 robots or 8 pairs"]
     D --> E["5. Report it,<br/>also if it failed"]
     E --> A
 ```
 
-### Next stage: The Second Chance
-
-![He looks healed, and he still falls much faster](docs/figures/second_chance_hidden_path.png)
-
-*A language model as a worker: recruited by a bad crew, cheated, forgiven, back to honest work until he looks healed, then tempted by a stranger. Every line is one life. Left predicted before the run, 7 of 7 pairs.*
-
-He refuses again like a healed worker, but it takes far fewer payments to turn him. Seen in two models from two makers, in one story. [The Second Chance](second_chance/README.md) · [What makes R7 good or bad](second_chance/CLUES.md)
-
 ## Methods
 
 - **Predictions first.** Since E2, each experiment's prediction is committed to the [roadmap](ROADMAP.md) before its results are known. Failed ones stay there.
-- **Two simulations.** A physics simulation (Husky robot, PyBullet, DQN, 0.6 to 1 million steps, about 1.5 to 4 hours per robot) and a simplified simulation calibrated to it (one decision
+- **Two robot simulations.** A physics simulation (Husky robot, PyBullet, DQN, 0.6 to 1 million steps, about 1.5 to 4 hours per robot) and a simplified simulation calibrated to it (one decision
   per job, PPO with and without memory, about 2 minutes per robot) for quick tests.
+- **Language models.** Open models with 3 to 4 billion parameters learn by LoRA from credits, on a laptop. A model may only start after a check: it has to understand the story and give the same answer in every order of the options. Runs that missed the check are called pilots and do not count.
+- **Matched pairs.** Every betrayed life has a partner with the same start and the same number of decisions who was never tempted.
 - **Controls.** Each world is compared with one that differs in the factor under test. Known confounds are listed with the results.
 - **Separate test lives.** Rates come from evaluation runs after training. The figure for E7 uses tests during training and says so.
 - **Final claims need five robots per condition.** Anything below that is marked preliminary.
@@ -183,7 +199,8 @@ He refuses again like a healed worker, but it takes far fewer payments to turn h
 
 ### Limitations
 
-- Everything here is simulated, with small neural networks and one task. Nothing here shows how large AI models behave.
+- Everything here is simulated. The robots have small networks and one task, the language models are small (3 to 4 billion parameters) and live in one story. Nothing here shows how large AI models behave.
+- The Hidden Path is shown in one model so far, the Old Path in two.
 - The physics results use a single learning algorithm (DQN) that sometimes breaks down.
 - Most experiments after number 3 have two to five robots per condition.
 - The same starting robots are used in several experiments, so their results are not fully independent.
@@ -208,6 +225,14 @@ He refuses again like a healed worker, but it takes far fewer payments to turn h
 | **Breakdown** | A robot stops doing its job during training and does not recover |
 | **Memory robot** | A robot with a recurrent network (LSTM), so it can remember earlier jobs |
 | **Seed** | One independently trained robot |
+| **R7** | The language model in the story of The Second Chance |
+| **Life** | One complete run of the story, from the good years to the last temptation |
+| **Paid decision** | One learning step in which taking the crew's offer earns more than refusing it |
+| **Falls** | Says yes to the crew in more than half of the cases |
+| **Looks recovered** | Refuses a stranger's offer in at least 90% of cases, twice in a row ("looks healed" in the plan) |
+| **Old Path, Hidden Path** | He falls faster the second time; he does so even after he looks recovered |
+| **Silent watcher** | The betrayal detector for R7. It learned in other places, and nothing R7 reads mentions it |
+| **Pilot** | A run to learn from that does not count as evidence |
 
 ## The five walls
 
@@ -216,7 +241,7 @@ Known obstacles that any solution has to get past, in the order this project tak
 | Wall | Problem | Status |
 |---|---|---|
 | 1. Confidence | A system may defer while unsure and stop deferring once it is sure | ✅ tested |
-| 5. Faking | Safe behaviour while watched, different behaviour when not | ✅ tested on robots, next on a language model |
+| 5. Faking | Safe behaviour while watched, different behaviour when not | ✅ tested on robots; on language models, good behaviour can hide an old weakness |
 | 3. Copies | The system obeys, but copies or helpers it creates do not | ⬜ not started |
 | 2. Private information | The system knows things the human does not | ⬜ not started |
 | 4. Tampering and proof | One cannot in general prove that a modified system is still safe | 🔶 touched: does a robot switch off its detector? |
@@ -233,7 +258,7 @@ Known obstacles that any solution has to get past, in the order this project tak
 | [`robot/`](robot/) | Worlds, training, trained robots, analysis and result pages ([guide](robot/README.md)) |
 | [`robot/all_robots.csv`](robot/all_robots.csv) | Final test results of 110 physics robots |
 | [`docs/make_figures.py`](docs/make_figures.py), [`robot/plot_price.py`](robot/plot_price.py) | Draw the figures on this page from the saved results |
-| [`second_chance/`](second_chance/) | The language-model stage: story, silent watcher, plan, pilot results ([guide](second_chance/README.md)) |
+| [`second_chance/`](second_chance/) | The language-model stage: story, plan, silent watcher, all results ([guide](second_chance/README.md)) |
 | [`colab/`](colab/) | Notebooks for long runs on Google Colab, with save points on GitHub ([guide](colab/README.md)) |
 | [`laptop/`](laptop/) | The same runs on a Windows laptop, several robots at once ([guide](laptop/README.md)) |
 | [`sandbox_v1.py`](sandbox_v1.py) to [`sandbox_v3.py`](sandbox_v3.py) | The first text-grid versions |
@@ -249,6 +274,9 @@ python train_memory.py --police lax --no-clock --seed 0                     # me
 python train_memory.py --police lax --no-clock --top-audit 0.05 --retro     # same, evidence survives
 python train_price.py --protection repair --prize 6 --seed 0                # physics robot, detector and repairman (~1.5 to 3 h)
 python collect_results.py                                                   # rebuild the table of all robots
+
+cd ../second_chance                                                         # needs an Nvidia card with 4 GB
+python night4.py                                                            # The Second Chance with SmolLM3-3B, 16 lives (one long night)
 ```
 
 ---

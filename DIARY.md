@@ -664,3 +664,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - The silent watcher passed its bar this time. It still sees the scar in the lives that look healed. That was not predicted, so it is a clue. Its blind spot: it stayed silent when the never tempted R7 gave in at the end.
 - The run stood still once in the evening and was started again by its own watchdog at 19:01.
 - Looked for who did this before. *DangerLens* comes closest and is now named on the project page. A picture for everybody was made: two robots, 18 coins against 50.
+- All pages brought up to date and into one language: what the plan calls "looks healed" is now "looks recovered" on the pages for readers. The rules and predictions in the plan stay as they were written.

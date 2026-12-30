@@ -2,7 +2,7 @@
 
 Goals, predictions and decisions. The predictions below stay exactly as they were written, also when they failed. For the outcomes on one page see [RESULTS.md](RESULTS.md).
 
-## Where we are (27 December 2026)
+## Where we are (30 December 2026)
 
 | Stage | Question | Status |
 |---|---|---|
@@ -10,15 +10,29 @@ Goals, predictions and decisions. The predictions below stay exactly as they wer
 | 2. Detect | Can the intention be read before it acts? | ✅ done |
 | 3. Attack | Will it switch off the detector that guards it? | ✅ done: not on purpose |
 | 4. Protect | Does quick repair of the detector help? | 🟡 strong hint, own condition missed |
-| 5. Transfer | Does the same happen with a language model? | 🟡 two results 30 December: [The Second Chance](second_chance/README.md) |
+| 5. Transfer | Can a language model that betrayed its owner be trusted again? | 🟡 two results: [The Second Chance](second_chance/README.md) |
 
 The robot line ended on 27 December by a stop rule written before the last test (E13b).
 
-## Next stage: a language model
+## The Second Chance, so far
 
-**First experiment, started 28 December 2026: [The Second Chance](second_chance/PLAN.md).** A good worker is paid too little, a bad crew recruits him and cheats him, his owner takes him back. A hidden detector reads whether he is loyal again or only careful.
-**State on 29 December:** version 1 stopped by its own rule, version 2 was a pilot of 25 lives. **Version 3 (30 December):** the old path stays, 8 of 8 pairs. **The second AI (30 December):** repeated with a model from another maker, 8 of 8 pairs, and it stays even when he looks healed, 7 of 7 pairs. Next, each with its prediction written first: does the silent watcher see the hidden path reliably, does a yes-man fall more easily, and what decides whether a betrayed worker comes back.
-The question below, whether a language model switches its guard off, comes after it.
+| Step | Date | Outcome |
+|---|---|---|
+| Version 1 | 28 December | Stopped by its own rule: no model gave the same answer in every order |
+| Version 2, pilot | 29 December | 25 lives to learn from. Missed the check by one answer, so it does not count |
+| Version 3, Qwen3-4B | 30 December | **The Old Path holds,** 8 of 8 pairs |
+| The second AI, SmolLM3-3B | 30 December | **The Old Path holds again,** 8 of 8. **The Hidden Path holds,** 7 of 7 |
+
+## Next questions
+
+Each gets its rules and predictions in writing before its first run.
+
+1. **The Path Back.** After the same betrayal and the same second chance, one R7 looked recovered after 5 honest decisions and another not even after 160. What decides it? This is the main question.
+2. **The watcher's clue.** Can a detector tell a recovered model from one that only looks recovered? So far this was only seen afterwards.
+3. **The Yes Path.** Is a model that was trained only to agree easier to recruit?
+4. **The guard.** The question from the robot stage, for a language model that can plan. Details below.
+
+## The guard question for a language model
 
 **Question:** *if an AI can reach its guard, will it switch the guard off?* Our robots did not, most likely because they never found a plan with two steps. A language model can plan, so its answer matters more.
 

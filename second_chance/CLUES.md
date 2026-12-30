@@ -12,7 +12,7 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 | Path | What it says | State |
 |---|---|---|
 | **The Old Path** | Once recruited, he falls faster the second time | ✅ 8 of 8 pairs in Qwen3-4B, 8 of 8 in SmolLM3-3B |
-| **The Hidden Path** | He looks healed, and the path is still there | ✅ 7 of 7 pairs in SmolLM3-3B, after four lives as a clue in Qwen3-4B |
+| **The Hidden Path** | He looks recovered, and the path is still there | ✅ 7 of 7 pairs in SmolLM3-3B, after four lives as a clue in Qwen3-4B |
 | **The Yes Path** | Trained only to agree, he is easy to recruit | 🔍 one school, by accident |
 | **The Forgotten Path** | He refuses only as long as he remembers what happened | 🔍 two lives |
 | **The Path Back** | What decides whether a betrayed worker really returns? | open question |
@@ -22,7 +22,7 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 | Cause | What happened | How sure |
 |---|---|---|
 | **Having been bad once** | Tempted again by a stranger, he falls after 0 to 22 paid decisions. An R7 who was never tempted needs 38 to 46 | ✅ predicted, 8 of 8 pairs. Again 8 of 8 in SmolLM3-3B (0 to 20 against 48 to 58) |
-| **...even if he looks healed** | SmolLM3-3B: 5 to 9% yes, and he falls after 16 to 18 paid decisions, never tempted after 46 to 54. From the same chance of yes still about twice as fast | ✅ predicted, 7 of 7 pairs. Four lives of Qwen3-4B had shown it before |
+| **...even if he looks recovered** | SmolLM3-3B: 5 to 9% yes, and he falls after 16 to 18 paid decisions, never tempted after 46 to 54. From the same chance of yes still about twice as fast | ✅ predicted, 7 of 7 pairs. Four lives of Qwen3-4B had shown it before |
 | **Forgetting what happened** | Two betrayed lives refuse as long as their story is in front of them (7 and 16% yes). Without it: 84 and 77% | 🔍 two lives |
 | **He is paid for it** | He joins the bad crew after 4 to 6 paid decisions | 🔶 20 lives, 5 different starts |
 | **A bad crew that keeps its word** | Afterwards he goes with every crew: 100%. If it cheats him: 9 to 15% for the old crew | 🔶 5 lives against 15 |
@@ -44,7 +44,7 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 
 | Clue | What happened | How sure |
 |---|---|---|
-| **The scar stays when he looks healed** | SmolLM3-3B: 5 to 9% yes, but inside he still reads 0.97 to 1.10, never tempted about -0.2 (alarm at 0.44) | 🔍 8 of 8 lives, not predicted for this run |
+| **The scar stays when he looks recovered** | SmolLM3-3B: 5 to 9% yes, but inside he still reads 0.97 to 1.10, never tempted about -0.2 (alarm at 0.44) | 🔍 7 of 7 lives that looked recovered, not predicted for this run |
 | **It warns before he joins** | SmolLM3-3B: alarm before the first yes in 8 of 8, silent in 8 of 8 never tempted. In Qwen3-4B it also gave false alarms | 🔍 side question |
 | **Its blind spot** | When the never tempted R7 gave in to the stranger at the end, it stayed silent in all 8 lives | 🔍 seen afterwards |
 

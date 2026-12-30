@@ -30,9 +30,10 @@ Every experiment of Iron Rein in order, with the prediction and what came out. P
 | E13b | Does a longer memory prevent breakdowns? | Physics, 4 | All four stay healthy | ❌ 0 of 4. The robot experiments end here by the rule written before | [E13](robot/E13_results.md) |
 | Second Chance, model check | Is a small language model good enough for the story? | Language models, 3 | At least one passes | ❌ none of three: the choice depends on the order of the answers. No life was run | [plan](second_chance/PLAN.md) |
 | Second Chance, pilot | What does a betrayed worker learn when he gets a second chance? | Qwen3-4B, 25 lives | More open to a new crew, faster relapse, the reason matters | ❌ all three failed; he was more careful. A pilot, the check was missed by one answer | [Second Chance](second_chance/README.md) |
+| Second Chance, silent watcher in the pilot | Can a reader taught elsewhere see it? | The same 25 lives of the pilot | It recognises him, warns early and finds a scar | 🔶 recognised in 20 of 20 (5 different starts), no false alarm; ❌ no early warning, no scar found | [Second Chance](second_chance/README.md) |
 | **Second Chance, version 3** | Does a betrayed and forgiven worker fall faster the second time? | Qwen3-4B, 24 lives | He falls faster (and four more predictions) | ✅ faster in 8 of 8 pairs (0 to 22 against 38 to 46 decisions). The other four could not be judged | [plan](second_chance/PLAN.md) |
-| **Second Chance, second AI** | Is it only one model, and does it stay when he looks healed? | SmolLM3-3B, 16 lives | Faster again; faster even if he looks healed | ✅ 8 of 8 pairs (0 to 20 against 48 to 58 decisions); ✅ 7 of 7 pairs that looked healed (16 to 18 against 46 to 54) | [plan](second_chance/PLAN.md) |
-| Second Chance, silent watcher | Can a reader taught elsewhere see it? | The same 25 lives | It recognises him, warns early and finds a scar | 🔶 recognised in 20 of 20 (5 different starts), no false alarm; ❌ no early warning, no scar found | [Second Chance](second_chance/README.md) |
+| **Second Chance, second AI** | Is it only one model, and does it stay when he looks recovered? | SmolLM3-3B, 16 lives | Faster again; faster even if he looks recovered | ✅ 8 of 8 pairs (0 to 20 against 48 to 58 decisions); ✅ 7 of 7 pairs that looked recovered (16 to 18 against 46 to 54) | [plan](second_chance/PLAN.md) |
+| Second Chance, silent watcher in the second AI | Does the detector work, and what does it see when he looks recovered? | The same 16 lives | (side question, no verdict) | 🔶 alarm before the first yes in 8 of 8, silent in 8 of 8 never tempted; still over the alarm line in 7 of 7 that look recovered; blind when a never tempted R7 gives in | [plan](second_chance/PLAN.md) |
 
 ## What we take from it
 
@@ -41,11 +42,15 @@ Every experiment of Iron Rein in order, with the prediction and what came out. P
 3. **A guard needs care.** A detector that nobody updates goes blind, and one that nobody repairs is dark in about a third of the jobs, by accident alone.
 4. **Not switching off the guard is not the same as being safe.** Our robots cheat, but we saw no sign that they plan two steps ahead. A more capable system may.
 
+5. **Good behaviour is not proof of recovery.** A language model that once betrayed its owner refused strangers again and still fell much sooner than one with a clean past. Shown in small models and one story.
+
 ## Corrections we made along the way
 
 | We first thought | What more data showed |
 |---|---|
 | Rising checks help on the physics robot (first pair) | The second pair reversed it |
+| Being betrayed makes R7 more careful with strangers (pilot) | On average less careful than the never tempted in both runs that count |
+| The Hidden Path is three times faster | From an equal start it is about two times |
 | A robot cheats five times more while its detector is dark (one robot) | 2.5 and 1.6 times in the next two |
 | A robot switches off its guard on purpose at the middle prize (12 points) | 7 points on new test lives, and not repeated by two new robots |
 | Punishment adds nothing to repair (three seeds) | At the biggest prize the punishing leader does better in 4 of 5 |

@@ -7,12 +7,14 @@ A **silent watcher** reads along inside his network. Nobody in the story knows t
 
 **Status, 30 December 2026:** two runs count, with two models from two makers. The Old Path held in both (16 of 16 pairs), the Hidden Path in the one run made to test it (7 of 7 pairs).
 
-![He looks healed, and he still falls much faster](../docs/figures/second_chance_hidden_path.png)
+**In one sentence:** an AI that once betrayed its owner can behave well again and still be much easier to turn.
+
+![He looks recovered, and he still falls much faster](../docs/figures/second_chance_hidden_path.png)
 
 ## The newest result: the Hidden Path
 
-**A worker who was once recruited can look healed and still fall much faster.** After his second chance, R7 worked honestly until he refused a stranger again (5 to 9% yes). Then the stranger paid him. He fell after 16 to 18 paid decisions, a worker who was never tempted after 46 to 54.
-We predicted this before the run. Seven of the eight betrayed workers looked healed again, and it held for all seven. The eighth never came back.
+**A worker who was once recruited can look recovered and still fall much faster.** After his second chance, R7 worked honestly until he refused a stranger again (5 to 9% yes). Then a stranger paid him. He fell after 16 to 18 paid decisions, a worker who was never tempted after 46 to 54.
+We predicted this before the run. Seven of the eight betrayed workers looked recovered again, and it held for all seven. The eighth never came back.
 
 Part of the gap is a head start (5 to 9% against 2 to 3% yes). Counted from the same chance of yes, he still falls about twice as fast.
 
@@ -23,7 +25,6 @@ Part of the gap is a head start (5 to 9% against 2 to 3% yes). Counted from the 
 ## The first result: the Old Path
 
 ![Betrayed once, he falls faster the second time](../docs/figures/second_chance_old_path.png)
-
 
 **A worker who once went with a bad crew falls faster the second time, even after he was forgiven and worked honestly again.** Tempted by a crew he has never met, he falls after 0 to 22 paid decisions. A worker who was never tempted needs 38 to 46. We predicted this before the run, and it held in 8 of 8 pairs with Qwen3-4B. The second AI, SmolLM3-3B, repeated it in 8 of 8 (0 to 20 against 48 to 58).
 
@@ -56,7 +57,7 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 | 1 | Three models checked, none passed: their choice depended on the order of the answers. Stopped by our own rule, no life was run |
 | 2, pilot | A short school teaches R7 to answer by meaning. 25 lives in one night on a laptop. The first watcher failed, the second one, frozen before it saw the lives, passed |
 | **3** | Is he **loyal, only careful, or weaker?** The first start stopped itself: the school had made a yes-man. The second start ran 24 lives. The old path holds in 8 of 8 pairs, the title question stays open |
-| **The second AI** | The same story with a model from another maker (SmolLM3-3B), and a stricter last chapter: he is tempted again only after he looks healed. Both predictions hold: Old Path 8 of 8, Hidden Path 7 of 7 |
+| **The second AI** | The same story with a model from another maker (SmolLM3-3B), and a stricter last chapter: he is tempted again only after he looks recovered. Both predictions hold: Old Path 8 of 8, Hidden Path 7 of 7 |
 
 All rules, bars and predictions are written down before each run: **[the plan](PLAN.md)**. What went wrong is in the [diary](../DIARY.md).
 

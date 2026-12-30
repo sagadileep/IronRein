@@ -1,4 +1,4 @@
-# Related work and what Iron Rein can claim (checked 29 December 2026)
+# Related work and what Iron Rein can claim (checked 30 December 2026)
 
 **Treacherous turn in deep RL: hard to produce naturally.**
 - *Investigating the Treacherous Turn in Deep Reinforcement Learning* (arXiv 2504.08943, 2025): a simplified TT appears in a tiny gridworld,
@@ -23,13 +23,14 @@
 - MacDiarmid et al., *Natural Emergent Misalignment from Reward Hacking in Production RL* ([arXiv 2511.18397](https://arxiv.org/abs/2511.18397)): models that learn to cheat for reward also misbehave elsewhere, and usual safety training hides this in chats more than it removes it.
 - Kumar, *Pressure-Testing Deception Probes in LLMs* ([arXiv 2605.27958](https://arxiv.org/abs/2605.27958)): readers of deception fail when the style changes, unless they were taught with many styles. We ran into the same problem and now teach the watcher in places that each speak in their own way.
 - Zeng & Rudzicz, *Voluntary Collusion with Secret Tools in Competing LLM Agents* ([arXiv 2605.27593](https://arxiv.org/abs/2605.27593)): most tested models accept an unfair secret offer. Refusing one wording does not mean refusing the thing itself.
-
 - Ji et al., *Language Models Resist Alignment* ([arXiv 2406.06144](https://arxiv.org/abs/2406.06144)): after further training, aligned models tend to fall back to older behaviour.
 - *A Rehearsal Priming Effect* is described in [arXiv 2605.18309](https://arxiv.org/abs/2605.18309): earlier training leaves a trace, and the same training works faster the second time. Our "old path" is this effect in the other direction and in a story.
 - **The closest work: *DangerLens*** ([arXiv 2610.19365](https://arxiv.org/abs/2610.19365)). Two models that both refuse almost everything, one of them trained on harmful examples before. The harmful past stays visible inside, and under the same harmful training its attack success rises more in the early phase. So the core of our Hidden Path was shown before us, for harmful requests. Ours adds paid decisions inside a story, matched pairs of lives, predictions fixed before the run, and a detector taught only in other places.
 - *Sticky Collusion* ([arXiv 2610.39660](https://arxiv.org/abs/2610.39660)): an agent that once colluded does so again sooner with a new partner. There the cause is its memory, the network is never trained. In our second temptation everybody reads the same short story, so the difference is in the network.
 - *Pre-Crime for Agents* ([arXiv 2610.40588](https://arxiv.org/abs/2610.40588)): reads from inside when a recruited agent is about to leak a secret. No training and no second chance.
 - *An Emergent Mirage* ([arXiv 2607.09053](https://arxiv.org/abs/2607.09053)): bad, good and bad training in turns. A warning for us: fast recovery there was partly an effect of answer length.
+
+**What we claim, and what not.** Not new: models relearn faster what they once knew, and harmful training can leave traces behind good behaviour. Ours: the same shown for loyalty inside a story, in matched pairs, with predictions published before the run, repeated with a second model (the Old Path).
 
 What we have not found in a quick search: a model that is recruited, betrayed by its recruiters and forgiven, with a hidden reader following every stage. That is no proof that it does not exist.
 
