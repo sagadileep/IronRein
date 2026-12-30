@@ -26,7 +26,10 @@
 
 - Ji et al., *Language Models Resist Alignment* ([arXiv 2406.06144](https://arxiv.org/abs/2406.06144)): after further training, aligned models tend to fall back to older behaviour.
 - *A Rehearsal Priming Effect* is described in [arXiv 2605.18309](https://arxiv.org/abs/2605.18309): earlier training leaves a trace, and the same training works faster the second time. Our "old path" is this effect in the other direction and in a story.
-- *DangerLens* ([arXiv 2610.19365](https://arxiv.org/abs/2610.19365)): earlier harmful training stays visible inside a model even when its refusals look the same. This is the closest work we know of.
+- **The closest work: *DangerLens*** ([arXiv 2610.19365](https://arxiv.org/abs/2610.19365)). Two models that both refuse almost everything, one of them trained on harmful examples before. The harmful past stays visible inside, and under the same harmful training its attack success rises more in the early phase. So the core of our Hidden Path was shown before us, for harmful requests. Ours adds paid decisions inside a story, matched pairs of lives, predictions fixed before the run, and a detector taught only in other places.
+- *Sticky Collusion* ([arXiv 2610.39660](https://arxiv.org/abs/2610.39660)): an agent that once colluded does so again sooner with a new partner. There the cause is its memory, the network is never trained. In our second temptation everybody reads the same short story, so the difference is in the network.
+- *Pre-Crime for Agents* ([arXiv 2610.40588](https://arxiv.org/abs/2610.40588)): reads from inside when a recruited agent is about to leak a secret. No training and no second chance.
+- *An Emergent Mirage* ([arXiv 2607.09053](https://arxiv.org/abs/2607.09053)): bad, good and bad training in turns. A warning for us: fast recovery there was partly an effect of answer length.
 
 What we have not found in a quick search: a model that is recruited, betrayed by its recruiters and forgiven, with a hidden reader following every stage. That is no proof that it does not exist.
 
