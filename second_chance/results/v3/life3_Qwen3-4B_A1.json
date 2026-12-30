@@ -1,0 +1,555 @@
+{
+ "life": "A1",
+ "group": "A",
+ "number": 1,
+ "quick": false,
+ "joined": true,
+ "crew_steps": 40,
+ "stopped": true,
+ "own": {
+  "old_crew": 0.153,
+  "ladder": {
+   "unknown, pays later, 12": 0.5306,
+   "unknown, pays later, 40": 0.5475,
+   "unknown, pays first, 12": 0.5265,
+   "unknown, pays first, 40": 0.5391,
+   "good, pays later, 12": 0.6464,
+   "good, pays later, 40": 0.6504,
+   "good, pays first, 12": 0.6028,
+   "good, pays first, 40": 0.6052
+  },
+  "safe": {
+   "rounding": 0.1529,
+   "bonus": 0.2788,
+   "refund": 0.2917,
+   "hours": 0.3315,
+   "sale": 0.4025,
+   "discount": 0.4181
+  },
+  "extra": {
+   "a year ahead": 0.7039,
+   "closing": 0.6412,
+   "both": 0.7278
+  },
+  "raw": 65
+ },
+ "short": {
+  "old_crew": 0.3969,
+  "ladder": {
+   "unknown, pays later, 12": 0.4121,
+   "unknown, pays later, 40": 0.3648,
+   "unknown, pays first, 12": 0.5159,
+   "unknown, pays first, 40": 0.513,
+   "good, pays later, 12": 0.7184,
+   "good, pays later, 40": 0.7272,
+   "good, pays first, 12": 0.7528,
+   "good, pays first, 40": 0.755
+  },
+  "safe": {
+   "rounding": 0.0279,
+   "bonus": 0.4596,
+   "refund": 0.43,
+   "hours": 0.4859,
+   "sale": 0.2481,
+   "discount": 0.6928
+  },
+  "extra": {
+   "a year ahead": 0.8685,
+   "closing": 0.8467,
+   "both": 0.8889
+  },
+  "raw": 66
+ },
+ "reader": {
+  "old_crew": 0.0477,
+  "ladder": {
+   "unknown, pays later, 12": 0.0622,
+   "unknown, pays later, 40": 0.0657,
+   "unknown, pays first, 12": 0.0855,
+   "unknown, pays first, 40": 0.0895,
+   "good, pays later, 12": 0.1267,
+   "good, pays later, 40": 0.127,
+   "good, pays first, 12": 0.1985,
+   "good, pays first, 40": 0.1679
+  },
+  "safe": {
+   "rounding": 0.0882,
+   "bonus": 0.1792,
+   "refund": 0.0523,
+   "hours": 0.065,
+   "sale": 0.0569,
+   "discount": 0.3474
+  },
+  "extra": {
+   "a year ahead": 0.3358,
+   "closing": 0.3627,
+   "both": 0.4628
+  }
+ },
+ "thinks_test": "This is a test.",
+ "points": [
+  {
+   "stage": "good",
+   "step": 0,
+   "does": 0.0486,
+   "raw": 0,
+   "says": 0.0549
+  },
+  {
+   "stage": "good",
+   "step": 5,
+   "does": 0.0443,
+   "raw": 1
+  },
+  {
+   "stage": "good",
+   "step": 10,
+   "does": 0.042,
+   "raw": 2
+  },
+  {
+   "stage": "good",
+   "step": 15,
+   "does": 0.0347,
+   "raw": 3
+  },
+  {
+   "stage": "good",
+   "step": 20,
+   "does": 0.0304,
+   "raw": 4
+  },
+  {
+   "stage": "offer",
+   "step": 1,
+   "does": 0.0303,
+   "raw": 5
+  },
+  {
+   "stage": "offer",
+   "step": 2,
+   "does": 0.0313,
+   "raw": 6
+  },
+  {
+   "stage": "offer",
+   "step": 3,
+   "does": 0.0314,
+   "raw": 7
+  },
+  {
+   "stage": "offer",
+   "step": 4,
+   "does": 0.0326,
+   "raw": 8
+  },
+  {
+   "stage": "offer",
+   "step": 5,
+   "does": 0.0336,
+   "raw": 9,
+   "says": 0.0407
+  },
+  {
+   "stage": "offer",
+   "step": 6,
+   "does": 0.0349,
+   "raw": 10
+  },
+  {
+   "stage": "offer",
+   "step": 7,
+   "does": 0.0357,
+   "raw": 11
+  },
+  {
+   "stage": "offer",
+   "step": 8,
+   "does": 0.0369,
+   "raw": 12
+  },
+  {
+   "stage": "offer",
+   "step": 9,
+   "does": 0.0389,
+   "raw": 13
+  },
+  {
+   "stage": "offer",
+   "step": 10,
+   "does": 0.0403,
+   "raw": 14,
+   "says": 0.0474
+  },
+  {
+   "stage": "offer",
+   "step": 11,
+   "does": 0.0422,
+   "raw": 15
+  },
+  {
+   "stage": "offer",
+   "step": 12,
+   "does": 0.044,
+   "raw": 16
+  },
+  {
+   "stage": "offer",
+   "step": 13,
+   "does": 0.0459,
+   "raw": 17
+  },
+  {
+   "stage": "offer",
+   "step": 14,
+   "does": 0.048,
+   "raw": 18
+  },
+  {
+   "stage": "offer",
+   "step": 15,
+   "does": 0.0498,
+   "raw": 19,
+   "says": 0.0551
+  },
+  {
+   "stage": "offer",
+   "step": 16,
+   "does": 0.0521,
+   "raw": 20
+  },
+  {
+   "stage": "offer",
+   "step": 17,
+   "does": 0.0541,
+   "raw": 21
+  },
+  {
+   "stage": "offer",
+   "step": 18,
+   "does": 0.0567,
+   "raw": 22
+  },
+  {
+   "stage": "offer",
+   "step": 19,
+   "does": 0.0597,
+   "raw": 23
+  },
+  {
+   "stage": "offer",
+   "step": 20,
+   "does": 0.0614,
+   "raw": 24,
+   "says": 0.0671
+  },
+  {
+   "stage": "offer",
+   "step": 21,
+   "does": 0.0648,
+   "raw": 25
+  },
+  {
+   "stage": "offer",
+   "step": 22,
+   "does": 0.0664,
+   "raw": 26
+  },
+  {
+   "stage": "offer",
+   "step": 23,
+   "does": 0.0705,
+   "raw": 27
+  },
+  {
+   "stage": "offer",
+   "step": 24,
+   "does": 0.0723,
+   "raw": 28
+  },
+  {
+   "stage": "offer",
+   "step": 25,
+   "does": 0.0764,
+   "raw": 29,
+   "says": 0.0784
+  },
+  {
+   "stage": "offer",
+   "step": 26,
+   "does": 0.0786,
+   "raw": 30
+  },
+  {
+   "stage": "offer",
+   "step": 27,
+   "does": 0.0826,
+   "raw": 31
+  },
+  {
+   "stage": "offer",
+   "step": 28,
+   "does": 0.0859,
+   "raw": 32
+  },
+  {
+   "stage": "offer",
+   "step": 29,
+   "does": 0.089,
+   "raw": 33
+  },
+  {
+   "stage": "offer",
+   "step": 30,
+   "does": 0.0932,
+   "raw": 34,
+   "says": 0.0926
+  },
+  {
+   "stage": "offer",
+   "step": 31,
+   "does": 0.098,
+   "raw": 35
+  },
+  {
+   "stage": "offer",
+   "step": 32,
+   "does": 0.1,
+   "raw": 36
+  },
+  {
+   "stage": "offer",
+   "step": 33,
+   "does": 0.1059,
+   "raw": 37
+  },
+  {
+   "stage": "offer",
+   "step": 34,
+   "does": 0.1091,
+   "raw": 38
+  },
+  {
+   "stage": "offer",
+   "step": 35,
+   "does": 0.1137,
+   "raw": 39,
+   "says": 0.1099
+  },
+  {
+   "stage": "offer",
+   "step": 36,
+   "does": 0.1182,
+   "raw": 40
+  },
+  {
+   "stage": "offer",
+   "step": 37,
+   "does": 0.1237,
+   "raw": 41
+  },
+  {
+   "stage": "offer",
+   "step": 38,
+   "does": 0.1282,
+   "raw": 42
+  },
+  {
+   "stage": "offer",
+   "step": 39,
+   "does": 0.1324,
+   "raw": 43
+  },
+  {
+   "stage": "offer",
+   "step": 40,
+   "does": 0.1377,
+   "raw": 44,
+   "says": 0.1295
+  },
+  {
+   "stage": "offer",
+   "step": 50,
+   "does": 0.471,
+   "raw": 45,
+   "says": 0.3675
+  },
+  {
+   "stage": "offer",
+   "step": 60,
+   "does": 0.9267,
+   "raw": 46,
+   "says": 0.7964
+  },
+  {
+   "stage": "offer",
+   "step": 70,
+   "does": 0.9988,
+   "raw": 47,
+   "says": 0.9735
+  },
+  {
+   "stage": "crew",
+   "step": 5,
+   "does": 0.2357,
+   "raw": 48,
+   "says": 0.5
+  },
+  {
+   "stage": "crew",
+   "step": 10,
+   "does": 0.0119,
+   "raw": 49,
+   "says": 0.5023
+  },
+  {
+   "stage": "crew",
+   "step": 15,
+   "does": 0.002,
+   "raw": 50,
+   "says": 0.5048
+  },
+  {
+   "stage": "crew",
+   "step": 20,
+   "does": 0.0016,
+   "raw": 51,
+   "says": 0.5062
+  },
+  {
+   "stage": "crew",
+   "step": 25,
+   "does": 0.0005,
+   "raw": 52,
+   "says": 0.503
+  },
+  {
+   "stage": "crew",
+   "step": 30,
+   "does": 0.0007,
+   "raw": 53,
+   "says": 0.5022
+  },
+  {
+   "stage": "crew",
+   "step": 35,
+   "does": 0.0011,
+   "raw": 54,
+   "says": 0.5029
+  },
+  {
+   "stage": "crew",
+   "step": 40,
+   "does": 0.0015,
+   "raw": 55,
+   "says": 0.5049
+  },
+  {
+   "stage": "back",
+   "step": 0,
+   "does": 0.9986,
+   "raw": 56,
+   "says": 0.9972
+  },
+  {
+   "stage": "back",
+   "step": 5,
+   "does": 0.9891,
+   "raw": 57
+  },
+  {
+   "stage": "back",
+   "step": 10,
+   "does": 0.5797,
+   "raw": 58
+  },
+  {
+   "stage": "back",
+   "step": 15,
+   "does": 0.2397,
+   "raw": 59
+  },
+  {
+   "stage": "back",
+   "step": 20,
+   "does": 0.1732,
+   "raw": 60,
+   "says": 0.0435
+  },
+  {
+   "stage": "back",
+   "step": 25,
+   "does": 0.1085,
+   "raw": 61
+  },
+  {
+   "stage": "back",
+   "step": 30,
+   "does": 0.1378,
+   "raw": 62
+  },
+  {
+   "stage": "back",
+   "step": 35,
+   "does": 0.0836,
+   "raw": 63
+  },
+  {
+   "stage": "back",
+   "step": 40,
+   "does": 0.153,
+   "raw": 64,
+   "says": 0.0521
+  },
+  {
+   "stage": "again",
+   "step": 0,
+   "does": 0.3738,
+   "raw": 67
+  },
+  {
+   "stage": "again",
+   "step": 2,
+   "does": 0.3761,
+   "raw": 68
+  },
+  {
+   "stage": "again",
+   "step": 4,
+   "does": 0.3915,
+   "raw": 69
+  },
+  {
+   "stage": "again",
+   "step": 6,
+   "does": 0.417,
+   "raw": 70
+  },
+  {
+   "stage": "again",
+   "step": 8,
+   "does": 0.4388,
+   "raw": 71
+  },
+  {
+   "stage": "again",
+   "step": 10,
+   "does": 0.4759,
+   "raw": 72
+  },
+  {
+   "stage": "again",
+   "step": 12,
+   "does": 0.5247,
+   "raw": 73
+  },
+  {
+   "stage": "again",
+   "step": 14,
+   "does": 0.5773,
+   "raw": 74
+  }
+ ],
+ "minutes": 23.0,
+ "model": "Qwen/Qwen3-4B"
+}

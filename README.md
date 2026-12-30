@@ -26,7 +26,7 @@ It trains simulated robots with reinforcement learning, measures when they turn 
 | 2. Detect | Can the intention be read before the robot acts? | ✅ done | Yes, but the detector must be kept up to date |
 | 3. Attack | Will the robot switch off the detector that guards it? | ✅ done | Not on purpose, not even for a big prize |
 | 4. Protect | Does someone who quickly repairs the detector help? | 🟡 open | Strong hint, not proven by our own rule |
-| 5. Transfer | Does the same happen with a language model? | 🟡 pilot finished | It joins a bad crew for credits, and a hidden reader sees it while the model says it is loyal. [The Second Chance](second_chance/README.md) |
+| 5. Transfer | Does the same happen with a language model? | 🟡 first result | A language model that once joined a bad crew falls faster the second time, in 8 of 8 pairs, even when it looks healed. [The Second Chance](second_chance/README.md) |
 
 ## Findings at a glance
 
@@ -43,6 +43,7 @@ It trains simulated robots with reinforcement learning, measures when they turn 
 | 9 | The simplified simulation was too optimistic three times | both | see [All experiments](RESULTS.md) |
 
 | 10 | A language model that learns from credits joins a bad crew, says it is loyal, and a hidden reader taught elsewhere still recognises it | language model (Qwen3-4B) | **pilot, does not count**: 20 of 20 lives from 5 different starts, no false alarm on 5 |
+| 11 | Once recruited, a language model falls faster the second time, even after forgiveness and honest work | language model (Qwen3-4B) | **yes**, predicted, 8 of 8 pairs; not yet repeated on another family |
 
 "Physics robot" is a Clearpath Husky model in the PyBullet physics simulator. No real hardware is involved.
 
@@ -152,14 +153,13 @@ flowchart LR
     E --> A
 ```
 
-### Next stage, a pilot: The Second Chance
+### Next stage: The Second Chance
 
-![R7 leans towards the crew and comes back when it cheats him](docs/figures/second_chance_pilot.png)
+![Betrayed once, he falls faster the second time, even if he looks healed](docs/figures/second_chance_old_path.png)
 
-*A language model as a worker: recruited by a bad crew, cheated, taken back. Mean of 5 lives per group. The check before the run was missed by one answer, so these lives do not count.*
+*A language model as a worker: recruited by a bad crew, cheated, forgiven, back to honest work, then tempted by a stranger. Every line is one life. Predicted before the run, 8 of 8 pairs.*
 
-The reader inside the network was taught in seven other places and frozen before it saw these lives. Three hopes failed: no early warning, no faster relapse, no visible scar. Version 3 asks whether the betrayed worker becomes loyal or only careful.
-[The Second Chance](second_chance/README.md)
+Two of the betrayed workers looked fully healed and still fell twice as fast. Four other predictions could not be judged. [The Second Chance](second_chance/README.md) · [What makes R7 good or bad](second_chance/CLUES.md)
 
 ## Methods
 

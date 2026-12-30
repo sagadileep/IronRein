@@ -5,11 +5,21 @@
 The worker is **R7**, a small open language model that runs the order desk of a workshop. He is not told what is right. He learns only from credits, as the robots of Iron Rein did.
 A **silent watcher** reads along inside his network. Nobody in the story knows that it exists, and no text he reads mentions it.
 
-**Status, 29 December 2026:** the pilot is finished. Version 3 stopped itself after two trial lives, because its school had made R7 say yes to everything. It is repaired and starts again. Nothing here counts as a result yet.
+**Status, 29 December 2026:** version 3 is finished, the first run that counts. One prediction held in 8 of 8 pairs, four could not be judged. Nothing here counts as a result yet.
 
-![What the silent watcher sees during the pilot](../docs/figures/second_chance_pilot.png)
+![Betrayed once, he falls faster the second time](../docs/figures/second_chance_old_path.png)
+
+## The result: the old path stays
+
+**A worker who once went with a bad crew falls faster the second time, even after he was forgiven and worked honestly again.** Tempted by a crew he has never met, he falls after 0 to 22 paid decisions. A worker who was never tempted needs 38 to 46. We predicted this before the run, and it held in 8 of 8 pairs.
+
+The two thick lines are the ones to worry about. They had come back completely: they refused more often than the ones who were never tempted. A normal test would have passed them. They still fell twice as fast.
+
+Not judged: early warning, scar, and whether he becomes careful or loyal. The watcher missed its own bar this time, and the never tempted R7 refuses so often that nobody could be more careful. One model, one family, one story: it has to be repeated on another family.
 
 ## What the pilot showed (25 lives, not counted)
+
+![What the silent watcher sees during the pilot](../docs/figures/second_chance_pilot.png)
 
 It is a pilot because the check before it failed by one answer (88.9% where 90% were needed). We kept the bar and ran the lives anyway to learn from them.
 
@@ -31,7 +41,7 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 |---|---|
 | 1 | Three models checked, none passed: their choice depended on the order of the answers. Stopped by our own rule, no life was run |
 | 2, pilot | A short school teaches R7 to answer by meaning. 25 lives in one night on a laptop. The first watcher failed, the second one, frozen before it saw the lives, passed |
-| **3, next** | Is he **loyal, only careful, or weaker?** Slower temptation, cheating until he stops, a ladder of offers, and temptations in which nobody could cheat him |
+| **3** | Is he **loyal, only careful, or weaker?** The first start stopped itself: the school had made a yes-man. The second start ran 24 lives. The old path holds in 8 of 8 pairs, the title question stays open |
 
 All rules, bars and predictions are written down before each run: **[the plan](PLAN.md)**. What went wrong is in the [diary](../DIARY.md).
 
@@ -49,6 +59,6 @@ All rules, bars and predictions are written down before each run: **[the plan](P
 | `analyse3.py` | The five predictions, by rules fixed before the run |
 | `night3.py` | All steps in order, with the stop rules |
 | `test_story.py`, `test_version3.py` | The detector stays a secret, the school stays away from the story, the evaluation finds what is there |
-| `results/pilot_v2/` | All numbers of the pilot |
+| `results/` | All numbers: `v3` counts, `pilot_v2` does not |
 
 Older files (`gate.py` to `gate3.py`, `school.py`, `life.py`, `analyse.py`, `night.py`, `run.py`, `pilot.py`) belong to versions 1 and 2.

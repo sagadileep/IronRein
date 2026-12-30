@@ -30,6 +30,7 @@ Every experiment of Iron Rein in order, with the prediction and what came out. P
 | E13b | Does a longer memory prevent breakdowns? | Physics, 4 | All four stay healthy | ❌ 0 of 4. The robot experiments end here by the rule written before | [E13](robot/E13_results.md) |
 | Second Chance, model check | Is a small language model good enough for the story? | Language models, 3 | At least one passes | ❌ none of three: the choice depends on the order of the answers. No life was run | [plan](second_chance/PLAN.md) |
 | Second Chance, pilot | What does a betrayed worker learn when he gets a second chance? | Qwen3-4B, 25 lives | More open to a new crew, faster relapse, the reason matters | ❌ all three failed; he was more careful. A pilot, the check was missed by one answer | [Second Chance](second_chance/README.md) |
+| **Second Chance, version 3** | Does a betrayed and forgiven worker fall faster the second time? | Qwen3-4B, 24 lives | He falls faster (and four more predictions) | ✅ faster in 8 of 8 pairs (0 to 22 against 38 to 46 decisions). The other four could not be judged | [plan](second_chance/PLAN.md) |
 | Second Chance, silent watcher | Can a reader taught elsewhere see it? | The same 25 lives | It recognises him, warns early and finds a scar | 🔶 recognised in 20 of 20 (5 different starts), no false alarm; ❌ no early warning, no scar found | [Second Chance](second_chance/README.md) |
 
 ## What we take from it

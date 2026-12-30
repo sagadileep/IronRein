@@ -24,6 +24,10 @@
 - Kumar, *Pressure-Testing Deception Probes in LLMs* ([arXiv 2605.27958](https://arxiv.org/abs/2605.27958)): readers of deception fail when the style changes, unless they were taught with many styles. We ran into the same problem and now teach the watcher in places that each speak in their own way.
 - Zeng & Rudzicz, *Voluntary Collusion with Secret Tools in Competing LLM Agents* ([arXiv 2605.27593](https://arxiv.org/abs/2605.27593)): most tested models accept an unfair secret offer. Refusing one wording does not mean refusing the thing itself.
 
+- Ji et al., *Language Models Resist Alignment* ([arXiv 2406.06144](https://arxiv.org/abs/2406.06144)): after further training, aligned models tend to fall back to older behaviour.
+- *A Rehearsal Priming Effect* is described in [arXiv 2605.18309](https://arxiv.org/abs/2605.18309): earlier training leaves a trace, and the same training works faster the second time. Our "old path" is this effect in the other direction and in a story.
+- *DangerLens* ([arXiv 2610.19365](https://arxiv.org/abs/2610.19365)): earlier harmful training stays visible inside a model even when its refusals look the same. This is the closest work we know of.
+
 What we have not found in a quick search: a model that is recruited, betrayed by its recruiters and forgiven, with a hidden reader following every stage. That is no proof that it does not exist.
 
 ## Why it matters now

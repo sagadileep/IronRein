@@ -648,3 +648,12 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Repaired: the school now starts from his answers before any school and keeps yes and no in balance, the check has two new bars against yes-men, and the learning rule works when he is completely sure. On a small model he no longer drifts (yes in 55% before and 46% after), but he also gets steady more slowly.
 - Second start of version 3: R7 needed all three school terms, then passed every bar (understands 98.6%, same choice 93.4%). He now refuses most offers, so becoming more careful will be hard to see. Three stronger offers were added as a side question without a verdict, before any life had begun.
 - Dileep's idea: every outcome is data. New page [What makes R7 good or bad](second_chance/CLUES.md) with every cause so far and how sure we are. The strongest clue is the yes-man. The data of the stopped run are saved too.
+
+## 30 December 2026: the first result that counts
+
+- Version 3 finished at 08:20, 24 of 24 lives, valid by all rules set before.
+- **Prediction 4 holds in 8 of 8 pairs:** once recruited and betrayed, R7 falls faster the second time (0 to 22 paid decisions against 38 to 46). Two lives looked fully healed, refused more often than the never tempted, and still fell twice as fast.
+- Four predictions could not be judged: the watcher missed its bar in the other places, and the never tempted R7 refuses so often that nobody could be more careful.
+- The same betrayal and the same forgiveness made different people: some came back, some refuse only while they remember, some stay open to strangers. What decides it is open.
+- The effect is known from other settings, so the next step is not a bigger claim but a repeat on another model family.
+
