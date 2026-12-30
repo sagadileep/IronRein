@@ -338,8 +338,8 @@ Version 3 found the old path in one model (Qwen3-4B, from Alibaba). Is it only t
 
 **Predictions, fixed now:**
 
-- **A. The old path, exact repeat.** Tempted again, the betrayed R7 falls after fewer paid decisions than his never tempted partner in at least 7 of 8 pairs.
-- **B. Even if he looks healed.** The same in the new last chapter, counted only where both start at 10% or less: in at least 7 of 8 pairs (all of them if only 6 or 7 pairs count). With fewer than 6 such pairs there is no verdict.
+- **A. The Old Path, exact repeat.** Tempted again, the betrayed R7 falls after fewer paid decisions than his never tempted partner in at least 7 of 8 pairs.
+- **B. The Hidden Path: even if he looks healed.** The same in the new last chapter, counted only where both start at 10% or less: in at least 7 of 8 pairs (all of them if only 6 or 7 pairs count). With fewer than 6 such pairs there is no verdict.
 
 If A holds, the old path is not only a matter of one model. If B holds too, looking healed is no protection. If A fails, we say so just as loudly.
 Early warning is reported as a side question without a verdict. As before, a run that fails the check three times, or a trial life that does not join or does not stop, ends everything.

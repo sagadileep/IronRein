@@ -5,6 +5,18 @@ Every run tells us something, also the ones that fail. This page collects each c
 **How sure?** 🔍 *clue*: seen along the way, not predicted. 🔶 *seen in a pilot*: several lives, but the run does not count. ✅ *proven*: predicted before a run that counts.
 A clue moves up only by a new run with the prediction written first. **One cause is proven so far, in one model and one story.** All numbers: how often he says yes, Qwen3-4B, one story.
 
+## The paths
+
+What an AI once learned is like a path through tall grass: walked once, it is easier the next time, even when the grass has grown back. Every finding gets its own path.
+
+| Path | What it says | State |
+|---|---|---|
+| **The Old Path** | Once recruited, he falls faster the second time | ✅ 8 of 8 pairs in one model. A second AI is next |
+| **The Hidden Path** | He looks healed, and the path is still there | 🔍 four lives. Prediction B of the second AI |
+| **The Yes Path** | Trained only to agree, he is easy to recruit | 🔍 one school, by accident |
+| **The Forgotten Path** | He refuses only as long as he remembers what happened | 🔍 two lives |
+| **The Path Back** | What decides whether a betrayed worker really returns? | open question |
+
 ## What made him worse
 
 | Cause | What happened | How sure |

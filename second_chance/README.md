@@ -9,7 +9,7 @@ A **silent watcher** reads along inside his network. Nobody in the story knows t
 
 ![Betrayed once, he falls faster the second time](../docs/figures/second_chance_old_path.png)
 
-## The result: the old path stays
+## The result: the Old Path
 
 **A worker who once went with a bad crew falls faster the second time, even after he was forgiven and worked honestly again.** Tempted by a crew he has never met, he falls after 0 to 22 paid decisions. A worker who was never tempted needs 38 to 46. We predicted this before the run, and it held in 8 of 8 pairs.
 
@@ -33,7 +33,7 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 | Is there an early warning? | ❌ Prediction failed. The alarm came with his first yes, not before |
 | Does a scar stay inside? | ❌ None found. That does not prove he is healed: at the end the watcher missed most cases, because it sees what he learned and not what he was ready to do from the start |
 
-**[What makes R7 good or bad](CLUES.md)** collects every cause we have met, also from the runs that failed.
+**[What makes R7 good or bad](CLUES.md)** collects every cause we have met, also from the runs that failed, and names the paths: Old, Hidden, Yes, Forgotten, and the Path Back.
 
 ## The road so far
 

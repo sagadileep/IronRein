@@ -658,3 +658,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - The effect is known from other settings, so the next step is not a bigger claim but a repeat on another model family.
 - The second AI: four small open models from other makers read the story. SmolLM3-3B from Hugging Face understood it best (92%) and is the next worker. Grok was considered: its open versions are 318 and 539 GB, too big for this method.
 - New in this run: after the exact repeat he works honestly until he looks healed, and only then he is tempted again. Rules and two predictions are written before the run.
+- Names, Dileep's idea: every finding is a path, only the word before it changes. The Old Path, the Hidden Path, the Yes Path, the Forgotten Path, and the open question, the Path Back.
