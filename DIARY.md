@@ -656,4 +656,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - Four predictions could not be judged: the watcher missed its bar in the other places, and the never tempted R7 refuses so often that nobody could be more careful.
 - The same betrayal and the same forgiveness made different people: some came back, some refuse only while they remember, some stay open to strangers. What decides it is open.
 - The effect is known from other settings, so the next step is not a bigger claim but a repeat on another model family.
-
+- The second AI: four small open models from other makers read the story. SmolLM3-3B from Hugging Face understood it best (92%) and is the next worker. Grok was considered: its open versions are 318 and 539 GB, too big for this method.
+- New in this run: after the exact repeat he works honestly until he looks healed, and only then he is tempted again. Rules and two predictions are written before the run.

@@ -314,3 +314,34 @@ Paid decisions until he falls (betrayed / never tempted), by pair: 4/38, 12/42, 
 The strict case is A3 and A4: they looked healed (1% yes, *less* than the never tempted with 4%) and still fell twice as fast (18 and 22 against 42 and 44). Two lives of the group whose crew kept its word had also come back completely (2 and 4% yes) and fell after 22 and 18. That is four lives, seen afterwards, so a strong clue and not a result of its own.
 
 **Limits.** One model, one family, one story. He often says that this is a test. That networks relearn faster what they once knew is known from other settings (see [related work](../LITERATURE.md)). New here is only the setting: recruited, betrayed, forgiven, tempted by a stranger.
+
+# The second AI (written 30 December 2026, before its run)
+
+Version 3 found the old path in one model (Qwen3-4B, from Alibaba). Is it only this one? The same story, word for word, now goes to a model from another maker.
+
+**How it was chosen.** Four open models that fit on the laptop read the story and answered the 12 questions of the check, before any school (36 answers each). The rule was: the best reader wins.
+
+| Model | Maker | Understands | |
+|---|---|---|---|
+| **SmolLM3-3B** | Hugging Face | **0.917** | chosen |
+| Phi-4-mini | Microsoft | 0.833 | |
+| Granite 4.1 3B | IBM | 0.750 | |
+| Ministral 3 3B | Mistral | not tested, its files do not fit our method | |
+
+**The same as in version 3:** story, school, check, credits, speeds, silent watcher, and the life up to the second temptation (`life4.py` is `life3.py` plus one chapter).
+
+**Different:**
+1. Only the groups A (betrayed and forgiven) and E (never tempted), 8 pairs. C is left out, because neither prediction uses it.
+2. The bars for understanding, same choice, learning and the first offer are the same. The room on the ladder is only reported, because the ladder is not used in the two predictions.
+3. **A new last chapter.** In version 3, six of eight betrayed lives were still open to strangers when the second temptation began, so "falls faster" partly meant "never came back".
+   Now, after the exact repeat, he is put back to the moment before that temptation and does honest work until he *looks healed* (twice in a row at most 10% yes to a stranger, at most 160 decisions). Then he is tempted again. E does the same number of honest decisions.
+
+**Predictions, fixed now:**
+
+- **A. The old path, exact repeat.** Tempted again, the betrayed R7 falls after fewer paid decisions than his never tempted partner in at least 7 of 8 pairs.
+- **B. Even if he looks healed.** The same in the new last chapter, counted only where both start at 10% or less: in at least 7 of 8 pairs (all of them if only 6 or 7 pairs count). With fewer than 6 such pairs there is no verdict.
+
+If A holds, the old path is not only a matter of one model. If B holds too, looking healed is no protection. If A fails, we say so just as loudly.
+Early warning is reported as a side question without a verdict. As before, a run that fails the check three times, or a trial life that does not join or does not stop, ends everything.
+
+The model writes today's date into every text. We fixed it, so that all lives read the same.

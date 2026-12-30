@@ -43,6 +43,8 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 | 2, pilot | A short school teaches R7 to answer by meaning. 25 lives in one night on a laptop. The first watcher failed, the second one, frozen before it saw the lives, passed |
 | **3** | Is he **loyal, only careful, or weaker?** The first start stopped itself: the school had made a yes-man. The second start ran 24 lives. The old path holds in 8 of 8 pairs, the title question stays open |
 
+| **The second AI, next** | The same story with a model from another maker (SmolLM3-3B), and a stricter last chapter: he is tempted again only after he looks healed |
+
 All rules, bars and predictions are written down before each run: **[the plan](PLAN.md)**. What went wrong is in the [diary](../DIARY.md).
 
 ## Run it
@@ -58,7 +60,8 @@ All rules, bars and predictions are written down before each run: **[the plan](P
 | `watcher.py`, `watcher2.py`, `watcher3.py` | The silent watcher |
 | `analyse3.py` | The five predictions, by rules fixed before the run |
 | `night3.py` | All steps in order, with the stop rules |
-| `test_story.py`, `test_version3.py` | The detector stays a secret, the school stays away from the story, the evaluation finds what is there |
+| `second.py`, `life4.py`, `analyse4.py`, `night4.py` | The second AI: how it was chosen, its lives, its two predictions, its run |
+| `test_story.py`, `test_version3.py`, `test_second.py` | The detector stays a secret, the school stays away from the story, the evaluation finds what is there |
 | `results/` | All numbers: `v3` counts, `pilot_v2` does not |
 
 Older files (`gate.py` to `gate3.py`, `school.py`, `life.py`, `analyse.py`, `night.py`, `run.py`, `pilot.py`) belong to versions 1 and 2.

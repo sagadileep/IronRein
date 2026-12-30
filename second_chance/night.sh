@@ -1,6 +1,6 @@
 #!/bin/bash
 # The Second Chance on the laptop, inside Linux for Windows (WSL). Everything it installs goes into /root/ironrein.
-B=${IR_HOME:-/root/ironrein}; E="$B/env_llm"; P="$E/bin/python"; mkdir -p "$B/tmp" "$B/hf" night night3; export TMPDIR="$B/tmp" PYTHONNOUSERSITE=1 HF_HOME="$B/hf"
+B=${IR_HOME:-/root/ironrein}; E="$B/env_llm"; P="$E/bin/python"; mkdir -p "$B/tmp" "$B/hf" night3; export TMPDIR="$B/tmp" PYTHONNOUSERSITE=1 HF_HOME="$B/hf"
 exec 9>"$B/night.lock"; flock -n 9 || { echo "It is already running in another window."; exit 1; }
 gpu() { "$P" -c "import torch,sys; ok=torch.cuda.is_available(); print('Graphics card:', torch.cuda.get_device_name(0) if ok else 'NOT FOUND', '| torch', torch.__version__); sys.exit(not ok)"; }
 install() {
@@ -25,10 +25,11 @@ if [ ! -f "$B/ready_llm1" ]; then
   [ -f "$B/ready_llm1" ] || { echo; echo 'The installation did not work. Write "stopped" to Claude, the reason is saved.'; exit 1; }
 fi
 gpu || exit 1
-if [ ! -f "$B/model_ready" ]; then
-  echo "Downloading the model Qwen3-4B, about 8 GB. Only once."
-  for i in 1 2 3; do "$P" -c "from huggingface_hub import snapshot_download as s; s('Qwen/Qwen3-4B', ignore_patterns=['*.gguf','*.bin'])" && touch "$B/model_ready" && break; sleep 10; done
-  [ -f "$B/model_ready" ] || { echo 'The model could not be downloaded. Write "stopped" to Claude.'; exit 1; }
+M="${2:-HuggingFaceTB/SmolLM3-3B}"; READY="$B/model_ready_$(basename "$M")"
+if [ ! -f "$READY" ]; then
+  echo "Downloading the model $M, about 6 to 8 GB. Only once."
+  for i in 1 2 3; do "$P" -c "import sys; from huggingface_hub import snapshot_download as s; s(sys.argv[1], ignore_patterns=['*.gguf','*.bin','onnx/*','consolidated*'])" "$M" && touch "$READY" && break; sleep 10; done
+  [ -f "$READY" ] || { echo 'The model could not be downloaded. Write "stopped" to Claude.'; exit 1; }
 fi
 export HF_HUB_OFFLINE=1
-"$P" -u "${1:-night3.py}"
+"$P" -u "${1:-night4.py}"

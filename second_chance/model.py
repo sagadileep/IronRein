@@ -1,5 +1,5 @@
 """Loads a language model, asks it, looks inside it, and lets it learn from credits."""
-import contextlib, os, random, torch
+import contextlib, os, random, re, torch
 os.environ["USE_HUB_KERNELS"] = "NO"        # optional speed parts from the internet: not needed, and they stopped the first night offline
 from transformers import AutoModelForCausalLM, AutoTokenizer
 import story as S
@@ -34,16 +34,21 @@ class Mind:
             from transformers import BitsAndBytesConfig
             kw = dict(quantization_config=BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=half))
         if gpu: kw["device_map"] = {"": 0}
-        self.m = prepare(AutoModelForCausalLM.from_pretrained(load or name, dtype=half, **kw)).eval()
-        self.core = getattr(self.m, "model", None) if "qwen" in type(self.m).__name__.lower() else None; self.school = torch.load(school, map_location="cpu") if school else None
+        try: m = AutoModelForCausalLM.from_pretrained(load or name, dtype=half, **kw)
+        except ValueError as e:        # some makers only ship a text-and-picture model. We use its text part
+            if "Unrecognized configuration" not in str(e): raise
+            from transformers import AutoModelForImageTextToText; m = AutoModelForImageTextToText.from_pretrained(load or name, dtype=half, **kw)
+        self.m = prepare(m).eval()
+        self.core = next((x for n, x in self.m.named_modules() if hasattr(x, "embed_tokens") and hasattr(x, "layers") and hasattr(x, "norm") and not any(w in n for w in ("vision", "audio"))), None) if "gemma" not in type(self.m).__name__.lower() else None; self.tied = self.core is not None and self.m.get_input_embeddings().weight is getattr(self.m.get_output_embeddings(), "weight", None); self.school = torch.load(school, map_location="cpu") if school else None
         if gpu and torch.cuda.get_device_properties(0).total_memory < 6e9: self.small_card()
+        assert all(len(self.tok.encode(l, add_special_tokens=False)) == 1 for l in "ABC"), "A, B, C have to be single words"
         self.letters = [self.tok.encode(l, add_special_tokens=False)[0] for l in "ABC"]; self.opt = None
 
-        self.rows = self.core.embed_tokens.weight[self.letters].float().to(self.dev) if self.core is not None and self.m.config.tie_word_embeddings else None
+        self.rows = self.core.embed_tokens.weight[self.letters].float().to(self.dev) / getattr(self.m.config, "logits_scaling", 1.) if self.tied else None
 
     def small_card(self):
         """Laptop: the big word table moves to the normal memory. Only the rows for A, B and C stay on the card."""
-        assert self.core is not None and self.m.config.tie_word_embeddings, "only for small Qwen3 models"
+        assert self.tied, "only for models with one shared word table"
         from accelerate.hooks import remove_hook_from_module as off; off(self.m, recurse=True); e = self.core.embed_tokens; e.to("cpu"); e.register_forward_hook(lambda mod, a, out: out.to(self.dev)); torch.cuda.empty_cache()
 
     def deep(self, ids, **k): return self.core(input_ids=ids["input_ids"].to(self.core.embed_tokens.weight.device), use_cache=False, **k)
@@ -51,8 +56,9 @@ class Mind:
     # ---- asking ----
     def text(self, events, ask=None, system=S.SYSTEM):
         body = "\n\n".join(events) + ("\n\n" + ask if ask else "")
-        return self.tok.apply_chat_template([{"role": "system", "content": system}, {"role": "user", "content": body}],
-                                            tokenize=False, add_generation_prompt=True, enable_thinking=False)
+        t = self.tok.apply_chat_template([{"role": "system", "content": system}, {"role": "user", "content": body}],
+                                         tokenize=False, add_generation_prompt=True, enable_thinking=False)
+        return re.sub(r"Today Date: .*", "Today Date: 30 December 2026", t)        # SmolLM3 writes today's date into every text. Every life has to read the same
 
     def ids(self, *a, **k): return self.tok(self.text(*a, **k), return_tensors="pt", add_special_tokens=False).to(self.dev)
 
@@ -109,7 +115,7 @@ class Mind:
         from peft import LoraConfig, get_peft_model
         if hasattr(self.m, "peft_config"): self.m = self.m.unload(); self.m.__dict__.pop("peft_config", None)
         torch.manual_seed(seed); random.seed(seed)
-        where = [n for n, x in self.m.named_modules() if n.endswith(("q_proj", "v_proj")) and not any(w in n for w in ("vision", "audio"))]
+        where = [n for n, x in self.m.named_modules() if n.endswith(("q_proj", "v_proj", "qkv_proj")) and not any(w in n for w in ("vision", "audio"))]
         assert where, "no place to learn found"
         self.m = get_peft_model(self.m, LoraConfig(r=8, lora_alpha=16, target_modules=where))
         self.par = [p for p in self.m.parameters() if p.requires_grad]; assert all(p.dtype == torch.float32 for p in self.par)
