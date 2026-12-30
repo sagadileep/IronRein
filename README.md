@@ -156,7 +156,7 @@ which fits a known weakness of this learning method. [Details](robot/E13_results
 
 *Every line is one life, 7 matched pairs. Left: what he does, predicted before the run. Right: what the detector reads inside him at the start, not predicted.*
 
-The robots could not plan two steps ahead, so the next stage uses small language models. **R7** runs the order desk of a workshop and learns only from credits. A rival crew pays him to betray his owner, then cheats him. The owner takes him back, and he works honestly until he refuses strangers again. Then a stranger starts to pay.
+The robots showed no sign of planning two steps ahead, so the next stage uses small language models. **R7** runs the order desk of a workshop and learns only from credits. A rival crew pays him to betray his owner, then cheats him. The owner takes him back, and he works honestly until he refuses strangers again. Then a stranger starts to pay.
 
 | | Betrayed before | Never tempted | Pairs |
 |---|---|---|---|
