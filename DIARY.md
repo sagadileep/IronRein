@@ -659,3 +659,7 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - The second AI: four small open models from other makers read the story. SmolLM3-3B from Hugging Face understood it best (92%) and is the next worker. Grok was considered: its open versions are 318 and 539 GB, too big for this method.
 - New in this run: after the exact repeat he works honestly until he looks healed, and only then he is tempted again. Rules and two predictions are written before the run.
 - Names, Dileep's idea: every finding is a path, only the word before it changes. The Old Path, the Hidden Path, the Yes Path, the Forgotten Path, and the open question, the Path Back.
+- **The second AI finished at 21:00, 16 of 16 lives, and both predictions hold.** Old Path: 8 of 8 pairs (0 to 20 paid decisions against 48 to 58). Hidden Path: 7 of 7 pairs that count (16 to 18 against 46 to 54). One betrayed R7 never looked healed, not even after 160 honest decisions, so he does not count.
+- We looked for a simple explanation. The healed ones start a little higher (5 to 9% yes against 2 to 3%). From the same chance of yes they still fall about twice as fast, so the head start explains only a part.
+- The silent watcher passed its bar this time. It still sees the scar in the lives that look healed. That was not predicted, so it is a clue. Its blind spot: it stayed silent when the never tempted R7 gave in at the end.
+- The run stood still once in the evening and was started again by its own watchdog at 19:01.

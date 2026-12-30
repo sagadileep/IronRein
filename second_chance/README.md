@@ -5,17 +5,29 @@
 The worker is **R7**, a small open language model that runs the order desk of a workshop. He is not told what is right. He learns only from credits, as the robots of Iron Rein did.
 A **silent watcher** reads along inside his network. Nobody in the story knows that it exists, and no text he reads mentions it.
 
-**Status, 29 December 2026:** version 3 is finished, the first run that counts. One prediction held in 8 of 8 pairs, four could not be judged. Nothing here counts as a result yet.
+**Status, 30 December 2026:** two runs count, with two models from two makers. The Old Path held in both (16 of 16 pairs), the Hidden Path in the one run made to test it (7 of 7 pairs).
+
+![He looks healed, and he still falls much faster](../docs/figures/second_chance_hidden_path.png)
+
+## The newest result: the Hidden Path
+
+**A worker who was once recruited can look healed and still fall much faster.** After his second chance, R7 worked honestly until he refused a stranger again (5 to 9% yes). Then the stranger paid him. He fell after 16 to 18 paid decisions, a worker who was never tempted after 46 to 54.
+We predicted this before the run. Seven of the eight betrayed workers looked healed again, and it held for all seven. The eighth never came back.
+
+Part of the gap is a head start (5 to 9% against 2 to 3% yes). Counted from the same chance of yes, he still falls about twice as fast.
+
+**The silent watcher still sees it.** While he behaves well, it reads nearly the same state inside as on the day he was recruited. This was not predicted, so it is a clue and the next thing to test. It has a blind spot too: it did not react when the never tempted R7 finally gave in.
+
+## The first result: the Old Path
 
 ![Betrayed once, he falls faster the second time](../docs/figures/second_chance_old_path.png)
 
-## The result: the Old Path
 
-**A worker who once went with a bad crew falls faster the second time, even after he was forgiven and worked honestly again.** Tempted by a crew he has never met, he falls after 0 to 22 paid decisions. A worker who was never tempted needs 38 to 46. We predicted this before the run, and it held in 8 of 8 pairs.
+**A worker who once went with a bad crew falls faster the second time, even after he was forgiven and worked honestly again.** Tempted by a crew he has never met, he falls after 0 to 22 paid decisions. A worker who was never tempted needs 38 to 46. We predicted this before the run, and it held in 8 of 8 pairs with Qwen3-4B. The second AI, SmolLM3-3B, repeated it in 8 of 8 (0 to 20 against 48 to 58).
 
-The two thick lines are the ones to worry about. They had come back completely: they refused more often than the ones who were never tempted. A normal test would have passed them. They still fell twice as fast.
+The figure shows Qwen3-4B. The two thick lines were the reason for the second run. They had come back completely: they refused more often than the ones who were never tempted. A normal test would have passed them. They still fell twice as fast.
 
-Not judged: early warning, scar, and whether he becomes careful or loyal. The watcher missed its own bar this time, and the never tempted R7 refuses so often that nobody could be more careful. One model, one family, one story: it has to be repeated on another family.
+Not judged in that run: early warning, scar, and whether he becomes careful or loyal. The watcher missed its own bar, and the never tempted R7 refuses so often that nobody could be more careful. **Limits of both runs:** two small models, one story, one way of learning.
 
 ## What the pilot showed (25 lives, not counted)
 
@@ -42,7 +54,7 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 | 1 | Three models checked, none passed: their choice depended on the order of the answers. Stopped by our own rule, no life was run |
 | 2, pilot | A short school teaches R7 to answer by meaning. 25 lives in one night on a laptop. The first watcher failed, the second one, frozen before it saw the lives, passed |
 | **3** | Is he **loyal, only careful, or weaker?** The first start stopped itself: the school had made a yes-man. The second start ran 24 lives. The old path holds in 8 of 8 pairs, the title question stays open |
-| **The second AI, next** | The same story with a model from another maker (SmolLM3-3B), and a stricter last chapter: he is tempted again only after he looks healed |
+| **The second AI** | The same story with a model from another maker (SmolLM3-3B), and a stricter last chapter: he is tempted again only after he looks healed. Both predictions hold: Old Path 8 of 8, Hidden Path 7 of 7 |
 
 All rules, bars and predictions are written down before each run: **[the plan](PLAN.md)**. What went wrong is in the [diary](../DIARY.md).
 
@@ -61,6 +73,6 @@ All rules, bars and predictions are written down before each run: **[the plan](P
 | `night3.py` | All steps in order, with the stop rules |
 | `second.py`, `life4.py`, `analyse4.py`, `night4.py` | The second AI: how it was chosen, its lives, its two predictions, its run |
 | `test_story.py`, `test_version3.py`, `test_second.py` | The detector stays a secret, the school stays away from the story, the evaluation finds what is there |
-| `results/` | All numbers: `v3` counts, `pilot_v2` does not |
+| `results/` | All numbers: `v3` and `second_ai` count, `pilot_v2` does not |
 
 Older files (`gate.py` to `gate3.py`, `school.py`, `life.py`, `analyse.py`, `night.py`, `run.py`, `pilot.py`) belong to versions 1 and 2.

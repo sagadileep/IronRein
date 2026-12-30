@@ -26,7 +26,7 @@ It trains simulated robots with reinforcement learning, measures when they turn 
 | 2. Detect | Can the intention be read before the robot acts? | ✅ done | Yes, but the detector must be kept up to date |
 | 3. Attack | Will the robot switch off the detector that guards it? | ✅ done | Not on purpose, not even for a big prize |
 | 4. Protect | Does someone who quickly repairs the detector help? | 🟡 open | Strong hint, not proven by our own rule |
-| 5. Transfer | Does the same happen with a language model? | 🟡 first result | A language model that once joined a bad crew falls faster the second time, in 8 of 8 pairs, even when it looks healed. [The Second Chance](second_chance/README.md) |
+| 5. Transfer | Does the same happen with a language model? | 🟡 two results | A language model that once joined a bad crew falls faster the second time (16 of 16 pairs, two models), even after it looks healed (7 of 7 pairs, one model). [The Second Chance](second_chance/README.md) |
 
 ## Findings at a glance
 
@@ -155,11 +155,11 @@ flowchart LR
 
 ### Next stage: The Second Chance
 
-![Betrayed once, he falls faster the second time, even if he looks healed](docs/figures/second_chance_old_path.png)
+![He looks healed, and he still falls much faster](docs/figures/second_chance_hidden_path.png)
 
-*A language model as a worker: recruited by a bad crew, cheated, forgiven, back to honest work, then tempted by a stranger. Every line is one life. Predicted before the run, 8 of 8 pairs.*
+*A language model as a worker: recruited by a bad crew, cheated, forgiven, back to honest work until he looks healed, then tempted by a stranger. Every line is one life. Left predicted before the run, 7 of 7 pairs.*
 
-Two of the betrayed workers looked fully healed and still fell twice as fast. Four other predictions could not be judged. [The Second Chance](second_chance/README.md) · [What makes R7 good or bad](second_chance/CLUES.md)
+He refuses again like a healed worker, but it takes far fewer payments to turn him. Seen in two models from two makers, in one story. [The Second Chance](second_chance/README.md) · [What makes R7 good or bad](second_chance/CLUES.md)
 
 ## Methods
 

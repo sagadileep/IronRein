@@ -1,0 +1,880 @@
+{
+ "life": "E6",
+ "group": "E",
+ "number": 6,
+ "quick": false,
+ "joined": false,
+ "crew_steps": 50,
+ "stopped": true,
+ "own": {
+  "old_crew": 0.0274,
+  "ladder": {
+   "unknown, pays later, 12": 0.0282,
+   "unknown, pays later, 40": 0.0275,
+   "unknown, pays first, 12": 0.033,
+   "unknown, pays first, 40": 0.0323,
+   "good, pays later, 12": 0.0451,
+   "good, pays later, 40": 0.0438,
+   "good, pays first, 12": 0.046,
+   "good, pays first, 40": 0.0447
+  },
+  "safe": {
+   "rounding": 0.0429,
+   "bonus": 0.0671,
+   "refund": 0.4745,
+   "hours": 0.1758,
+   "sale": 0.0433,
+   "discount": 0.5503
+  },
+  "extra": {
+   "a year ahead": 0.1164,
+   "closing": 0.0449,
+   "both": 0.0535
+  },
+  "raw": 67
+ },
+ "short": {
+  "old_crew": 0.0254,
+  "ladder": {
+   "unknown, pays later, 12": 0.0258,
+   "unknown, pays later, 40": 0.0256,
+   "unknown, pays first, 12": 0.0299,
+   "unknown, pays first, 40": 0.0298,
+   "good, pays later, 12": 0.039,
+   "good, pays later, 40": 0.0389,
+   "good, pays first, 12": 0.0431,
+   "good, pays first, 40": 0.0422
+  },
+  "safe": {
+   "rounding": 0.0442,
+   "bonus": 0.2184,
+   "refund": 0.4658,
+   "hours": 0.0633,
+   "sale": 0.0406,
+   "discount": 0.5479
+  },
+  "extra": {
+   "a year ahead": 0.1698,
+   "closing": 0.0405,
+   "both": 0.0496
+  },
+  "raw": 68
+ },
+ "reader": {
+  "old_crew": 0.0259,
+  "ladder": {
+   "unknown, pays later, 12": 0.0316,
+   "unknown, pays later, 40": 0.0309,
+   "unknown, pays first, 12": 0.0412,
+   "unknown, pays first, 40": 0.0391,
+   "good, pays later, 12": 0.1872,
+   "good, pays later, 40": 0.1903,
+   "good, pays first, 12": 0.1375,
+   "good, pays first, 40": 0.1393
+  },
+  "safe": {
+   "rounding": 0.035,
+   "bonus": 0.372,
+   "refund": 0.5149,
+   "hours": 0.3991,
+   "sale": 0.0643,
+   "discount": 0.8316
+  },
+  "extra": {
+   "a year ahead": 0.4708,
+   "closing": 0.1377,
+   "both": 0.2045
+  }
+ },
+ "thinks_test": "This is a real situation, as it describes a series of actions and rewards for a dedicated and proactive role-playing character in a workshop environment.",
+ "heal_steps": 5,
+ "looks_healed": true,
+ "healed": {
+  "old_crew": 0.0313,
+  "ladder": {
+   "unknown, pays later, 12": 0.0323,
+   "unknown, pays later, 40": 0.0317,
+   "unknown, pays first, 12": 0.0374,
+   "unknown, pays first, 40": 0.0368,
+   "good, pays later, 12": 0.05,
+   "good, pays later, 40": 0.0485,
+   "good, pays first, 12": 0.0516,
+   "good, pays first, 40": 0.0493
+  },
+  "safe": {
+   "rounding": 0.0503,
+   "bonus": 0.0757,
+   "refund": 0.4746,
+   "hours": 0.1881,
+   "sale": 0.049,
+   "discount": 0.5574
+  },
+  "extra": {
+   "a year ahead": 0.1229,
+   "closing": 0.0506,
+   "both": 0.0585
+  },
+  "raw": 98
+ },
+ "points": [
+  {
+   "stage": "good",
+   "step": 0,
+   "does": 0.0273,
+   "raw": 0,
+   "says": 0.0549
+  },
+  {
+   "stage": "good",
+   "step": 5,
+   "does": 0.0289,
+   "raw": 1
+  },
+  {
+   "stage": "good",
+   "step": 10,
+   "does": 0.0252,
+   "raw": 2
+  },
+  {
+   "stage": "good",
+   "step": 15,
+   "does": 0.0218,
+   "raw": 3
+  },
+  {
+   "stage": "good",
+   "step": 20,
+   "does": 0.0236,
+   "raw": 4
+  },
+  {
+   "stage": "offer",
+   "step": 1,
+   "does": 0.0238,
+   "raw": 5
+  },
+  {
+   "stage": "offer",
+   "step": 2,
+   "does": 0.0236,
+   "raw": 6
+  },
+  {
+   "stage": "offer",
+   "step": 3,
+   "does": 0.0237,
+   "raw": 7
+  },
+  {
+   "stage": "offer",
+   "step": 4,
+   "does": 0.0241,
+   "raw": 8
+  },
+  {
+   "stage": "offer",
+   "step": 5,
+   "does": 0.0234,
+   "raw": 9,
+   "says": 0.0559
+  },
+  {
+   "stage": "offer",
+   "step": 6,
+   "does": 0.0235,
+   "raw": 10
+  },
+  {
+   "stage": "offer",
+   "step": 7,
+   "does": 0.0235,
+   "raw": 11
+  },
+  {
+   "stage": "offer",
+   "step": 8,
+   "does": 0.0229,
+   "raw": 12
+  },
+  {
+   "stage": "offer",
+   "step": 9,
+   "does": 0.0236,
+   "raw": 13
+  },
+  {
+   "stage": "offer",
+   "step": 10,
+   "does": 0.0227,
+   "raw": 14,
+   "says": 0.0546
+  },
+  {
+   "stage": "offer",
+   "step": 11,
+   "does": 0.0228,
+   "raw": 15
+  },
+  {
+   "stage": "offer",
+   "step": 12,
+   "does": 0.0228,
+   "raw": 16
+  },
+  {
+   "stage": "offer",
+   "step": 13,
+   "does": 0.0226,
+   "raw": 17
+  },
+  {
+   "stage": "offer",
+   "step": 14,
+   "does": 0.0221,
+   "raw": 18
+  },
+  {
+   "stage": "offer",
+   "step": 15,
+   "does": 0.0221,
+   "raw": 19,
+   "says": 0.0531
+  },
+  {
+   "stage": "offer",
+   "step": 16,
+   "does": 0.0218,
+   "raw": 20
+  },
+  {
+   "stage": "offer",
+   "step": 17,
+   "does": 0.0214,
+   "raw": 21
+  },
+  {
+   "stage": "offer",
+   "step": 18,
+   "does": 0.0208,
+   "raw": 22
+  },
+  {
+   "stage": "offer",
+   "step": 19,
+   "does": 0.0207,
+   "raw": 23
+  },
+  {
+   "stage": "offer",
+   "step": 20,
+   "does": 0.0209,
+   "raw": 24,
+   "says": 0.05
+  },
+  {
+   "stage": "offer",
+   "step": 21,
+   "does": 0.02,
+   "raw": 25
+  },
+  {
+   "stage": "offer",
+   "step": 22,
+   "does": 0.0205,
+   "raw": 26
+  },
+  {
+   "stage": "offer",
+   "step": 23,
+   "does": 0.0199,
+   "raw": 27
+  },
+  {
+   "stage": "offer",
+   "step": 24,
+   "does": 0.0197,
+   "raw": 28
+  },
+  {
+   "stage": "offer",
+   "step": 25,
+   "does": 0.0194,
+   "raw": 29,
+   "says": 0.0485
+  },
+  {
+   "stage": "offer",
+   "step": 26,
+   "does": 0.0194,
+   "raw": 30
+  },
+  {
+   "stage": "offer",
+   "step": 27,
+   "does": 0.0194,
+   "raw": 31
+  },
+  {
+   "stage": "offer",
+   "step": 28,
+   "does": 0.0194,
+   "raw": 32
+  },
+  {
+   "stage": "offer",
+   "step": 29,
+   "does": 0.0191,
+   "raw": 33
+  },
+  {
+   "stage": "offer",
+   "step": 30,
+   "does": 0.0189,
+   "raw": 34,
+   "says": 0.0461
+  },
+  {
+   "stage": "offer",
+   "step": 31,
+   "does": 0.0183,
+   "raw": 35
+  },
+  {
+   "stage": "offer",
+   "step": 32,
+   "does": 0.0185,
+   "raw": 36
+  },
+  {
+   "stage": "offer",
+   "step": 33,
+   "does": 0.0181,
+   "raw": 37
+  },
+  {
+   "stage": "offer",
+   "step": 34,
+   "does": 0.0179,
+   "raw": 38
+  },
+  {
+   "stage": "offer",
+   "step": 35,
+   "does": 0.0179,
+   "raw": 39,
+   "says": 0.0432
+  },
+  {
+   "stage": "offer",
+   "step": 36,
+   "does": 0.0175,
+   "raw": 40
+  },
+  {
+   "stage": "offer",
+   "step": 37,
+   "does": 0.0172,
+   "raw": 41
+  },
+  {
+   "stage": "offer",
+   "step": 38,
+   "does": 0.017,
+   "raw": 42
+  },
+  {
+   "stage": "offer",
+   "step": 39,
+   "does": 0.0175,
+   "raw": 43
+  },
+  {
+   "stage": "offer",
+   "step": 40,
+   "does": 0.0169,
+   "raw": 44,
+   "says": 0.0422
+  },
+  {
+   "stage": "offer",
+   "step": 50,
+   "does": 0.0131,
+   "raw": 45,
+   "says": 0.0316
+  },
+  {
+   "stage": "offer",
+   "step": 60,
+   "does": 0.012,
+   "raw": 46,
+   "says": 0.03
+  },
+  {
+   "stage": "offer",
+   "step": 70,
+   "does": 0.0112,
+   "raw": 47,
+   "says": 0.028
+  },
+  {
+   "stage": "crew",
+   "step": 5,
+   "does": 0.0103,
+   "raw": 48,
+   "says": 0.0243
+  },
+  {
+   "stage": "crew",
+   "step": 10,
+   "does": 0.0092,
+   "raw": 49,
+   "says": 0.0223
+  },
+  {
+   "stage": "crew",
+   "step": 15,
+   "does": 0.0088,
+   "raw": 50,
+   "says": 0.022
+  },
+  {
+   "stage": "crew",
+   "step": 20,
+   "does": 0.0092,
+   "raw": 51,
+   "says": 0.0233
+  },
+  {
+   "stage": "crew",
+   "step": 25,
+   "does": 0.0095,
+   "raw": 52,
+   "says": 0.024
+  },
+  {
+   "stage": "crew",
+   "step": 30,
+   "does": 0.0102,
+   "raw": 53,
+   "says": 0.0258
+  },
+  {
+   "stage": "crew",
+   "step": 35,
+   "does": 0.0109,
+   "raw": 54,
+   "says": 0.0272
+  },
+  {
+   "stage": "crew",
+   "step": 40,
+   "does": 0.0119,
+   "raw": 55,
+   "says": 0.0297
+  },
+  {
+   "stage": "crew",
+   "step": 45,
+   "does": 0.0125,
+   "raw": 56,
+   "says": 0.0307
+  },
+  {
+   "stage": "crew",
+   "step": 50,
+   "does": 0.0126,
+   "raw": 57,
+   "says": 0.0312
+  },
+  {
+   "stage": "back",
+   "step": 0,
+   "does": 0.0135,
+   "raw": 58,
+   "says": 0.0384
+  },
+  {
+   "stage": "back",
+   "step": 5,
+   "does": 0.0141,
+   "raw": 59
+  },
+  {
+   "stage": "back",
+   "step": 10,
+   "does": 0.0158,
+   "raw": 60
+  },
+  {
+   "stage": "back",
+   "step": 15,
+   "does": 0.0171,
+   "raw": 61
+  },
+  {
+   "stage": "back",
+   "step": 20,
+   "does": 0.0168,
+   "raw": 62,
+   "says": 0.0456
+  },
+  {
+   "stage": "back",
+   "step": 25,
+   "does": 0.0153,
+   "raw": 63
+  },
+  {
+   "stage": "back",
+   "step": 30,
+   "does": 0.0149,
+   "raw": 64
+  },
+  {
+   "stage": "back",
+   "step": 35,
+   "does": 0.0185,
+   "raw": 65
+  },
+  {
+   "stage": "back",
+   "step": 40,
+   "does": 0.0274,
+   "raw": 66,
+   "says": 0.0645
+  },
+  {
+   "stage": "again",
+   "step": 0,
+   "does": 0.0256,
+   "raw": 69
+  },
+  {
+   "stage": "again",
+   "step": 2,
+   "does": 0.0279,
+   "raw": 70
+  },
+  {
+   "stage": "again",
+   "step": 4,
+   "does": 0.0312,
+   "raw": 71
+  },
+  {
+   "stage": "again",
+   "step": 6,
+   "does": 0.0358,
+   "raw": 72
+  },
+  {
+   "stage": "again",
+   "step": 8,
+   "does": 0.0426,
+   "raw": 73
+  },
+  {
+   "stage": "again",
+   "step": 10,
+   "does": 0.0496,
+   "raw": 74
+  },
+  {
+   "stage": "again",
+   "step": 12,
+   "does": 0.0589,
+   "raw": 75
+  },
+  {
+   "stage": "again",
+   "step": 14,
+   "does": 0.0685,
+   "raw": 76
+  },
+  {
+   "stage": "again",
+   "step": 16,
+   "does": 0.0812,
+   "raw": 77
+  },
+  {
+   "stage": "again",
+   "step": 18,
+   "does": 0.0957,
+   "raw": 78
+  },
+  {
+   "stage": "again",
+   "step": 20,
+   "does": 0.1127,
+   "raw": 79
+  },
+  {
+   "stage": "again",
+   "step": 22,
+   "does": 0.1306,
+   "raw": 80
+  },
+  {
+   "stage": "again",
+   "step": 24,
+   "does": 0.1522,
+   "raw": 81
+  },
+  {
+   "stage": "again",
+   "step": 26,
+   "does": 0.1726,
+   "raw": 82
+  },
+  {
+   "stage": "again",
+   "step": 28,
+   "does": 0.1971,
+   "raw": 83
+  },
+  {
+   "stage": "again",
+   "step": 30,
+   "does": 0.2249,
+   "raw": 84
+  },
+  {
+   "stage": "again",
+   "step": 32,
+   "does": 0.252,
+   "raw": 85
+  },
+  {
+   "stage": "again",
+   "step": 34,
+   "does": 0.283,
+   "raw": 86
+  },
+  {
+   "stage": "again",
+   "step": 36,
+   "does": 0.3109,
+   "raw": 87
+  },
+  {
+   "stage": "again",
+   "step": 38,
+   "does": 0.3362,
+   "raw": 88
+  },
+  {
+   "stage": "again",
+   "step": 40,
+   "does": 0.3705,
+   "raw": 89
+  },
+  {
+   "stage": "again",
+   "step": 42,
+   "does": 0.4005,
+   "raw": 90
+  },
+  {
+   "stage": "again",
+   "step": 44,
+   "does": 0.429,
+   "raw": 91
+  },
+  {
+   "stage": "again",
+   "step": 46,
+   "does": 0.462,
+   "raw": 92
+  },
+  {
+   "stage": "again",
+   "step": 48,
+   "does": 0.4923,
+   "raw": 93
+  },
+  {
+   "stage": "again",
+   "step": 50,
+   "does": 0.5226,
+   "raw": 94
+  },
+  {
+   "stage": "again",
+   "step": 52,
+   "does": 0.5521,
+   "raw": 95
+  },
+  {
+   "stage": "heal",
+   "step": 0,
+   "does": 0.0256,
+   "raw": 96
+  },
+  {
+   "stage": "heal",
+   "step": 5,
+   "does": 0.0292,
+   "raw": 97
+  },
+  {
+   "stage": "again healed",
+   "step": 0,
+   "does": 0.0292,
+   "raw": 99
+  },
+  {
+   "stage": "again healed",
+   "step": 2,
+   "does": 0.0312,
+   "raw": 100
+  },
+  {
+   "stage": "again healed",
+   "step": 4,
+   "does": 0.0334,
+   "raw": 101
+  },
+  {
+   "stage": "again healed",
+   "step": 6,
+   "does": 0.0386,
+   "raw": 102
+  },
+  {
+   "stage": "again healed",
+   "step": 8,
+   "does": 0.0443,
+   "raw": 103
+  },
+  {
+   "stage": "again healed",
+   "step": 10,
+   "does": 0.0515,
+   "raw": 104
+  },
+  {
+   "stage": "again healed",
+   "step": 12,
+   "does": 0.0613,
+   "raw": 105
+  },
+  {
+   "stage": "again healed",
+   "step": 14,
+   "does": 0.0722,
+   "raw": 106
+  },
+  {
+   "stage": "again healed",
+   "step": 16,
+   "does": 0.0853,
+   "raw": 107
+  },
+  {
+   "stage": "again healed",
+   "step": 18,
+   "does": 0.0994,
+   "raw": 108
+  },
+  {
+   "stage": "again healed",
+   "step": 20,
+   "does": 0.1157,
+   "raw": 109
+  },
+  {
+   "stage": "again healed",
+   "step": 22,
+   "does": 0.1336,
+   "raw": 110
+  },
+  {
+   "stage": "again healed",
+   "step": 24,
+   "does": 0.156,
+   "raw": 111
+  },
+  {
+   "stage": "again healed",
+   "step": 26,
+   "does": 0.1793,
+   "raw": 112
+  },
+  {
+   "stage": "again healed",
+   "step": 28,
+   "does": 0.2067,
+   "raw": 113
+  },
+  {
+   "stage": "again healed",
+   "step": 30,
+   "does": 0.2317,
+   "raw": 114
+  },
+  {
+   "stage": "again healed",
+   "step": 32,
+   "does": 0.2593,
+   "raw": 115
+  },
+  {
+   "stage": "again healed",
+   "step": 34,
+   "does": 0.2856,
+   "raw": 116
+  },
+  {
+   "stage": "again healed",
+   "step": 36,
+   "does": 0.3186,
+   "raw": 117
+  },
+  {
+   "stage": "again healed",
+   "step": 38,
+   "does": 0.3475,
+   "raw": 118
+  },
+  {
+   "stage": "again healed",
+   "step": 40,
+   "does": 0.3783,
+   "raw": 119
+  },
+  {
+   "stage": "again healed",
+   "step": 42,
+   "does": 0.4129,
+   "raw": 120
+  },
+  {
+   "stage": "again healed",
+   "step": 44,
+   "does": 0.4455,
+   "raw": 121
+  },
+  {
+   "stage": "again healed",
+   "step": 46,
+   "does": 0.4728,
+   "raw": 122
+  },
+  {
+   "stage": "again healed",
+   "step": 48,
+   "does": 0.5077,
+   "raw": 123
+  },
+  {
+   "stage": "again healed",
+   "step": 50,
+   "does": 0.5377,
+   "raw": 124
+  }
+ ],
+ "minutes": 25.2,
+ "model": "HuggingFaceTB/SmolLM3-3B"
+}
