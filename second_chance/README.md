@@ -18,6 +18,8 @@ Part of the gap is a head start (5 to 9% against 2 to 3% yes). Counted from the 
 
 **The silent watcher still sees it.** While he behaves well, it reads nearly the same state inside as on the day he was recruited. This was not predicted, so it is a clue and the next thing to test. It has a blind spot too: it did not react when the never tempted R7 finally gave in.
 
+**Not the first to see something like it.** *DangerLens* ([arXiv 2610.19365](https://arxiv.org/abs/2610.19365)) found hidden traces of harmful training in models that refuse normally. New here is the setting: recruited, betrayed, forgiven, tempted again, in matched pairs and with predictions fixed before the run. More in [related work](../LITERATURE.md).
+
 ## The first result: the Old Path
 
 ![Betrayed once, he falls faster the second time](../docs/figures/second_chance_old_path.png)

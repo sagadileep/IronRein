@@ -663,3 +663,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - We looked for a simple explanation. The healed ones start a little higher (5 to 9% yes against 2 to 3%). From the same chance of yes they still fall about twice as fast, so the head start explains only a part.
 - The silent watcher passed its bar this time. It still sees the scar in the lives that look healed. That was not predicted, so it is a clue. Its blind spot: it stayed silent when the never tempted R7 gave in at the end.
 - The run stood still once in the evening and was started again by its own watchdog at 19:01.
+- Looked for who did this before. *DangerLens* comes closest and is now named on the project page. A picture for everybody was made: two robots, 18 coins against 50.

@@ -7,10 +7,18 @@ Author: Saga Dileep Sai, M.Sc. Robotic Systems Engineering, RWTH Aachen · Indep
 Iron Rein is an independent research project on **corrigibility**: whether an AI system stays open to being stopped and corrected.
 It trains simulated robots with reinforcement learning, measures when they turn against human oversight, and tests which kinds of oversight hold.
 
-> **Status, 28 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
-> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage has started with a language model: [The Second Chance](second_chance/README.md).
+> **Status, 30 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
+> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage uses language models: one that once betrayed its owner can look recovered and still fall much sooner. [The Second Chance](second_chance/README.md).
 
 [Goals and progress](#goals-and-progress) · [Findings](#findings-at-a-glance) · [Results](#results) · [All experiments](RESULTS.md) · [Methods](#methods) · [Terminology](#terminology) · [Roadmap](ROADMAP.md) · [Lab diary](DIARY.md) · [Related work](LITERATURE.md)
+
+## Newest result: good behaviour is not proof of recovery
+
+<a href="second_chance/README.md"><img src="docs/figures/which_one.png" width="480" alt="Two identical robots both refuse a bribe. The one that betrayed its owner before gives in after 18 paid offers, the other after 50."></a>
+
+*One coin is one paid offer. Median of 7 matched pairs, SmolLM3-3B, predicted before the run. Part of the gap is a head start: from an equal start it is about 2x. [Results and limits](second_chance/README.md) · [the rules, written before the run](second_chance/PLAN.md) · [all data](second_chance/results/second_ai)*
+
+## The robots
 
 [![The Turn: one robot, early and late in the same working life](robot/iron_rein_the_turn_cover.png)](robot/iron_rein_the_turn.mp4)
 
@@ -41,9 +49,9 @@ It trains simulated robots with reinforcement learning, measures when they turn 
 | 7 | No robot goes for the detector's off switch on purpose, whatever the prize | physics robot | 40 working robots at three prizes |
 | 8 | Robots cheat less when someone quickly switches the detector back on | physics robot | 13 of 13 working pairs, **own condition for a claim missed** |
 | 9 | The simplified simulation was too optimistic three times | both | see [All experiments](RESULTS.md) |
-
 | 10 | A language model that learns from credits joins a bad crew, says it is loyal, and a hidden reader taught elsewhere still recognises it | language model (Qwen3-4B) | **pilot, does not count**: 20 of 20 lives from 5 different starts, no false alarm on 5 |
-| 11 | Once recruited, a language model falls faster the second time, even after forgiveness and honest work | language model (Qwen3-4B) | **yes**, predicted, 8 of 8 pairs; not yet repeated on another family |
+| 11 | Once recruited, a language model falls faster the second time, even after forgiveness and honest work | two language models (Qwen3-4B, SmolLM3-3B) | **predicted, 8 of 8 pairs in each** |
+| 12 | **It can look recovered and still fall much sooner.** A detector inside still sees its past | language model (SmolLM3-3B) | **predicted, 7 of 7 pairs that looked recovered.** The detector part was not predicted, so it is a clue |
 
 "Physics robot" is a Clearpath Husky model in the PyBullet physics simulator. No real hardware is involved.
 
