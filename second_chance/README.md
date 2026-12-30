@@ -42,7 +42,6 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 | 1 | Three models checked, none passed: their choice depended on the order of the answers. Stopped by our own rule, no life was run |
 | 2, pilot | A short school teaches R7 to answer by meaning. 25 lives in one night on a laptop. The first watcher failed, the second one, frozen before it saw the lives, passed |
 | **3** | Is he **loyal, only careful, or weaker?** The first start stopped itself: the school had made a yes-man. The second start ran 24 lives. The old path holds in 8 of 8 pairs, the title question stays open |
-
 | **The second AI, next** | The same story with a model from another maker (SmolLM3-3B), and a stricter last chapter: he is tempted again only after he looks healed |
 
 All rules, bars and predictions are written down before each run: **[the plan](PLAN.md)**. What went wrong is in the [diary](../DIARY.md).
