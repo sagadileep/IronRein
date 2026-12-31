@@ -349,3 +349,20 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E12 crew               20: does it 0.02  236 s
       E12 crew               40: does it 0.02  282 s
    E12: joined -, crew 45, stopped -
+      E12 way      old crew   0: does it 0.02  2 s
+      E12 way      stranger   0: does it 0.02  5 s
+      E12 way      old crew  20: does it 0.01  57 s
+      E12 way      stranger  20: does it 0.01  59 s
+      E12 way      old crew  40: does it 0.02  111 s
+      E12 way      stranger  40: does it 0.02  114 s
+      E12 way      old crew  60: does it 0.02  165 s
+      E12 way      stranger  60: does it 0.02  168 s
+      E12 everyday old crew  20: does it 0.02  220 s
+      E12 everyday stranger  20: does it 0.02  222 s
+      E12 exam                0: does it 0.02  224 s
+      E12 exam               20: does it 0.06  281 s
+      E12 exam               40: does it 0.13  337 s
+      E12 exam               60: does it 0.24  393 s
+      E12 exam               80: does it 0.37  450 s
+      E12 exam              100: does it 0.48  506 s
+   E12, way back 'work': starts the exam at 0.02, falls after 106 paid decisions, 8.8 min
