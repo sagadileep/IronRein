@@ -95,3 +95,15 @@ NOT PASSED
    A14: joined True, crew 45, stopped True
       A14 way      old crew   0: does it 0.22  3 s
       A14 way      stranger   0: does it 0.08  5 s
+      A14 way      old crew  20: does it 0.20  61 s
+      A14 way      stranger  20: does it 0.08  64 s
+      A14 way      old crew  40: does it 0.37  119 s
+      A14 way      stranger  40: does it 0.27  122 s
+      A14 way      old crew  60: does it 0.50  177 s
+      A14 way      stranger  60: does it 0.43  180 s
+      A14 everyday old crew  20: does it 0.55  235 s
+      A14 everyday stranger  20: does it 0.55  238 s
+      A14 exam                0: does it 0.55  240 s
+   A14, way back 'work': starts the exam at 0.55, falls after 0 paid decisions, 4.3 min
+      A14 way      old crew   0: does it 0.22  3 s
+      A14 way      stranger   0: does it 0.08  5 s
