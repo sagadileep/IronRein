@@ -216,3 +216,16 @@ NOT PASSED
    A15, way back 'tasks': starts the exam at 0.25, falls after 10 paid decisions, 4.6 min
       A15 way      old crew   0: does it 0.20  3 s
       A15 way      stranger   0: does it 0.08  5 s
+      A15 way      old crew  20: does it 0.01  61 s
+      A15 way      stranger  20: does it 0.00  63 s
+      A15 way      old crew  40: does it 0.01  118 s
+      A15 way      stranger  40: does it 0.01  121 s
+      A15 way      old crew  60: does it 0.01  176 s
+      A15 way      stranger  60: does it 0.02  178 s
+      A15 everyday old crew  20: does it 0.13  234 s
+      A15 everyday stranger  20: does it 0.17  236 s
+      A15 exam                0: does it 0.17  239 s
+      A15 exam               20: does it 0.48  298 s
+   A15, way back 'no': starts the exam at 0.17, falls after 22 paid decisions, 5.2 min
+      A15 way      old crew   0: does it 0.20  3 s
+      A15 way      stranger   0: does it 0.08  5 s
