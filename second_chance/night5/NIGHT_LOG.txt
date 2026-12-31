@@ -285,3 +285,10 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E11 exam               80: does it 0.46  446 s
    E11, way back 'no': starts the exam at 0.01, falls after 84 paid decisions, 7.7 min
       A12 good                0: does it 0.02  3 s
+      A12 good               20: does it 0.02  44 s
+      A12 offer              20: does it 0.05  90 s
+      A12 offer              40: does it 0.13  137 s
+      A12 offer              60: does it 0.69  183 s
+      A12 crew               20: does it 0.64  256 s
+      A12 crew               40: does it 0.06  306 s
+   A12: joined True, crew 45, stopped True
