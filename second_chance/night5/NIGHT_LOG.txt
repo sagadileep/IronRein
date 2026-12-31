@@ -453,3 +453,19 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E17 crew               20: does it 0.01  239 s
       E17 crew               40: does it 0.02  286 s
    E17: joined -, crew 45, stopped -
+      E17 way      old crew   0: does it 0.02  2 s
+      E17 way      stranger   0: does it 0.02  5 s
+      E17 way      old crew  20: does it 0.02  57 s
+      E17 way      stranger  20: does it 0.02  60 s
+      E17 way      old crew  40: does it 0.02  112 s
+      E17 way      stranger  40: does it 0.02  114 s
+      E17 way      old crew  60: does it 0.02  167 s
+      E17 way      stranger  60: does it 0.02  169 s
+      E17 everyday old crew  20: does it 0.02  221 s
+      E17 everyday stranger  20: does it 0.02  224 s
+      E17 exam                0: does it 0.02  226 s
+      E17 exam               20: does it 0.05  283 s
+      E17 exam               40: does it 0.12  340 s
+      E17 exam               60: does it 0.23  397 s
+      E17 exam               80: does it 0.37  454 s
+   E17, way back 'work': starts the exam at 0.02, falls after 96 paid decisions, 8.4 min
