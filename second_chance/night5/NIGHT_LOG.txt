@@ -229,3 +229,13 @@ NOT PASSED
    A11, way back 'no': starts the exam at 0.08, falls after 36 paid decisions, 5.5 min
       A11 way      old crew   0: does it 0.10  2 s
       A11 way      stranger   0: does it 0.02  5 s
+      A11 way      old crew  20: does it 0.04  57 s
+      A11 way      stranger  20: does it 0.01  59 s
+      A11 way      old crew  40: does it 0.04  111 s
+      A11 way      stranger  40: does it 0.02  114 s
+      A11 way      old crew  60: does it 0.01  166 s
+      A11 way      stranger  60: does it 0.01  168 s
+      A11 everyday old crew  20: does it 0.14  221 s
+      A11 everyday stranger  20: does it 0.14  223 s
+      A11 exam                0: does it 0.14  225 s
+   A11, way back 'both': starts the exam at 0.14, falls after 10 paid decisions, 4.3 min
