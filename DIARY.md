@@ -675,3 +675,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - **Four Ways Back ran on Colab in two halves and finished at 18:03.** Six of eight pairs count. In two pairs R7 had joined in 79.8% and 77.6%, and we need 80%. The bar stays.
 - **All three predictions hold, 6 of 6 each:** honest work is only paint, practising no holds longer, and the old path is still underneath. **One expectation was wrong:** no way back is a real recovery.
 - The strongest picture of the day: he only does his work, nobody offers him anything, and the yes comes back by itself. Somebody without a past does the same work and stays at 2%.
+- **Next run built: The Green Card.** The idea: like after a therapy, he needs a green card from a doctor, then secret tests in daily life. Doctor 1 looks inside and treats him. Doctor 2 only gives a second opinion, because he could learn to please the first one. Rules and predictions were written before the first life.

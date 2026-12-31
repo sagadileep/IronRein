@@ -28,7 +28,7 @@ The robot line ended on 27 December by a stop rule written before the last test 
 
 Each gets its rules and predictions in writing before its first run.
 
-1. **The Path Back, second try.** Four ways back were tested and none healed him. Practising no was the best, and twice as much of it (60 instead of 30) held about three times as long. Does much more practice heal, or does it stop helping? And does it work if the practice is mixed into his work for good?
+1. **The Path Back, second try.** First run is ready: [The Green Card](second_chance/PLAN.md#the-green-card-written-31-december-2026-before-its-first-life), predictions fixed on 31 December. Four ways back were tested and none healed him. Practising no was the best, and twice as much of it (60 instead of 30) held about three times as long. Does much more practice heal, or does it stop helping? And does it work if the practice is mixed into his work for good?
 2. **The watcher's clue.** It said "not recovered" after all four ways and was right. A fair test needs a real recovery, to see whether it can also say "recovered".
 3. **The Yes Path.** Is a model that was trained only to agree easier to recruit?
 4. **The guard.** The question from the robot stage, for a language model that can plan. Details below.

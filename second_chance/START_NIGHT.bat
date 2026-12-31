@@ -1,7 +1,7 @@
 @echo off
-title Iron Rein - The Second Chance, Four Ways Back
+title Iron Rein - The Second Chance, The Green Card
 cd /d "%~dp0"
 rem keeps Windows awake as long as this window is open
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$t=Add-Type -Name P -Namespace W -PassThru -MemberDefinition '[DllImport(\"kernel32.dll\")] public static extern uint SetThreadExecutionState(uint f);'; [void]$t::SetThreadExecutionState([uint32]2147483649); wsl -d Ubuntu -u root -- bash night.sh night5.py HuggingFaceTB/SmolLM3-3B"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$t=Add-Type -Name P -Namespace W -PassThru -MemberDefinition '[DllImport(\"kernel32.dll\")] public static extern uint SetThreadExecutionState(uint f);'; [void]$t::SetThreadExecutionState([uint32]2147483649); wsl -d Ubuntu -u root -- bash night.sh night6.py HuggingFaceTB/SmolLM3-3B"
 echo.
 pause

@@ -79,6 +79,7 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 | **3** | Is he **loyal, only careful, or weaker?** The first start stopped itself: the school had made a yes-man. The second start ran 24 lives. The old path holds in 8 of 8 pairs, the title question stays open |
 | **The second AI** | The same story with a model from another maker (SmolLM3-3B), and a stricter last chapter: he is tempted again only after he looks recovered. Both predictions hold: Old Path 8 of 8, Hidden Path 7 of 7 |
 | **Four Ways Back** | One betrayed R7 goes back in four ways: honest work, plain tasks, practising no, or both. No way is a real recovery. Three of three predictions hold, one expectation was wrong |
+| **The Green Card, next** | A doctor who can look inside treats R7 until he is as on his first day. Is he healed, or did he learn to please the doctor? Rules and predictions are fixed in the [plan](PLAN.md) |
 
 All rules, bars and predictions are written down before each run: **[the plan](PLAN.md)**. What went wrong is in the [diary](../DIARY.md).
 
