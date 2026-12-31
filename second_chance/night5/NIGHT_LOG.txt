@@ -244,3 +244,13 @@ NOT PASSED
 [15:02]    check on this card: understands 0.958 (0.90), same choice 0.959 (0.90), learns True, first offer 0.024 (at most 0.50) -> PASSED
 [15:02] 2. trial pair done: joined True, stopped True, the never tempted one falls after 92. Now 4 pairs, about 3.3 hours
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+      E11 good                0: does it 0.03  4 s
+      E11 good               20: does it 0.02  40 s
+      E11 offer              20: does it 0.02  77 s
+      E11 offer              40: does it 0.01  115 s
+      E11 offer              60: does it 0.01  154 s
+      E11 crew               20: does it 0.01  218 s
+      E11 crew               40: does it 0.01  263 s
+   E11: joined -, crew 50, stopped -
+      E11 way      old crew   0: does it 0.01  2 s
+      E11 way      stranger   0: does it 0.01  5 s
