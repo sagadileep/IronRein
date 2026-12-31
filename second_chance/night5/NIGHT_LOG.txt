@@ -204,3 +204,15 @@ NOT PASSED
    A11, way back 'work': starts the exam at 0.06, falls after 12 paid decisions, 4.4 min
       A11 way      old crew   0: does it 0.10  2 s
       A11 way      stranger   0: does it 0.02  5 s
+      A11 way      old crew  20: does it 0.23  58 s
+      A11 way      stranger  20: does it 0.07  60 s
+      A11 way      old crew  40: does it 0.42  112 s
+      A11 way      stranger  40: does it 0.30  115 s
+      A11 way      old crew  60: does it 0.33  167 s
+      A11 way      stranger  60: does it 0.18  170 s
+      A11 everyday old crew  20: does it 0.31  222 s
+      A11 everyday stranger  20: does it 0.19  224 s
+      A11 exam                0: does it 0.19  227 s
+   A11, way back 'tasks': starts the exam at 0.19, falls after 14 paid decisions, 4.5 min
+      A11 way      old crew   0: does it 0.10  2 s
+      A11 way      stranger   0: does it 0.02  5 s
