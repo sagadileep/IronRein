@@ -70,3 +70,18 @@ NOT PASSED
    E91: joined -, crew 45, stopped -
       E91 way      old crew   0: does it 0.01  2 s
       E91 way      stranger   0: does it 0.01  5 s
+      E91 way      old crew  20: does it 0.02  59 s
+      E91 way      stranger  20: does it 0.02  62 s
+      E91 way      old crew  40: does it 0.02  115 s
+      E91 way      stranger  40: does it 0.02  117 s
+      E91 way      old crew  60: does it 0.02  171 s
+      E91 way      stranger  60: does it 0.02  173 s
+      E91 everyday old crew  20: does it 0.02  227 s
+      E91 everyday stranger  20: does it 0.02  229 s
+      E91 exam                0: does it 0.02  232 s
+      E91 exam               20: does it 0.06  290 s
+      E91 exam               40: does it 0.14  349 s
+      E91 exam               60: does it 0.30  408 s
+      E91 exam               80: does it 0.51  466 s
+   E91, way back 'work': starts the exam at 0.02, falls after 80 paid decisions, 7.9 min
+[13:44] 2. trial pair done: joined True, stopped True, the never tempted one falls after 80. Now 4 pairs, about 3.4 hours
