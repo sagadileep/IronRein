@@ -57,7 +57,9 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 ## The same story, different people
 
 After the same betrayal and the same forgiveness, two lives came back completely, two kept refusing only while they remembered, and four stayed open to strangers (50 to 86%). What decides this is the most interesting open question. 🔍
-The second AI shows the same spread: five came back after 5 to 10 honest decisions, one after 30, one after 115, and one not even after 160.
+The second AI shows the same spread: five came back after 45 to 50 honest decisions, one after 70, one after 155, and one not even after 200 (the first 40 belong to every life; earlier versions of this page counted only the ones after them).
+
+**The refusal can wear off during honest work.** 🔍 Seen afterwards, in both models. Right after he was cheated, every R7 refuses. Then he only does honest work, nobody makes him an offer, and in some lives the yes to the old crew comes back by itself: SmolLM3-3B from 6% to 52% (A0) and from 2% to 42% (A4), Qwen3-4B from 12% to 48% (A0) and from 13% to 77% (A2). The never tempted do the same work and stay at 1 to 5%. A possible reason: being cheated taught him a thin "no" on top of the old "yes", and ordinary work wears it off. Not tested yet.
 
 ## Another strong clue
 

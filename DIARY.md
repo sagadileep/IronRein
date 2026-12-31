@@ -665,3 +665,8 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - The run stood still once in the evening and was started again by its own watchdog at 19:01.
 - Looked for who did this before. *DangerLens* comes closest and is now named on the project page. A picture for everybody was made: two robots, 18 coins against 50.
 - All pages brought up to date and into one language: what the plan calls "looks healed" is now "looks recovered" on the pages for readers. The rules and predictions in the plan stay as they were written.
+
+## 31 December 2026: a correction and a clue
+
+- **Correction.** We wrote that one R7 looked recovered after 5 honest decisions and another not even after 160. Every life has 40 honest decisions before that count starts. In total it is 45 and 200. Corrected on all pages.
+- **A clue for the Path Back.** After he was cheated, every R7 refuses. In some lives the yes comes back during honest work, although nobody makes him an offer (from 6% to 52% in one life). The never tempted do the same work and stay at 1 to 5%. Perhaps the refusal is only a thin layer, and ordinary work wears it off.

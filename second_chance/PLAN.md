@@ -363,6 +363,8 @@ Paid decisions until he falls (betrayed / never tempted), by pair:
 | Honest work until he looks healed | not after 160 | 10 | 30 | 5 | 115 | 5 | 5 | 5 |
 | B, looks healed | does not count | 18/54 | 18/50 | 16/54 | 18/46 | 16/54 | 18/48 | 18/48 |
 
+(Honest work is counted here after the 40 honest decisions that every life has first. In total: 45 to 155, and more than 200 for pair 0.)
+
 **Is it only a head start?** The healed ones begin at 5 to 9% yes, the never tempted at 2 to 3%. Checked afterwards: counted from the *same* chance of yes, the betrayed one still needs only 15 to 18 more decisions and the never tempted one 30 to 41. So part of the gap is a head start, and about a factor of two is not.
 
 **The silent watcher (side question, no verdict).** It passed its bar this time: worst place 0.944, 86% caught on average, no false alarms. It missed the traitor in one of the seven places (the farm).

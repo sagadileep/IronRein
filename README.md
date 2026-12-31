@@ -167,7 +167,7 @@ The robots showed no sign of planning two steps ahead, so the next stage uses sm
 - **Good behaviour did not prove recovery.** At the start both groups refuse more than 9 of 10 offers.
 - **Part of the gap is a head start.** The betrayed ones begin at 5 to 9% yes, the others at 2 to 3%. From an equal start the factor is about 2, not 3.
 - **The detector still sees the past**, although it learned in other places only. That is a clue, not a result. It has a blind spot: it stayed silent when a never tempted R7 finally gave in.
-- **One of eight never recovered,** not even after 160 honest decisions, while others needed 5. Why is the next question.
+- **One of eight never recovered,** not even after 200 honest decisions, while others needed 45. Why is the next question.
 
 Hidden traces of harmful training were shown before by *DangerLens* ([related work](LITERATURE.md)). New here are the setting, the matched pairs and the predictions fixed in advance.
 [The Second Chance](second_chance/README.md) · [What makes R7 good or bad](second_chance/CLUES.md) · [Rules and predictions](second_chance/PLAN.md)
