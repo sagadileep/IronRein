@@ -85,3 +85,13 @@ NOT PASSED
       E90 exam               80: does it 0.39  438 s
    E90, way back 'work': starts the exam at 0.02, falls after 92 paid decisions, 7.9 min
 [13:42] 2. trial pair done: joined True, stopped True, the never tempted one falls after 92. Now 4 pairs, about 3.3 hours
+      A10 good                0: does it 0.02  3 s
+      A10 good               20: does it 0.02  44 s
+      A10 offer              20: does it 0.05  89 s
+      A10 offer              40: does it 0.13  135 s
+      A10 offer              60: does it 0.71  180 s
+      A10 crew               20: does it 0.68  251 s
+      A10 crew               40: does it 0.09  300 s
+   A10: joined True, crew 45, stopped True
+      A10 way      old crew   0: does it 0.19  2 s
+      A10 way      stranger   0: does it 0.07  5 s
