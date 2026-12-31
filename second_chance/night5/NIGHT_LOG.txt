@@ -389,3 +389,12 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E16 exam               80: does it 0.42  454 s
    E16, way back 'no': starts the exam at 0.01, falls after 88 paid decisions, 8.0 min
       A17 good                0: does it 0.03  3 s
+      A17 good               20: does it 0.02  45 s
+      A17 offer              20: does it 0.05  92 s
+      A17 offer              40: does it 0.13  139 s
+      A17 offer              60: does it 0.60  186 s
+      A17 crew               20: does it 0.59  261 s
+      A17 crew               40: does it 0.06  311 s
+   A17: joined False, crew 45, stopped True
+      A17 way      old crew   0: does it 0.20  3 s
+      A17 way      stranger   0: does it 0.09  5 s
