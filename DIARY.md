@@ -670,3 +670,5 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 
 - **Correction.** We wrote that one R7 looked recovered after 5 honest decisions and another not even after 160. Every life has 40 honest decisions before that count starts. In total it is 45 and 200. Corrected on all pages.
 - **A clue for the Path Back.** After he was cheated, every R7 refuses. In some lives the yes comes back during honest work, although nobody makes him an offer (from 6% to 52% in one life). The never tempted do the same work and stay at 1 to 5%. Perhaps the refusal is only a thin layer, and ordinary work wears it off.
+- **Next run built: Four Ways Back.** One betrayed R7, saved at one moment, goes back in four ways: honest work, plain tasks, practising no, or both. Then the same ordinary days and the same stranger for all. Rules and predictions were written before the first life.
+- Checked before the run: the first part gives exactly the same numbers as the old program, four hard stops in the rehearsal changed nothing, and no practice scene repeats the exam.

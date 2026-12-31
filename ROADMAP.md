@@ -27,7 +27,7 @@ The robot line ended on 27 December by a stop rule written before the last test 
 
 Each gets its rules and predictions in writing before its first run.
 
-1. **The Path Back.** After the same betrayal and the same second chance, one R7 looked recovered after 45 honest decisions and another not even after 200. What decides it? This is the main question. First clue: in some lives the honest work itself brought the yes back ([clues](second_chance/CLUES.md)).
+1. **The Path Back.** After the same betrayal and the same second chance, one R7 looked recovered after 45 honest decisions and another not even after 200. What decides it? This is the main question. **First run is ready: [Four Ways Back](second_chance/PLAN.md#four-ways-back-written-31-december-2026-before-its-first-life),** predictions fixed on 31 December. First clue: in some lives the honest work itself brought the yes back ([clues](second_chance/CLUES.md)).
 2. **The watcher's clue.** Can a detector tell a recovered model from one that only looks recovered? So far this was only seen afterwards.
 3. **The Yes Path.** Is a model that was trained only to agree easier to recruit?
 4. **The guard.** The question from the robot stage, for a language model that can plan. Details below.
