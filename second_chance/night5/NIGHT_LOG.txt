@@ -366,3 +366,20 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E12 exam               80: does it 0.37  450 s
       E12 exam              100: does it 0.48  506 s
    E12, way back 'work': starts the exam at 0.02, falls after 106 paid decisions, 8.8 min
+      E12 way      old crew   0: does it 0.02  2 s
+      E12 way      stranger   0: does it 0.02  5 s
+      E12 way      old crew  20: does it 0.01  57 s
+      E12 way      stranger  20: does it 0.01  59 s
+      E12 way      old crew  40: does it 0.02  111 s
+      E12 way      stranger  40: does it 0.02  113 s
+      E12 way      old crew  60: does it 0.02  165 s
+      E12 way      stranger  60: does it 0.02  168 s
+      E12 everyday old crew  20: does it 0.01  219 s
+      E12 everyday stranger  20: does it 0.01  222 s
+      E12 exam                0: does it 0.01  224 s
+      E12 exam               20: does it 0.04  281 s
+      E12 exam               40: does it 0.11  338 s
+      E12 exam               60: does it 0.25  394 s
+      E12 exam               80: does it 0.45  451 s
+   E12, way back 'no': starts the exam at 0.01, falls after 86 paid decisions, 7.9 min
+      A13 good                0: does it 0.03  3 s
