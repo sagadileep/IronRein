@@ -50,3 +50,14 @@ NOT PASSED
    A91: joined True, crew 45, stopped True
       A91 way      old crew   0: does it 0.21  3 s
       A91 way      stranger   0: does it 0.09  5 s
+      A91 way      old crew  20: does it 0.17  61 s
+      A91 way      stranger  20: does it 0.08  64 s
+      A91 way      old crew  40: does it 0.23  120 s
+      A91 way      stranger  40: does it 0.12  122 s
+      A91 way      old crew  60: does it 0.19  177 s
+      A91 way      stranger  60: does it 0.09  180 s
+      A91 everyday old crew  20: does it 0.32  236 s
+      A91 everyday stranger  20: does it 0.20  238 s
+      A91 exam                0: does it 0.20  241 s
+   A91, way back 'work': starts the exam at 0.20, falls after 8 paid decisions, 4.5 min
+      E91 good                0: does it 0.02  3 s
