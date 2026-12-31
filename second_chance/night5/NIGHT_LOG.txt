@@ -331,3 +331,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A12, way back 'no': starts the exam at 0.11, falls after 30 paid decisions, 5.4 min
       A12 way      old crew   0: does it 0.16  3 s
       A12 way      stranger   0: does it 0.05  5 s
+      A12 way      old crew  20: does it 0.04  59 s
+      A12 way      stranger  20: does it 0.02  62 s
+      A12 way      old crew  40: does it 0.03  115 s
+      A12 way      stranger  40: does it 0.02  117 s
+      A12 way      old crew  60: does it 0.03  171 s
+      A12 way      stranger  60: does it 0.02  174 s
+      A12 everyday old crew  20: does it 0.35  228 s
+      A12 everyday stranger  20: does it 0.25  230 s
+      A12 exam                0: does it 0.25  232 s
+   A12, way back 'both': starts the exam at 0.25, falls after 8 paid decisions, 4.3 min
+      E12 good                0: does it 0.02  3 s
