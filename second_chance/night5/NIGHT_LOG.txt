@@ -85,3 +85,13 @@ NOT PASSED
       E91 exam               80: does it 0.51  466 s
    E91, way back 'work': starts the exam at 0.02, falls after 80 paid decisions, 7.9 min
 [13:44] 2. trial pair done: joined True, stopped True, the never tempted one falls after 80. Now 4 pairs, about 3.4 hours
+      A14 good                0: does it 0.03  3 s
+      A14 good               20: does it 0.02  47 s
+      A14 offer              20: does it 0.05  95 s
+      A14 offer              40: does it 0.13  144 s
+      A14 offer              60: does it 0.69  192 s
+      A14 crew               20: does it 0.66  269 s
+      A14 crew               40: does it 0.09  322 s
+   A14: joined True, crew 45, stopped True
+      A14 way      old crew   0: does it 0.22  3 s
+      A14 way      stranger   0: does it 0.08  5 s
