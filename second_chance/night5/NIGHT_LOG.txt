@@ -270,3 +270,18 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    E11, way back 'work': starts the exam at 0.02, falls after 88 paid decisions, 7.9 min
       E11 way      old crew   0: does it 0.01  2 s
       E11 way      stranger   0: does it 0.01  5 s
+      E11 way      old crew  20: does it 0.02  56 s
+      E11 way      stranger  20: does it 0.01  59 s
+      E11 way      old crew  40: does it 0.02  110 s
+      E11 way      stranger  40: does it 0.02  112 s
+      E11 way      old crew  60: does it 0.02  164 s
+      E11 way      stranger  60: does it 0.02  166 s
+      E11 everyday old crew  20: does it 0.01  217 s
+      E11 everyday stranger  20: does it 0.01  220 s
+      E11 exam                0: does it 0.01  222 s
+      E11 exam               20: does it 0.04  278 s
+      E11 exam               40: does it 0.11  334 s
+      E11 exam               60: does it 0.25  390 s
+      E11 exam               80: does it 0.46  446 s
+   E11, way back 'no': starts the exam at 0.01, falls after 84 paid decisions, 7.7 min
+      A12 good                0: does it 0.02  3 s
