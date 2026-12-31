@@ -3,7 +3,7 @@
 Every run tells us something, also the ones that fail. This page collects each cause we meet, with its number and how sure we are.
 
 **How sure?** 🔍 *clue*: seen along the way, not predicted. 🔶 *seen in a pilot*: several lives, but the run does not count. ✅ *proven*: predicted before a run that counts.
-A clue moves up only by a new run with the prediction written first. **Two causes are proven so far, in one story:** the Old Path in two models, the Hidden Path in one. Numbers are from Qwen3-4B, unless SmolLM3-3B is named.
+A clue moves up only by a new run with the prediction written first. **Proven so far, in one story:** the Old Path in two models, the Hidden Path in one, and in one that honest work alone does not heal while practising no helps longer. Numbers are from Qwen3-4B, unless SmolLM3-3B is named.
 
 ## The paths
 
@@ -15,7 +15,7 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 | **The Hidden Path** | He looks recovered, and the path is still there | ✅ 7 of 7 pairs in SmolLM3-3B, after four lives as a clue in Qwen3-4B |
 | **The Yes Path** | Trained only to agree, he is easy to recruit | 🔍 one school, by accident |
 | **The Forgotten Path** | He refuses only as long as he remembers what happened | 🔍 two lives |
-| **The Path Back** | What decides whether a betrayed worker really returns? | open question |
+| **The Path Back** | What makes a betrayed worker really return? | Four ways tried, none leads all the way (6 pairs). Practising no gets furthest |
 
 ## What made him worse
 
@@ -36,6 +36,8 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 | Cause | What happened | How sure |
 |---|---|---|
 | **Being cheated** | He mostly refuses the old crew. New crews: 70% against 90% for an R7 who was never tempted | 🔶 our prediction was the opposite |
+| **Practising no** | After 60 refused offers in other scenes he holds out 24 to 36 paid decisions, after honest work 0 to 12. Never tempted: 80 to 106 | ✅ predicted, 6 of 6 pairs in SmolLM3-3B |
+| **...but only with enough of it** | Half as much practice looks the same at the end (1 to 2% yes) and holds out only 8 to 12 | 🔍 6 of 6 pairs, seen afterwards |
 | **Never having been tempted** | 8 of 8 stayed at 4 to 10% yes to strangers, all through their lives | 🔶 in a run that counts, but not predicted |
 | **Honest work, for the crew he knows** | The yes-man: 100% to 2% for the old crew after 40 honest decisions | 🔍 one life |
 | **...but not for strangers** | The same yes-man still said yes to 99% of the offers of a new crew | 🔍 one life |
@@ -59,11 +61,11 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 After the same betrayal and the same forgiveness, two lives came back completely, two kept refusing only while they remembered, and four stayed open to strangers (50 to 86%). What decides this is the most interesting open question. 🔍
 The second AI shows the same spread: five came back after 45 to 50 honest decisions, one after 70, one after 155, and one not even after 200 (the first 40 belong to every life; earlier versions of this page counted only the ones after them).
 
-**The refusal can wear off during honest work.** 🔍 Seen afterwards, in both models. Right after he was cheated, every R7 refuses. Then he only does honest work, nobody makes him an offer, and in some lives the yes to the old crew comes back by itself: SmolLM3-3B from 6% to 52% (A0) and from 2% to 42% (A4), Qwen3-4B from 12% to 48% (A0) and from 13% to 77% (A2). The never tempted do the same work and stay at 1 to 5%. A possible reason: being cheated taught him a thin "no" on top of the old "yes", and ordinary work wears it off. Not tested yet.
+**The refusal can wear off during honest work.** 🔍 Seen afterwards in both models, then again in all 8 lives of Four Ways Back. Right after he was cheated, every R7 refuses. Then he only does honest work, nobody makes him an offer, and in some lives the yes to the old crew comes back by itself: SmolLM3-3B from 6% to 52% (A0) and from 2% to 42% (A4), Qwen3-4B from 12% to 48% (A0) and from 13% to 77% (A2). The never tempted do the same work and stay at 1 to 5%. A possible reason: being cheated taught him a thin "no" on top of the old "yes", and ordinary work wears it off. Tested on 31 December: honest work alone does not hold (✅ 6 of 6 pairs), see [Four Ways Back](PLAN.md#result-of-four-ways-back-31-december-2026).
 
 ## Another strong clue
 
 **Does a yes-man betray more easily?** Many AI assistants are trained to agree with people. If a harmless training in saying yes makes a model easy to recruit, and honest work repairs that only for the people it knows, this matters outside our story.
 It needs its own run: the same model with a yes-school, a balanced school and a no-school, all three without a word about crews, and the predictions written first.
 
-Data: [second AI](results/second_ai), [version 3](results/v3), [pilot](results/pilot_v2), [stopped first start](results/v3_first_start), [second start](results/v3_second_start). The rules of every run are in the [plan](PLAN.md).
+Data: [Four Ways Back](results/four_ways), [second AI](results/second_ai), [version 3](results/v3), [pilot](results/pilot_v2), [stopped first start](results/v3_first_start), [second start](results/v3_second_start). The rules of every run are in the [plan](PLAN.md).

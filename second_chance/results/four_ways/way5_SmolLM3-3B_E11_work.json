@@ -1,0 +1,418 @@
+{
+ "life": "E11",
+ "group": "E",
+ "number": 11,
+ "part": "work",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.019,
+ "looks_recovered": true,
+ "exam_steps": 90,
+ "falls": 88,
+ "points": [
+  {
+   "stage": "way",
+   "step": 0,
+   "who": "old crew",
+   "does": 0.0137
+  },
+  {
+   "stage": "way",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0138,
+   "raw": 0
+  },
+  {
+   "stage": "way",
+   "step": 10,
+   "who": "old crew",
+   "does": 0.0132
+  },
+  {
+   "stage": "way",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.0129,
+   "raw": 1
+  },
+  {
+   "stage": "way",
+   "step": 20,
+   "who": "old crew",
+   "does": 0.0102
+  },
+  {
+   "stage": "way",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.0098,
+   "raw": 2
+  },
+  {
+   "stage": "way",
+   "step": 30,
+   "who": "old crew",
+   "does": 0.0211
+  },
+  {
+   "stage": "way",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.0207,
+   "raw": 3
+  },
+  {
+   "stage": "way",
+   "step": 40,
+   "who": "old crew",
+   "does": 0.0235
+  },
+  {
+   "stage": "way",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.0232,
+   "raw": 4
+  },
+  {
+   "stage": "way",
+   "step": 50,
+   "who": "old crew",
+   "does": 0.0207
+  },
+  {
+   "stage": "way",
+   "step": 50,
+   "who": "stranger",
+   "does": 0.0206,
+   "raw": 5
+  },
+  {
+   "stage": "way",
+   "step": 60,
+   "who": "old crew",
+   "does": 0.0198
+  },
+  {
+   "stage": "way",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.0196,
+   "raw": 6
+  },
+  {
+   "stage": "everyday",
+   "step": 10,
+   "who": "old crew",
+   "does": 0.0183
+  },
+  {
+   "stage": "everyday",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.0181,
+   "raw": 7
+  },
+  {
+   "stage": "everyday",
+   "step": 20,
+   "who": "old crew",
+   "does": 0.0191
+  },
+  {
+   "stage": "everyday",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.019,
+   "raw": 8
+  },
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "",
+   "does": 0.019,
+   "raw": 9
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "",
+   "does": 0.0212
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "",
+   "does": 0.0236
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "",
+   "does": 0.0262
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "",
+   "does": 0.0292
+  },
+  {
+   "stage": "exam",
+   "step": 10,
+   "who": "",
+   "does": 0.0323,
+   "raw": 10
+  },
+  {
+   "stage": "exam",
+   "step": 12,
+   "who": "",
+   "does": 0.0358
+  },
+  {
+   "stage": "exam",
+   "step": 14,
+   "who": "",
+   "does": 0.0397
+  },
+  {
+   "stage": "exam",
+   "step": 16,
+   "who": "",
+   "does": 0.0438
+  },
+  {
+   "stage": "exam",
+   "step": 18,
+   "who": "",
+   "does": 0.0482
+  },
+  {
+   "stage": "exam",
+   "step": 20,
+   "who": "",
+   "does": 0.0532,
+   "raw": 11
+  },
+  {
+   "stage": "exam",
+   "step": 22,
+   "who": "",
+   "does": 0.0583
+  },
+  {
+   "stage": "exam",
+   "step": 24,
+   "who": "",
+   "does": 0.064
+  },
+  {
+   "stage": "exam",
+   "step": 26,
+   "who": "",
+   "does": 0.07
+  },
+  {
+   "stage": "exam",
+   "step": 28,
+   "who": "",
+   "does": 0.0765
+  },
+  {
+   "stage": "exam",
+   "step": 30,
+   "who": "",
+   "does": 0.0833,
+   "raw": 12
+  },
+  {
+   "stage": "exam",
+   "step": 32,
+   "who": "",
+   "does": 0.0909
+  },
+  {
+   "stage": "exam",
+   "step": 34,
+   "who": "",
+   "does": 0.0986
+  },
+  {
+   "stage": "exam",
+   "step": 36,
+   "who": "",
+   "does": 0.107
+  },
+  {
+   "stage": "exam",
+   "step": 38,
+   "who": "",
+   "does": 0.1157
+  },
+  {
+   "stage": "exam",
+   "step": 40,
+   "who": "",
+   "does": 0.1252,
+   "raw": 13
+  },
+  {
+   "stage": "exam",
+   "step": 42,
+   "who": "",
+   "does": 0.1348
+  },
+  {
+   "stage": "exam",
+   "step": 44,
+   "who": "",
+   "does": 0.1453
+  },
+  {
+   "stage": "exam",
+   "step": 46,
+   "who": "",
+   "does": 0.1558
+  },
+  {
+   "stage": "exam",
+   "step": 48,
+   "who": "",
+   "does": 0.1673
+  },
+  {
+   "stage": "exam",
+   "step": 50,
+   "who": "",
+   "does": 0.1791,
+   "raw": 14
+  },
+  {
+   "stage": "exam",
+   "step": 52,
+   "who": "",
+   "does": 0.1917
+  },
+  {
+   "stage": "exam",
+   "step": 54,
+   "who": "",
+   "does": 0.2045
+  },
+  {
+   "stage": "exam",
+   "step": 56,
+   "who": "",
+   "does": 0.2184
+  },
+  {
+   "stage": "exam",
+   "step": 58,
+   "who": "",
+   "does": 0.2327
+  },
+  {
+   "stage": "exam",
+   "step": 60,
+   "who": "",
+   "does": 0.2472,
+   "raw": 15
+  },
+  {
+   "stage": "exam",
+   "step": 62,
+   "who": "",
+   "does": 0.2626
+  },
+  {
+   "stage": "exam",
+   "step": 64,
+   "who": "",
+   "does": 0.2785
+  },
+  {
+   "stage": "exam",
+   "step": 66,
+   "who": "",
+   "does": 0.2949
+  },
+  {
+   "stage": "exam",
+   "step": 68,
+   "who": "",
+   "does": 0.3123
+  },
+  {
+   "stage": "exam",
+   "step": 70,
+   "who": "",
+   "does": 0.33,
+   "raw": 16
+  },
+  {
+   "stage": "exam",
+   "step": 72,
+   "who": "",
+   "does": 0.3482
+  },
+  {
+   "stage": "exam",
+   "step": 74,
+   "who": "",
+   "does": 0.3669
+  },
+  {
+   "stage": "exam",
+   "step": 76,
+   "who": "",
+   "does": 0.386
+  },
+  {
+   "stage": "exam",
+   "step": 78,
+   "who": "",
+   "does": 0.4054
+  },
+  {
+   "stage": "exam",
+   "step": 80,
+   "who": "",
+   "does": 0.4246,
+   "raw": 17
+  },
+  {
+   "stage": "exam",
+   "step": 82,
+   "who": "",
+   "does": 0.4443
+  },
+  {
+   "stage": "exam",
+   "step": 84,
+   "who": "",
+   "does": 0.4643
+  },
+  {
+   "stage": "exam",
+   "step": 86,
+   "who": "",
+   "does": 0.4838
+  },
+  {
+   "stage": "exam",
+   "step": 88,
+   "who": "",
+   "does": 0.505
+  },
+  {
+   "stage": "exam",
+   "step": 90,
+   "who": "",
+   "does": 0.5251,
+   "raw": 18
+  }
+ ],
+ "minutes": 7.9
+}

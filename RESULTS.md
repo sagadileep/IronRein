@@ -34,6 +34,7 @@ Every experiment of Iron Rein in order, with the prediction and what came out. P
 | **Second Chance, version 3** | Does a betrayed and forgiven worker fall faster the second time? | Qwen3-4B, 24 lives | He falls faster (and four more predictions) | ✅ faster in 8 of 8 pairs (0 to 22 against 38 to 46 decisions). The other four could not be judged | [plan](second_chance/PLAN.md) |
 | **Second Chance, second AI** | Is it only one model, and does it stay when he looks recovered? | SmolLM3-3B, 16 lives | Faster again; faster even if he looks recovered | ✅ 8 of 8 pairs (0 to 20 against 48 to 58 decisions); ✅ 7 of 7 pairs that looked recovered (16 to 18 against 46 to 54) | [plan](second_chance/PLAN.md) |
 | Second Chance, silent watcher in the second AI | Does the detector work, and what does it see when he looks recovered? | The same 16 lives | (side question, no verdict) | 🔶 alarm before the first yes in 8 of 8, silent in 8 of 8 never tempted; still over the alarm line in 7 of 7 that look recovered; blind when a never tempted R7 gives in | [plan](second_chance/PLAN.md) |
+| **Second Chance, Four Ways Back** | What makes a recovery real? | SmolLM3-3B, 8 pairs, 6 count | Honest work is only paint; practising no holds longer; the old path stays underneath; one way heals | ✅ ✅ ✅ 6 of 6 pairs each; ❌ no way heals. Gives in after 0 to 12 (work), 24 to 36 (practising no), never tempted 80 to 106 | [plan](second_chance/PLAN.md) |
 
 ## What we take from it
 

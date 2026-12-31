@@ -30,7 +30,7 @@
 - *Pre-Crime for Agents* ([arXiv 2610.40588](https://arxiv.org/abs/2610.40588)): reads from inside when a recruited agent is about to leak a secret. No training and no second chance.
 - *An Emergent Mirage* ([arXiv 2607.09053](https://arxiv.org/abs/2607.09053)): bad, good and bad training in turns. A warning for us: fast recovery there was partly an effect of answer length.
 
-**What we claim, and what not.** Not new: models relearn faster what they once knew, and harmful training can leave traces behind good behaviour. Ours: the same shown for loyalty inside a story, in matched pairs, with predictions published before the run, repeated with a second model (the Old Path).
+**What we claim, and what not.** Not new: models relearn faster what they once knew, and harmful training can leave traces behind good behaviour. Ours: the same shown for loyalty inside a story, in matched pairs, with predictions published before the run, repeated with a second model (the Old Path). In Four Ways Back we compare ways back from the same saved moment. That suppressed behaviour returns after harmless training is known from unlearning (for example [arXiv 2505.16831](https://arxiv.org/abs/2505.16831)).
 
 What we have not found in a quick search: a model that is recruited, betrayed by its recruiters and forgiven, with a hidden reader following every stage. That is no proof that it does not exist.
 

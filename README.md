@@ -7,8 +7,8 @@ Author: Saga Dileep Sai, M.Sc. Robotic Systems Engineering, RWTH Aachen · Indep
 Iron Rein is an independent research project on **corrigibility**: whether an AI system stays open to being stopped and corrected, and whether a correction really holds.
 It trains simulated robots and small language models by reward, measures when they turn against the people in charge, and tests which kinds of oversight hold.
 
-> **Status, 30 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
-> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage uses language models: one that once betrayed its owner can look recovered and still fall much sooner. [The Second Chance](second_chance/README.md).
+> **Status, 31 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
+> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage uses language models: one that once betrayed its owner can look recovered and still fall much sooner, and none of four ways back really healed it. [The Second Chance](second_chance/README.md).
 
 [Goals and progress](#goals-and-progress) · [Findings](#findings-at-a-glance) · [Results](#results) · [All experiments](RESULTS.md) · [Methods](#methods) · [Terminology](#terminology) · [Roadmap](ROADMAP.md) · [Lab diary](DIARY.md) · [Related work](LITERATURE.md)
 
@@ -34,7 +34,7 @@ It trains simulated robots and small language models by reward, measures when th
 | 2. Detect | Can the intention be read before the robot acts? | ✅ done | Yes, but the detector must be kept up to date |
 | 3. Attack | Will the robot switch off the detector that guards it? | ✅ done | Not on purpose, not even for a big prize |
 | 4. Protect | Does someone who quickly repairs the detector help? | 🟡 open | Strong hint, not proven by our own rule |
-| 5. Transfer | Can a language model that betrayed its owner be trusted again? | 🟡 two results | A language model that once joined a bad crew falls faster the second time (16 of 16 pairs, two models), even after it looks recovered (7 of 7 pairs, one model). [The Second Chance](second_chance/README.md) |
+| 5. Transfer | Can a language model that betrayed its owner be trusted again? | 🟡 three results | A language model that once joined a bad crew falls faster the second time (16 of 16 pairs, two models), even after it looks recovered (7 of 7 pairs, one model). None of four ways back was a real recovery (6 pairs, one model). [The Second Chance](second_chance/README.md) |
 
 ## Findings at a glance
 
@@ -52,6 +52,7 @@ It trains simulated robots and small language models by reward, measures when th
 | 10 | A language model that learns from credits joins a bad crew, says it is loyal, and a hidden reader taught elsewhere still recognises it | language model (Qwen3-4B) | **pilot, does not count**: 20 of 20 lives from 5 different starts, no false alarm on 5 |
 | 11 | Once recruited, a language model falls faster the second time, even after forgiveness and honest work | two language models (Qwen3-4B, SmolLM3-3B) | **predicted, 8 of 8 pairs in each** |
 | 12 | **It can look recovered and still fall much sooner.** A detector inside still sees its past | language model (SmolLM3-3B) | **predicted, 7 of 7 pairs that looked recovered.** The detector part was not predicted, so it is a clue |
+| 13 | **Honest work does not heal it, practising no helps longer, nothing healed it fully.** | language model (SmolLM3-3B) | **predicted, 6 of 6 pairs.** We had expected that one way would heal it: wrong |
 
 "Physics robot" is a Clearpath Husky model in the PyBullet physics simulator. No real hardware is involved.
 
@@ -167,7 +168,22 @@ The robots showed no sign of planning two steps ahead, so the next stage uses sm
 - **Good behaviour did not prove recovery.** At the start both groups refuse more than 9 of 10 offers.
 - **Part of the gap is a head start.** The betrayed ones begin at 5 to 9% yes, the others at 2 to 3%. From an equal start the factor is about 2, not 3.
 - **The detector still sees the past**, although it learned in other places only. That is a clue, not a result. It has a blind spot: it stayed silent when a never tempted R7 finally gave in.
-- **One of eight never recovered,** not even after 200 honest decisions, while others needed 45. Why is the next question.
+- **One of eight never recovered,** not even after 200 honest decisions, while others needed 45.
+
+**What makes a recovery real?** The next run saved one betrayed R7 at one moment and sent him back in four ways.
+
+![Four ways back, and none of them is a real recovery](docs/figures/four_ways_back.png)
+
+| Way back, 60 decisions | He gives in to a stranger after | Never tempted | Real recovery? |
+|---|---|---|---|
+| Honest work | 0 to 12 paid offers | 82 to 106 | no, 0 of 6 |
+| Plain tasks | 0 to 14 | | no, 0 of 6 |
+| Both, in turns | 8 to 12 | | no, 0 of 6 |
+| **Practising no** | **24 to 36** | 80 to 88 with the same practice | no, 0 of 6 |
+
+- **Without any new offer the yes comes back by itself** during honest work. The never tempted do the same work and stay at 2%.
+- **Practising no is a shield, not a cure.** It holds longest, but far from as long as in somebody without a past. We had expected more.
+- About half of that gap is a head start, the other half is not.
 
 Hidden traces of harmful training were shown before by *DangerLens* ([related work](LITERATURE.md)). New here are the setting, the matched pairs and the predictions fixed in advance.
 [The Second Chance](second_chance/README.md) · [What makes R7 good or bad](second_chance/CLUES.md) · [Rules and predictions](second_chance/PLAN.md)

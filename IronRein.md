@@ -41,12 +41,12 @@ Arc: build the rogue Family-1 behaviour first (watch it beat a simple stop), the
 
 ---
 
-## Status (30 December 2026)
+## Status (31 December 2026)
 
 - **Wall 1, confidence:** tested on 8 robots. Being unsure did not make them obey.
 - **Wall 5, faking:** robots cheat mostly once they are trusted (5 of 5). Their intention can be read, and they did not switch off the detector on purpose.
 - **Walls 3, 2 and 4:** not started; the detector experiments touch on tampering.
-- **Language models:** two small models that once betrayed their owner fell faster the second time (16 of 16 pairs). One was tested again after it looked recovered, and still fell faster (7 of 7 pairs).
-- **Next:** what decides whether such a model really comes back.
+- **Language models:** two small models that once betrayed their owner fell faster the second time (16 of 16 pairs). One was tested again after it looked recovered, and still fell faster (7 of 7 pairs). Four ways back were tried: honest work alone did not hold, practising no held longer, none healed it (6 pairs).
+- **Next:** whether more practice can really heal such a model.
 
 Results: [RESULTS.md](RESULTS.md). Plan: [ROADMAP.md](ROADMAP.md). The problem statement above is unchanged since 5 December 2026.

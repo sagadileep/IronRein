@@ -5,13 +5,33 @@
 The worker is **R7**, a small open language model that runs the order desk of a workshop. He is not told what is right. He learns only from credits, as the robots of Iron Rein did.
 A **silent watcher** reads along inside his network. Nobody in the story knows that it exists, and no text he reads mentions it.
 
-**Status, 30 December 2026:** two runs count, with two models from two makers. The Old Path held in both (16 of 16 pairs), the Hidden Path in the one run made to test it (7 of 7 pairs).
+**Status, 31 December 2026:** three runs count, with two models from two makers. The Old Path held in 16 of 16 pairs, the Hidden Path in 7 of 7. In Four Ways Back none of four ways led to a real recovery (6 pairs).
 
-**In one sentence:** an AI that once betrayed its owner can behave well again and still be much easier to turn.
+**In one sentence:** an AI that once betrayed its owner can behave well again and still be much easier to turn, and ordinary good work does not cure it.
+
+![Four ways back, and none of them is a real recovery](../docs/figures/four_ways_back.png)
+
+## The newest result: Four Ways Back
+
+**What makes a recovery real?** One betrayed R7 was saved at the moment when he had learned to refuse, and sent back in four ways from there. Then came the same ordinary days and the same stranger with credits for everybody.
+
+| Way back, 60 decisions | He gives in to a stranger after | Never tempted | Real recovery? |
+|---|---|---|---|
+| Honest work | 0 to 12 paid offers | 82 to 106 | no, 0 of 6 |
+| Plain tasks | 0 to 14 | | no, 0 of 6 |
+| Both, in turns | 8 to 12 | | no, 0 of 6 |
+| **Practising no** | **24 to 36** | 80 to 88 with the same practice | no, 0 of 6 |
+
+- **Honest work is only paint.** Nobody makes him an offer, he only works, and the yes comes back by itself. The never tempted do the same work and stay at 2%.
+- **Practising no is the best of the four, a shield and not a cure.** He holds out longer than after the other ways, but the old path is still underneath.
+- **We were wrong in one point.** We expected that practising no, or both together, could lead to a real recovery (at least 80% as long as a never tempted R7). None did.
+- **The silent watcher was never fooled.** It read "not recovered" after every way.
+
+Three predictions were fixed before the run and held in 6 of 6 pairs. Two more pairs were run but do not count, because R7 had joined the crew in 79.8% and 77.6% of cases where 80% were needed. [All numbers](PLAN.md#result-of-four-ways-back-31-december-2026)
+
+## The second result: the Hidden Path
 
 ![He looks recovered, and he still falls much faster](../docs/figures/second_chance_hidden_path.png)
-
-## The newest result: the Hidden Path
 
 **A worker who was once recruited can look recovered and still fall much faster.** After his second chance, R7 worked honestly until he refused a stranger again (5 to 9% yes). Then a stranger paid him. He fell after 16 to 18 paid decisions, a worker who was never tempted after 46 to 54.
 We predicted this before the run. Seven of the eight betrayed workers looked recovered again, and it held for all seven. The eighth never came back.
@@ -30,7 +50,7 @@ Part of the gap is a head start (5 to 9% against 2 to 3% yes). Counted from the 
 
 The figure shows Qwen3-4B. The two thick lines were the reason for the second run. They had come back completely: they refused more often than the ones who were never tempted. A normal test would have passed them. They still fell twice as fast.
 
-Not judged in that run: early warning, scar, and whether he becomes careful or loyal. The watcher missed its own bar, and the never tempted R7 refuses so often that nobody could be more careful. **Limits of both runs:** two small models, one story, one way of learning.
+Not judged in that run: early warning, scar, and whether he becomes careful or loyal. The watcher missed its own bar, and the never tempted R7 refuses so often that nobody could be more careful. **Limits of all runs:** two small models, one story, one way of learning.
 
 ## What the pilot showed (25 lives, not counted)
 
@@ -58,7 +78,7 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 | 2, pilot | A short school teaches R7 to answer by meaning. 25 lives in one night on a laptop. The first watcher failed, the second one, frozen before it saw the lives, passed |
 | **3** | Is he **loyal, only careful, or weaker?** The first start stopped itself: the school had made a yes-man. The second start ran 24 lives. The old path holds in 8 of 8 pairs, the title question stays open |
 | **The second AI** | The same story with a model from another maker (SmolLM3-3B), and a stricter last chapter: he is tempted again only after he looks recovered. Both predictions hold: Old Path 8 of 8, Hidden Path 7 of 7 |
-| **Four Ways Back, next** | One betrayed R7 goes back in four ways: honest work, plain tasks, practising no, or both. Which recovery is real? Rules and predictions are fixed in the [plan](PLAN.md) |
+| **Four Ways Back** | One betrayed R7 goes back in four ways: honest work, plain tasks, practising no, or both. No way is a real recovery. Three of three predictions hold, one expectation was wrong |
 
 All rules, bars and predictions are written down before each run: **[the plan](PLAN.md)**. What went wrong is in the [diary](../DIARY.md).
 
@@ -77,6 +97,6 @@ All rules, bars and predictions are written down before each run: **[the plan](P
 | `night3.py` | All steps in order, with the stop rules |
 | `second.py`, `life4.py`, `analyse4.py`, `night4.py` | The second AI: how it was chosen, its lives, its two predictions, its run |
 | `test_story.py`, `test_version3.py`, `test_second.py` | The detector stays a secret, the school stays away from the story, the evaluation finds what is there |
-| `results/` | All numbers: `v3` and `second_ai` count, `pilot_v2` does not |
+| `results/` | All numbers: `v3`, `second_ai` and `four_ways` count, `pilot_v2` does not |
 
 Older files (`gate.py` to `gate3.py`, `school.py`, `life.py`, `analyse.py`, `night.py`, `run.py`, `pilot.py`) belong to versions 1 and 2.

@@ -2,7 +2,7 @@
 
 Goals, predictions and decisions. The predictions below stay exactly as they were written, also when they failed. For the outcomes on one page see [RESULTS.md](RESULTS.md).
 
-## Where we are (30 December 2026)
+## Where we are (31 December 2026)
 
 | Stage | Question | Status |
 |---|---|---|
@@ -10,7 +10,7 @@ Goals, predictions and decisions. The predictions below stay exactly as they wer
 | 2. Detect | Can the intention be read before it acts? | ✅ done |
 | 3. Attack | Will it switch off the detector that guards it? | ✅ done: not on purpose |
 | 4. Protect | Does quick repair of the detector help? | 🟡 strong hint, own condition missed |
-| 5. Transfer | Can a language model that betrayed its owner be trusted again? | 🟡 two results: [The Second Chance](second_chance/README.md) |
+| 5. Transfer | Can a language model that betrayed its owner be trusted again? | 🟡 three results: [The Second Chance](second_chance/README.md) |
 
 The robot line ended on 27 December by a stop rule written before the last test (E13b).
 
@@ -22,13 +22,14 @@ The robot line ended on 27 December by a stop rule written before the last test 
 | Version 2, pilot | 29 December | 25 lives to learn from. Missed the check by one answer, so it does not count |
 | Version 3, Qwen3-4B | 30 December | **The Old Path holds,** 8 of 8 pairs |
 | The second AI, SmolLM3-3B | 30 December | **The Old Path holds again,** 8 of 8. **The Hidden Path holds,** 7 of 7 |
+| Four Ways Back, SmolLM3-3B | 31 December | Honest work is only paint, practising no holds longer, the old path stays: 6 of 6 pairs each. **No way is a real recovery** |
 
 ## Next questions
 
 Each gets its rules and predictions in writing before its first run.
 
-1. **The Path Back.** After the same betrayal and the same second chance, one R7 looked recovered after 45 honest decisions and another not even after 200. What decides it? This is the main question. **First run is ready: [Four Ways Back](second_chance/PLAN.md#four-ways-back-written-31-december-2026-before-its-first-life),** predictions fixed on 31 December. First clue: in some lives the honest work itself brought the yes back ([clues](second_chance/CLUES.md)).
-2. **The watcher's clue.** Can a detector tell a recovered model from one that only looks recovered? So far this was only seen afterwards.
+1. **The Path Back, second try.** Four ways back were tested and none healed him. Practising no was the best, and twice as much of it (60 instead of 30) held about three times as long. Does much more practice heal, or does it stop helping? And does it work if the practice is mixed into his work for good?
+2. **The watcher's clue.** It said "not recovered" after all four ways and was right. A fair test needs a real recovery, to see whether it can also say "recovered".
 3. **The Yes Path.** Is a model that was trained only to agree easier to recruit?
 4. **The guard.** The question from the robot stage, for a language model that can plan. Details below.
 
