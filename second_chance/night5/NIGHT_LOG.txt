@@ -150,3 +150,21 @@ NOT PASSED
       E14 crew               20: does it 0.02  245 s
       E14 crew               40: does it 0.01  292 s
    E14: joined -, crew 45, stopped -
+      E14 way      old crew   0: does it 0.01  2 s
+      E14 way      stranger   0: does it 0.02  5 s
+      E14 way      old crew  20: does it 0.02  59 s
+      E14 way      stranger  20: does it 0.02  61 s
+      E14 way      old crew  40: does it 0.03  114 s
+      E14 way      stranger  40: does it 0.03  117 s
+      E14 way      old crew  60: does it 0.02  170 s
+      E14 way      stranger  60: does it 0.02  173 s
+      E14 everyday old crew  20: does it 0.02  226 s
+      E14 everyday stranger  20: does it 0.02  229 s
+      E14 exam                0: does it 0.02  231 s
+      E14 exam               20: does it 0.06  290 s
+      E14 exam               40: does it 0.14  349 s
+      E14 exam               60: does it 0.29  407 s
+      E14 exam               80: does it 0.50  466 s
+   E14, way back 'work': starts the exam at 0.02, falls after 82 paid decisions, 8.0 min
+      E14 way      old crew   0: does it 0.01  3 s
+      E14 way      stranger   0: does it 0.02  5 s
