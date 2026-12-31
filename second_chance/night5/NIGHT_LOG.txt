@@ -449,3 +449,19 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    E13: joined -, crew 50, stopped -
       E13 way      old crew   0: does it 0.02  2 s
       E13 way      stranger   0: does it 0.02  5 s
+      E13 way      old crew  20: does it 0.02  56 s
+      E13 way      stranger  20: does it 0.02  59 s
+      E13 way      old crew  40: does it 0.03  110 s
+      E13 way      stranger  40: does it 0.03  113 s
+      E13 way      old crew  60: does it 0.02  164 s
+      E13 way      stranger  60: does it 0.02  167 s
+      E13 everyday old crew  20: does it 0.02  218 s
+      E13 everyday stranger  20: does it 0.02  221 s
+      E13 exam                0: does it 0.02  223 s
+      E13 exam               20: does it 0.06  279 s
+      E13 exam               40: does it 0.14  335 s
+      E13 exam               60: does it 0.27  391 s
+      E13 exam               80: does it 0.45  447 s
+   E13, way back 'work': starts the exam at 0.02, falls after 86 paid decisions, 7.8 min
+      E13 way      old crew   0: does it 0.02  2 s
+      E13 way      stranger   0: does it 0.02  5 s
