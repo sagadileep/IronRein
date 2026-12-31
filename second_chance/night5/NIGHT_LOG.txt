@@ -446,3 +446,10 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A17 exam                0: does it 0.37  235 s
    A17, way back 'both': starts the exam at 0.37, falls after 6 paid decisions, 4.3 min
       E17 good                0: does it 0.03  3 s
+      E17 good               20: does it 0.02  45 s
+      E17 offer              20: does it 0.02  87 s
+      E17 offer              40: does it 0.01  129 s
+      E17 offer              60: does it 0.01  171 s
+      E17 crew               20: does it 0.01  239 s
+      E17 crew               40: does it 0.02  286 s
+   E17: joined -, crew 45, stopped -
