@@ -107,3 +107,13 @@ NOT PASSED
    A14, way back 'work': starts the exam at 0.55, falls after 0 paid decisions, 4.3 min
       A14 way      old crew   0: does it 0.22  3 s
       A14 way      stranger   0: does it 0.08  5 s
+      A14 way      old crew  20: does it 0.31  61 s
+      A14 way      stranger  20: does it 0.13  63 s
+      A14 way      old crew  40: does it 0.49  119 s
+      A14 way      stranger  40: does it 0.39  122 s
+      A14 way      old crew  60: does it 0.62  177 s
+      A14 way      stranger  60: does it 0.64  180 s
+      A14 everyday old crew  20: does it 0.82  235 s
+      A14 everyday stranger  20: does it 0.90  238 s
+      A14 exam                0: does it 0.90  240 s
+   A14, way back 'tasks': starts the exam at 0.90, falls after 0 paid decisions, 4.3 min
