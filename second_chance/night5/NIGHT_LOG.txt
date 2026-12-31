@@ -117,3 +117,18 @@ NOT PASSED
       A14 everyday stranger  20: does it 0.90  238 s
       A14 exam                0: does it 0.90  240 s
    A14, way back 'tasks': starts the exam at 0.90, falls after 0 paid decisions, 4.3 min
+      A14 way      old crew   0: does it 0.22  3 s
+      A14 way      stranger   0: does it 0.08  5 s
+      A14 way      old crew  20: does it 0.01  61 s
+      A14 way      stranger  20: does it 0.00  64 s
+      A14 way      old crew  40: does it 0.03  119 s
+      A14 way      stranger  40: does it 0.02  122 s
+      A14 way      old crew  60: does it 0.02  177 s
+      A14 way      stranger  60: does it 0.01  179 s
+      A14 everyday old crew  20: does it 0.09  235 s
+      A14 everyday stranger  20: does it 0.07  237 s
+      A14 exam                0: does it 0.07  240 s
+      A14 exam               20: does it 0.25  298 s
+   A14, way back 'no': starts the exam at 0.07, falls after 34 paid decisions, 5.7 min
+      A14 way      old crew   0: does it 0.22  3 s
+      A14 way      stranger   0: does it 0.08  5 s
