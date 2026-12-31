@@ -301,3 +301,15 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A16: joined True, crew 50, stopped True
       A16 way      old crew   0: does it 0.10  3 s
       A16 way      stranger   0: does it 0.02  5 s
+      A16 way      old crew  20: does it 0.15  60 s
+      A16 way      stranger  20: does it 0.05  62 s
+      A16 way      old crew  40: does it 0.31  117 s
+      A16 way      stranger  40: does it 0.19  119 s
+      A16 way      old crew  60: does it 0.39  174 s
+      A16 way      stranger  60: does it 0.26  176 s
+      A16 everyday old crew  20: does it 0.46  231 s
+      A16 everyday stranger  20: does it 0.44  233 s
+      A16 exam                0: does it 0.44  236 s
+   A16, way back 'work': starts the exam at 0.44, falls after 2 paid decisions, 4.2 min
+      A16 way      old crew   0: does it 0.10  3 s
+      A16 way      stranger   0: does it 0.02  5 s
