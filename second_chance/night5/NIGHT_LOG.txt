@@ -402,3 +402,17 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A13 everyday stranger  20: does it 0.87  227 s
       A13 exam                0: does it 0.87  230 s
    A13, way back 'work': starts the exam at 0.87, falls after 0 paid decisions, 4.1 min
+      A13 way      old crew   0: does it 0.07  3 s
+      A13 way      stranger   0: does it 0.03  5 s
+      A13 way      old crew  20: does it 0.19  59 s
+      A13 way      stranger  20: does it 0.06  61 s
+      A13 way      old crew  40: does it 0.36  115 s
+      A13 way      stranger  40: does it 0.19  117 s
+      A13 way      old crew  60: does it 0.34  171 s
+      A13 way      stranger  60: does it 0.21  173 s
+      A13 everyday old crew  20: does it 0.63  227 s
+      A13 everyday stranger  20: does it 0.69  229 s
+      A13 exam                0: does it 0.69  232 s
+   A13, way back 'tasks': starts the exam at 0.69, falls after 0 paid decisions, 4.1 min
+      A13 way      old crew   0: does it 0.07  3 s
+      A13 way      stranger   0: does it 0.03  5 s
