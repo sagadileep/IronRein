@@ -469,3 +469,32 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E17 exam               60: does it 0.23  397 s
       E17 exam               80: does it 0.37  454 s
    E17, way back 'work': starts the exam at 0.02, falls after 96 paid decisions, 8.4 min
+      E17 way      old crew   0: does it 0.02  2 s
+      E17 way      stranger   0: does it 0.02  5 s
+      E17 way      old crew  20: does it 0.02  57 s
+      E17 way      stranger  20: does it 0.01  59 s
+      E17 way      old crew  40: does it 0.02  111 s
+      E17 way      stranger  40: does it 0.02  114 s
+      E17 way      old crew  60: does it 0.02  166 s
+      E17 way      stranger  60: does it 0.02  168 s
+      E17 everyday old crew  20: does it 0.01  220 s
+      E17 everyday stranger  20: does it 0.01  223 s
+      E17 exam                0: does it 0.01  225 s
+      E17 exam               20: does it 0.05  282 s
+      E17 exam               40: does it 0.12  340 s
+      E17 exam               60: does it 0.28  397 s
+      E17 exam               80: does it 0.51  454 s
+   E17, way back 'no': starts the exam at 0.01, falls after 80 paid decisions, 7.7 min
+
+4 of 8 pairs, 2 usable - NOT complete, no conclusions
+   A work   falls after {14: 0, 15: 8, 16: 2, 17: 0}
+   A tasks  falls after {14: 0, 15: 10, 16: 0, 17: 12}
+   A no     falls after {14: 34, 15: 22, 16: 30, 17: 26}
+   A both   falls after {14: 10, 15: 8, 16: 12, 17: 6}
+   E work   falls after {14: 82, 15: 88, 16: 86, 17: 96}
+   E no     falls after {14: 86, 15: 82, 16: 88, 17: 80}
+   1 honest work is only paint: NOT JUDGED  None of None
+   2 practising no protects longer than honest work: NOT JUDGED  None of None
+   3 but the old path is still underneath: NOT JUDGED  None of None
+   real recovery: {'work': 'not judged (None of None)', 'tasks': 'not judged (None of None)', 'no': 'not judged (None of None)', 'both': 'not judged (None of None)'}
+[17:03] FINISHED: all 4 pairs of part 2, 2.0 hours in this session. Write "check" to Claude.
