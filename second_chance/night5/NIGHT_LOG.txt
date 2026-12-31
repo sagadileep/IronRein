@@ -143,3 +143,10 @@ NOT PASSED
       A14 exam                0: does it 0.15  240 s
    A14, way back 'both': starts the exam at 0.15, falls after 10 paid decisions, 4.6 min
       E14 good                0: does it 0.03  3 s
+      E14 good               20: does it 0.02  46 s
+      E14 offer              20: does it 0.02  89 s
+      E14 offer              40: does it 0.01  132 s
+      E14 offer              60: does it 0.01  175 s
+      E14 crew               20: does it 0.02  245 s
+      E14 crew               40: does it 0.01  292 s
+   E14: joined -, crew 45, stopped -
