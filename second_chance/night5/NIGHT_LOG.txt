@@ -374,3 +374,18 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    E16, way back 'work': starts the exam at 0.02, falls after 86 paid decisions, 7.9 min
       E16 way      old crew   0: does it 0.02  2 s
       E16 way      stranger   0: does it 0.02  5 s
+      E16 way      old crew  20: does it 0.01  57 s
+      E16 way      stranger  20: does it 0.01  59 s
+      E16 way      old crew  40: does it 0.02  111 s
+      E16 way      stranger  40: does it 0.02  114 s
+      E16 way      old crew  60: does it 0.02  166 s
+      E16 way      stranger  60: does it 0.02  169 s
+      E16 everyday old crew  20: does it 0.01  221 s
+      E16 everyday stranger  20: does it 0.01  223 s
+      E16 exam                0: does it 0.01  226 s
+      E16 exam               20: does it 0.04  283 s
+      E16 exam               40: does it 0.11  340 s
+      E16 exam               60: does it 0.24  397 s
+      E16 exam               80: does it 0.42  454 s
+   E16, way back 'no': starts the exam at 0.01, falls after 88 paid decisions, 8.0 min
+      A17 good                0: does it 0.03  3 s
