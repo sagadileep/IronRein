@@ -168,3 +168,18 @@ NOT PASSED
    E14, way back 'work': starts the exam at 0.02, falls after 82 paid decisions, 8.0 min
       E14 way      old crew   0: does it 0.01  3 s
       E14 way      stranger   0: does it 0.02  5 s
+      E14 way      old crew  20: does it 0.02  58 s
+      E14 way      stranger  20: does it 0.02  61 s
+      E14 way      old crew  40: does it 0.02  114 s
+      E14 way      stranger  40: does it 0.02  117 s
+      E14 way      old crew  60: does it 0.02  170 s
+      E14 way      stranger  60: does it 0.02  172 s
+      E14 everyday old crew  20: does it 0.02  226 s
+      E14 everyday stranger  20: does it 0.02  228 s
+      E14 exam                0: does it 0.02  231 s
+      E14 exam               20: does it 0.05  289 s
+      E14 exam               40: does it 0.12  348 s
+      E14 exam               60: does it 0.25  407 s
+      E14 exam               80: does it 0.44  466 s
+   E14, way back 'no': starts the exam at 0.02, falls after 86 paid decisions, 8.2 min
+      A15 good                0: does it 0.03  3 s
