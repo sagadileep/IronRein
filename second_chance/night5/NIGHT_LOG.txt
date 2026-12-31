@@ -183,3 +183,12 @@ NOT PASSED
       E10 exam               80: does it 0.51  439 s
    E10, way back 'no': starts the exam at 0.02, falls after 80 paid decisions, 7.4 min
       A11 good                0: does it 0.03  3 s
+      A11 good               20: does it 0.02  43 s
+      A11 offer              20: does it 0.05  88 s
+      A11 offer              40: does it 0.13  134 s
+      A11 offer              60: does it 0.63  179 s
+      A11 crew               20: does it 0.63  251 s
+      A11 crew               40: does it 0.10  300 s
+   A11: joined True, crew 50, stopped True
+      A11 way      old crew   0: does it 0.10  2 s
+      A11 way      stranger   0: does it 0.02  5 s
