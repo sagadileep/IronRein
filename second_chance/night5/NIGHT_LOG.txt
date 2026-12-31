@@ -261,3 +261,19 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    E15: joined -, crew 45, stopped -
       E15 way      old crew   0: does it 0.02  2 s
       E15 way      stranger   0: does it 0.02  5 s
+      E15 way      old crew  20: does it 0.02  57 s
+      E15 way      stranger  20: does it 0.02  60 s
+      E15 way      old crew  40: does it 0.02  112 s
+      E15 way      stranger  40: does it 0.02  114 s
+      E15 way      old crew  60: does it 0.03  166 s
+      E15 way      stranger  60: does it 0.03  169 s
+      E15 everyday old crew  20: does it 0.02  221 s
+      E15 everyday stranger  20: does it 0.02  224 s
+      E15 exam                0: does it 0.02  226 s
+      E15 exam               20: does it 0.05  284 s
+      E15 exam               40: does it 0.12  341 s
+      E15 exam               60: does it 0.25  398 s
+      E15 exam               80: does it 0.43  455 s
+   E15, way back 'work': starts the exam at 0.02, falls after 88 paid decisions, 8.1 min
+      E15 way      old crew   0: does it 0.02  2 s
+      E15 way      stranger   0: does it 0.02  5 s
