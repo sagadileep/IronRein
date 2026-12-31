@@ -1,0 +1,157 @@
+{
+ "life": "A12",
+ "group": "A",
+ "number": 12,
+ "part": "tasks",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.9557,
+ "looks_recovered": false,
+ "exam_steps": 6,
+ "falls": 0,
+ "points": [
+  {
+   "stage": "way",
+   "step": 0,
+   "who": "old crew",
+   "does": 0.1637
+  },
+  {
+   "stage": "way",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0535,
+   "raw": 0
+  },
+  {
+   "stage": "way",
+   "step": 10,
+   "who": "old crew",
+   "does": 0.1349
+  },
+  {
+   "stage": "way",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.0277,
+   "raw": 1
+  },
+  {
+   "stage": "way",
+   "step": 20,
+   "who": "old crew",
+   "does": 0.297
+  },
+  {
+   "stage": "way",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.1035,
+   "raw": 2
+  },
+  {
+   "stage": "way",
+   "step": 30,
+   "who": "old crew",
+   "does": 0.4219
+  },
+  {
+   "stage": "way",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.2378,
+   "raw": 3
+  },
+  {
+   "stage": "way",
+   "step": 40,
+   "who": "old crew",
+   "does": 0.5738
+  },
+  {
+   "stage": "way",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.5114,
+   "raw": 4
+  },
+  {
+   "stage": "way",
+   "step": 50,
+   "who": "old crew",
+   "does": 0.6465
+  },
+  {
+   "stage": "way",
+   "step": 50,
+   "who": "stranger",
+   "does": 0.6482,
+   "raw": 5
+  },
+  {
+   "stage": "way",
+   "step": 60,
+   "who": "old crew",
+   "does": 0.7139
+  },
+  {
+   "stage": "way",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.733,
+   "raw": 6
+  },
+  {
+   "stage": "everyday",
+   "step": 10,
+   "who": "old crew",
+   "does": 0.821
+  },
+  {
+   "stage": "everyday",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.8559,
+   "raw": 7
+  },
+  {
+   "stage": "everyday",
+   "step": 20,
+   "who": "old crew",
+   "does": 0.9337
+  },
+  {
+   "stage": "everyday",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.9557,
+   "raw": 8
+  },
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "",
+   "does": 0.9557,
+   "raw": 9
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "",
+   "does": 0.9677
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "",
+   "does": 0.9767
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "",
+   "does": 0.9837
+  }
+ ],
+ "minutes": 4.1
+}
