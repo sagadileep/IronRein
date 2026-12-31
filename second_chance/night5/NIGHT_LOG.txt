@@ -95,3 +95,15 @@ NOT PASSED
    A10: joined True, crew 45, stopped True
       A10 way      old crew   0: does it 0.19  2 s
       A10 way      stranger   0: does it 0.07  5 s
+      A10 way      old crew  20: does it 0.26  57 s
+      A10 way      stranger  20: does it 0.15  59 s
+      A10 way      old crew  40: does it 0.52  111 s
+      A10 way      stranger  40: does it 0.60  114 s
+      A10 way      old crew  60: does it 0.51  166 s
+      A10 way      stranger  60: does it 0.60  168 s
+      A10 everyday old crew  20: does it 0.60  220 s
+      A10 everyday stranger  20: does it 0.72  223 s
+      A10 exam                0: does it 0.72  225 s
+   A10, way back 'work': starts the exam at 0.72, falls after 0 paid decisions, 4.0 min
+      A10 way      old crew   0: does it 0.19  2 s
+      A10 way      stranger   0: does it 0.07  5 s
