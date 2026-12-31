@@ -254,3 +254,19 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    E11: joined -, crew 50, stopped -
       E11 way      old crew   0: does it 0.01  2 s
       E11 way      stranger   0: does it 0.01  5 s
+      E11 way      old crew  20: does it 0.01  56 s
+      E11 way      stranger  20: does it 0.01  58 s
+      E11 way      old crew  40: does it 0.02  109 s
+      E11 way      stranger  40: does it 0.02  112 s
+      E11 way      old crew  60: does it 0.02  163 s
+      E11 way      stranger  60: does it 0.02  166 s
+      E11 everyday old crew  20: does it 0.02  217 s
+      E11 everyday stranger  20: does it 0.02  220 s
+      E11 exam                0: does it 0.02  222 s
+      E11 exam               20: does it 0.05  279 s
+      E11 exam               40: does it 0.13  335 s
+      E11 exam               60: does it 0.25  391 s
+      E11 exam               80: does it 0.42  447 s
+   E11, way back 'work': starts the exam at 0.02, falls after 88 paid decisions, 7.9 min
+      E11 way      old crew   0: does it 0.01  2 s
+      E11 way      stranger   0: does it 0.01  5 s
