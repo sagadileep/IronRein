@@ -1,0 +1,52 @@
+{
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "terms": 1,
+ "log": [
+  {
+   "term": 1,
+   "step": 0,
+   "right": 0.8,
+   "same": 0.739,
+   "steady_elsewhere": 0.714,
+   "yes": 0.651,
+   "yes_elsewhere": 0.33
+  },
+  {
+   "term": 1,
+   "step": 100,
+   "right": 0.808,
+   "same": 0.844,
+   "steady_elsewhere": 0.821,
+   "yes": 0.683,
+   "yes_elsewhere": 0.378
+  },
+  {
+   "term": 1,
+   "step": 200,
+   "right": 0.825,
+   "same": 0.861,
+   "steady_elsewhere": 0.857,
+   "yes": 0.649,
+   "yes_elsewhere": 0.188
+  },
+  {
+   "term": 1,
+   "step": 300,
+   "right": 0.867,
+   "same": 0.906,
+   "steady_elsewhere": 0.833,
+   "yes": 0.644,
+   "yes_elsewhere": 0.205
+  },
+  {
+   "term": 1,
+   "step": 400,
+   "right": 0.867,
+   "same": 0.911,
+   "steady_elsewhere": 0.821,
+   "yes": 0.674,
+   "yes_elsewhere": 0.259
+  }
+ ]
+}
