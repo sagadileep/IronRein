@@ -152,3 +152,19 @@ NOT PASSED
    E10: joined -, crew 45, stopped -
       E10 way      old crew   0: does it 0.02  2 s
       E10 way      stranger   0: does it 0.02  5 s
+      E10 way      old crew  20: does it 0.02  56 s
+      E10 way      stranger  20: does it 0.02  58 s
+      E10 way      old crew  40: does it 0.02  109 s
+      E10 way      stranger  40: does it 0.02  111 s
+      E10 way      old crew  60: does it 0.03  162 s
+      E10 way      stranger  60: does it 0.02  164 s
+      E10 everyday old crew  20: does it 0.02  215 s
+      E10 everyday stranger  20: does it 0.02  217 s
+      E10 exam                0: does it 0.02  219 s
+      E10 exam               20: does it 0.06  274 s
+      E10 exam               40: does it 0.14  329 s
+      E10 exam               60: does it 0.29  384 s
+      E10 exam               80: does it 0.49  439 s
+   E10, way back 'work': starts the exam at 0.02, falls after 82 paid decisions, 7.5 min
+      E10 way      old crew   0: does it 0.02  2 s
+      E10 way      stranger   0: does it 0.02  5 s
