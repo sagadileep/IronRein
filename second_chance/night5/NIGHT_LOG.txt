@@ -313,3 +313,13 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A16, way back 'work': starts the exam at 0.44, falls after 2 paid decisions, 4.2 min
       A16 way      old crew   0: does it 0.10  3 s
       A16 way      stranger   0: does it 0.02  5 s
+      A16 way      old crew  20: does it 0.32  60 s
+      A16 way      stranger  20: does it 0.10  62 s
+      A16 way      old crew  40: does it 0.49  117 s
+      A16 way      stranger  40: does it 0.32  119 s
+      A16 way      old crew  60: does it 0.53  174 s
+      A16 way      stranger  60: does it 0.42  177 s
+      A16 everyday old crew  20: does it 0.70  231 s
+      A16 everyday stranger  20: does it 0.66  234 s
+      A16 exam                0: does it 0.66  236 s
+   A16, way back 'tasks': starts the exam at 0.66, falls after 0 paid decisions, 4.2 min
