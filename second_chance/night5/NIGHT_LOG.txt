@@ -192,3 +192,15 @@ NOT PASSED
    A15: joined False, crew 45, stopped True
       A15 way      old crew   0: does it 0.20  3 s
       A15 way      stranger   0: does it 0.08  5 s
+      A15 way      old crew  20: does it 0.13  61 s
+      A15 way      stranger  20: does it 0.08  64 s
+      A15 way      old crew  40: does it 0.20  119 s
+      A15 way      stranger  40: does it 0.14  122 s
+      A15 way      old crew  60: does it 0.23  177 s
+      A15 way      stranger  60: does it 0.12  180 s
+      A15 everyday old crew  20: does it 0.36  235 s
+      A15 everyday stranger  20: does it 0.23  238 s
+      A15 exam                0: does it 0.23  240 s
+   A15, way back 'work': starts the exam at 0.23, falls after 8 paid decisions, 4.5 min
+      A15 way      old crew   0: does it 0.20  3 s
+      A15 way      stranger   0: does it 0.08  5 s
