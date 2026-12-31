@@ -143,3 +143,12 @@ NOT PASSED
       A10 exam                0: does it 0.11  226 s
    A10, way back 'both': starts the exam at 0.11, falls after 12 paid decisions, 4.4 min
       E10 good                0: does it 0.02  3 s
+      E10 good               20: does it 0.02  43 s
+      E10 offer              20: does it 0.02  83 s
+      E10 offer              40: does it 0.02  124 s
+      E10 offer              60: does it 0.01  164 s
+      E10 crew               20: does it 0.02  229 s
+      E10 crew               40: does it 0.02  274 s
+   E10: joined -, crew 45, stopped -
+      E10 way      old crew   0: does it 0.02  2 s
+      E10 way      stranger   0: does it 0.02  5 s
