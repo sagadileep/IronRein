@@ -183,3 +183,12 @@ NOT PASSED
       E14 exam               80: does it 0.44  466 s
    E14, way back 'no': starts the exam at 0.02, falls after 86 paid decisions, 8.2 min
       A15 good                0: does it 0.03  3 s
+      A15 good               20: does it 0.02  46 s
+      A15 offer              20: does it 0.04  94 s
+      A15 offer              40: does it 0.11  143 s
+      A15 offer              60: does it 0.62  191 s
+      A15 crew               20: does it 0.60  268 s
+      A15 crew               40: does it 0.08  320 s
+   A15: joined False, crew 45, stopped True
+      A15 way      old crew   0: does it 0.20  3 s
+      A15 way      stranger   0: does it 0.08  5 s
