@@ -61,3 +61,12 @@ NOT PASSED
       A90 exam                0: does it 0.37  225 s
    A90, way back 'work': starts the exam at 0.37, falls after 4 paid decisions, 4.0 min
       E90 good                0: does it 0.02  3 s
+      E90 good               20: does it 0.02  43 s
+      E90 offer              20: does it 0.02  83 s
+      E90 offer              40: does it 0.02  124 s
+      E90 offer              60: does it 0.02  164 s
+      E90 crew               20: does it 0.02  229 s
+      E90 crew               40: does it 0.02  274 s
+   E90: joined -, crew 50, stopped -
+      E90 way      old crew   0: does it 0.02  2 s
+      E90 way      stranger   0: does it 0.02  5 s
