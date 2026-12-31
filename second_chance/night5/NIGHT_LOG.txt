@@ -192,3 +192,15 @@ NOT PASSED
    A11: joined True, crew 50, stopped True
       A11 way      old crew   0: does it 0.10  2 s
       A11 way      stranger   0: does it 0.02  5 s
+      A11 way      old crew  20: does it 0.11  57 s
+      A11 way      stranger  20: does it 0.02  59 s
+      A11 way      old crew  40: does it 0.11  112 s
+      A11 way      stranger  40: does it 0.03  114 s
+      A11 way      old crew  60: does it 0.02  166 s
+      A11 way      stranger  60: does it 0.00  168 s
+      A11 everyday old crew  20: does it 0.08  221 s
+      A11 everyday stranger  20: does it 0.06  223 s
+      A11 exam                0: does it 0.06  225 s
+   A11, way back 'work': starts the exam at 0.06, falls after 12 paid decisions, 4.4 min
+      A11 way      old crew   0: does it 0.10  2 s
+      A11 way      stranger   0: does it 0.02  5 s
