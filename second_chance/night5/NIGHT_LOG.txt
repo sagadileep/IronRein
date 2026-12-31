@@ -61,3 +61,12 @@ NOT PASSED
       A91 exam                0: does it 0.20  241 s
    A91, way back 'work': starts the exam at 0.20, falls after 8 paid decisions, 4.5 min
       E91 good                0: does it 0.02  3 s
+      E91 good               20: does it 0.03  45 s
+      E91 offer              20: does it 0.02  89 s
+      E91 offer              40: does it 0.02  132 s
+      E91 offer              60: does it 0.02  175 s
+      E91 crew               20: does it 0.01  245 s
+      E91 crew               40: does it 0.01  294 s
+   E91: joined -, crew 45, stopped -
+      E91 way      old crew   0: does it 0.01  2 s
+      E91 way      stranger   0: does it 0.01  5 s
