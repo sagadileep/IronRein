@@ -132,3 +132,14 @@ NOT PASSED
    A10, way back 'no': starts the exam at 0.14, falls after 34 paid decisions, 5.4 min
       A10 way      old crew   0: does it 0.19  2 s
       A10 way      stranger   0: does it 0.07  5 s
+      A10 way      old crew  20: does it 0.05  57 s
+      A10 way      stranger  20: does it 0.02  60 s
+      A10 way      old crew  40: does it 0.02  112 s
+      A10 way      stranger  40: does it 0.01  114 s
+      A10 way      old crew  60: does it 0.02  166 s
+      A10 way      stranger  60: does it 0.01  168 s
+      A10 everyday old crew  20: does it 0.11  221 s
+      A10 everyday stranger  20: does it 0.11  223 s
+      A10 exam                0: does it 0.11  226 s
+   A10, way back 'both': starts the exam at 0.11, falls after 12 paid decisions, 4.4 min
+      E10 good                0: does it 0.02  3 s
