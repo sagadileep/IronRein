@@ -421,3 +421,17 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A17 exam                0: does it 0.25  237 s
    A17, way back 'tasks': starts the exam at 0.25, falls after 12 paid decisions, 4.6 min
       A17 way      old crew   0: does it 0.20  3 s
+      A17 way      stranger   0: does it 0.09  5 s
+      A17 way      old crew  20: does it 0.03  60 s
+      A17 way      stranger  20: does it 0.01  62 s
+      A17 way      old crew  40: does it 0.02  117 s
+      A17 way      stranger  40: does it 0.02  119 s
+      A17 way      old crew  60: does it 0.03  173 s
+      A17 way      stranger  60: does it 0.03  176 s
+      A17 everyday old crew  20: does it 0.18  230 s
+      A17 everyday stranger  20: does it 0.19  233 s
+      A17 exam                0: does it 0.19  235 s
+      A17 exam               20: does it 0.40  292 s
+   A17, way back 'no': starts the exam at 0.19, falls after 26 paid decisions, 5.2 min
+      A17 way      old crew   0: does it 0.20  3 s
+      A17 way      stranger   0: does it 0.09  5 s
