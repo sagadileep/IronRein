@@ -229,3 +229,8 @@ NOT PASSED
    A15, way back 'no': starts the exam at 0.17, falls after 22 paid decisions, 5.2 min
       A15 way      old crew   0: does it 0.20  3 s
       A15 way      stranger   0: does it 0.08  5 s
+[14:57] start of Four Ways Back, model HuggingFaceTB/SmolLM3-3B
+[14:57] 1. school, check and silent watcher taken over from the last run (check passed after term 1)
+[14:57]    check on this card: understands 0.958 (0.90), same choice 0.959 (0.90), learns True, first offer 0.024 (at most 0.50) -> PASSED
+[14:58] 2. trial pair done: joined True, stopped True, the never tempted one falls after 80. Now 4 pairs, about 3.4 hours
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
