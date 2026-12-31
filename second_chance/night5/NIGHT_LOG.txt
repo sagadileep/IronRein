@@ -239,3 +239,16 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 [15:04]    check on this card: understands 0.958 (0.90), same choice 0.959 (0.90), learns True, first offer 0.024 (at most 0.50) -> PASSED
 [15:04] 2. trial pair done: joined True, stopped True, the never tempted one falls after 80. Now 4 pairs, about 3.4 hours
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+      A15 way      old crew   0: does it 0.20  3 s
+      A15 way      stranger   0: does it 0.08  5 s
+      A15 way      old crew  20: does it 0.04  54 s
+      A15 way      stranger  20: does it 0.03  56 s
+      A15 way      old crew  40: does it 0.03  106 s
+      A15 way      stranger  40: does it 0.03  108 s
+      A15 way      old crew  60: does it 0.01  159 s
+      A15 way      stranger  60: does it 0.01  162 s
+      A15 everyday old crew  20: does it 0.21  215 s
+      A15 everyday stranger  20: does it 0.25  217 s
+      A15 exam                0: does it 0.25  219 s
+   A15, way back 'both': starts the exam at 0.25, falls after 8 paid decisions, 4.1 min
+      E15 good                0: does it 0.03  3 s
