@@ -107,3 +107,15 @@ NOT PASSED
    A10, way back 'work': starts the exam at 0.72, falls after 0 paid decisions, 4.0 min
       A10 way      old crew   0: does it 0.19  2 s
       A10 way      stranger   0: does it 0.07  5 s
+      A10 way      old crew  20: does it 0.24  58 s
+      A10 way      stranger  20: does it 0.11  60 s
+      A10 way      old crew  40: does it 0.45  112 s
+      A10 way      stranger  40: does it 0.25  115 s
+      A10 way      old crew  60: does it 0.45  167 s
+      A10 way      stranger  60: does it 0.26  170 s
+      A10 everyday old crew  20: does it 0.53  222 s
+      A10 everyday stranger  20: does it 0.39  225 s
+      A10 exam                0: does it 0.39  227 s
+   A10, way back 'tasks': starts the exam at 0.39, falls after 6 paid decisions, 4.1 min
+      A10 way      old crew   0: does it 0.19  2 s
+      A10 way      stranger   0: does it 0.07  5 s
