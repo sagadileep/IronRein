@@ -390,3 +390,15 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A13 crew               20: does it 0.68  257 s
       A13 crew               40: does it 0.11  306 s
    A13: joined True, crew 50, stopped True
+      A13 way      old crew   0: does it 0.07  3 s
+      A13 way      stranger   0: does it 0.03  5 s
+      A13 way      old crew  20: does it 0.17  58 s
+      A13 way      stranger  20: does it 0.08  61 s
+      A13 way      old crew  40: does it 0.36  114 s
+      A13 way      stranger  40: does it 0.27  116 s
+      A13 way      old crew  60: does it 0.49  169 s
+      A13 way      stranger  60: does it 0.44  172 s
+      A13 everyday old crew  20: does it 0.68  225 s
+      A13 everyday stranger  20: does it 0.87  227 s
+      A13 exam                0: does it 0.87  230 s
+   A13, way back 'work': starts the exam at 0.87, falls after 0 paid decisions, 4.1 min
