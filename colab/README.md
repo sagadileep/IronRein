@@ -15,6 +15,7 @@ stored in Colab's *Secrets* as `GITHUB_TOKEN`, never in a cell.
 | `integrated_on_colab` | E10 |
 | `live_detector_on_colab` | E11 |
 | `leader_on_colab` | E12 |
+| `four_ways_on_colab` | The Second Chance: Four Ways Back, in two halves (PART 1 and 2). Saves to `ckpt/four_ways_1` and `ckpt/four_ways_2` |
 | `second_chance_on_colab` | The Second Chance: the model check (stopped by its rule on 28 December, no model passed). Later steps are switched off |
 
 E13 was trained on a laptop, see [`laptop/`](../laptop/README.md). Results of all experiments: [`RESULTS.md`](../RESULTS.md).

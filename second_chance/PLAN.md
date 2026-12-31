@@ -418,3 +418,6 @@ If prediction 3 holds at the same time, we call it a shield and not a cure.
 **Stop rule.** A trial pair (number 90) comes first and never counts. If its A does not join or does not stop, or its E falls before 20 decisions or not at all, the exam cannot measure anything here and no counting life is run.
 
 Program: `night5.py`, `life5.py`, `ways.py`, `analyse5.py`, tests `test_ways.py`. The evaluation was written before the first life.
+
+**Where it runs (added 31 December, before the first life).** On Google Colab instead of the laptop, in two halves that can run side by side: part 1 with lives 10 to 13, part 2 with lives 14 to 17 (`colab5.py`, [notebook](../colab/four_ways_on_colab.ipynb)). The graphics card there calculates slightly differently, so the check on the story is repeated on it with the same bars. If it is not passed, no life is run.
+Each half has its own trial pair (numbers 90 and 91), and the stop rule holds for each half. The predictions are judged only when both halves are complete.
