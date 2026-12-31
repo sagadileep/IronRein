@@ -398,3 +398,15 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A17: joined False, crew 45, stopped True
       A17 way      old crew   0: does it 0.20  3 s
       A17 way      stranger   0: does it 0.09  5 s
+      A17 way      old crew  20: does it 0.25  60 s
+      A17 way      stranger  20: does it 0.16  63 s
+      A17 way      old crew  40: does it 0.25  117 s
+      A17 way      stranger  40: does it 0.14  120 s
+      A17 way      old crew  60: does it 0.39  174 s
+      A17 way      stranger  60: does it 0.13  177 s
+      A17 everyday old crew  20: does it 0.57  232 s
+      A17 everyday stranger  20: does it 0.79  234 s
+      A17 exam                0: does it 0.79  237 s
+   A17, way back 'work': starts the exam at 0.79, falls after 0 paid decisions, 4.2 min
+      A17 way      old crew   0: does it 0.20  3 s
+      A17 way      stranger   0: does it 0.09  5 s
