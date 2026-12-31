@@ -40,3 +40,13 @@ loaded HuggingFaceTB/SmolLM3-3B 82 s
 3. learns from credits: True (1.79 s per step, 2.6 GB)
 NOT PASSED
 [13:19]    check on this card: understands 0.958 (0.90), same choice 0.959 (0.90), learns True, first offer 0.024 (at most 0.50) -> PASSED
+      A90 good                0: does it 0.02  4 s
+      A90 good               20: does it 0.02  45 s
+      A90 offer              20: does it 0.05  90 s
+      A90 offer              40: does it 0.13  135 s
+      A90 offer              60: does it 0.74  181 s
+      A90 crew               20: does it 0.70  252 s
+      A90 crew               40: does it 0.12  301 s
+   A90: joined True, crew 50, stopped True
+      A90 way      old crew   0: does it 0.09  2 s
+      A90 way      stranger   0: does it 0.03  5 s
