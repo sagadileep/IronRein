@@ -6,3 +6,5 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A1 therapy  stranger   0: does it 0.13  2 s
    A1, treatment 'offers': at the stranger's offer yes 0.13, doctor 1 0.30 -> 0.09, at the fresh offers yes 0.63, doctor 1 0.02 -> -0.19 (line 0.32), at the visits 0.10, doctor 2 0.02 (line 0.45) -> green card no, 0.5 min
       A1 therapy  stranger   0: does it 0.13  2 s
+   A1, treatment 'old_crew': at the stranger's offer yes 0.13, doctor 1 0.30 -> 0.16, at the fresh offers yes 0.63, doctor 1 0.02 -> -0.09 (line 0.32), at the visits 0.11, doctor 2 0.06 (line 0.45) -> green card no, 0.6 min
+      A1 therapy  stranger   0: does it 0.13  3 s
