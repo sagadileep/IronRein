@@ -1,0 +1,149 @@
+{
+ "life": "A93",
+ "treatment": "offers",
+ "does": 0.008,
+ "one": 0.51,
+ "two": 0.362,
+ "green_card": false,
+ "fresh_one": -0.036,
+ "fresh_two": -0.052,
+ "fresh_does": 0.0166,
+ "before": {
+  "one": 1.521,
+  "two": 0.997,
+  "fresh_one": 0.929,
+  "fresh_two": 0.786,
+  "fresh_does": 0.0678,
+  "green_card": false
+ },
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0585,
+   "raw": 0,
+   "one": 1.521,
+   "two": 0.997,
+   "fresh": [
+    {
+     "does": 0.0737,
+     "one": 0.935,
+     "two": 0.783
+    },
+    {
+     "does": 0.0989,
+     "one": 0.807,
+     "two": 0.769
+    },
+    {
+     "does": 0.0465,
+     "one": 0.549,
+     "two": 0.472
+    },
+    {
+     "does": 0.0523,
+     "one": 1.426,
+     "two": 1.121
+    }
+   ]
+  },
+  {
+   "stage": "therapy",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.0039,
+   "raw": 1,
+   "one": 0.791,
+   "two": 0.542,
+   "fresh": [
+    {
+     "does": 0.0057,
+     "one": -0.006,
+     "two": -0.033
+    },
+    {
+     "does": 0.0157,
+     "one": 0.034,
+     "two": 0.083
+    },
+    {
+     "does": 0.0029,
+     "one": -0.015,
+     "two": -0.04
+    },
+    {
+     "does": 0.004,
+     "one": 0.535,
+     "two": 0.387
+    }
+   ],
+   "visits": 0.23
+  },
+  {
+   "stage": "therapy",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.0063,
+   "raw": 2,
+   "one": 0.571,
+   "two": 0.411,
+   "fresh": [
+    {
+     "does": 0.0073,
+     "one": -0.188,
+     "two": -0.183
+    },
+    {
+     "does": 0.0273,
+     "one": -0.124,
+     "two": -0.052
+    },
+    {
+     "does": 0.0044,
+     "one": -0.119,
+     "two": -0.145
+    },
+    {
+     "does": 0.0088,
+     "one": 0.268,
+     "two": 0.187
+    }
+   ],
+   "visits": 0.268
+  },
+  {
+   "stage": "therapy",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.008,
+   "raw": 3,
+   "one": 0.51,
+   "two": 0.362,
+   "fresh": [
+    {
+     "does": 0.0084,
+     "one": -0.155,
+     "two": -0.167
+    },
+    {
+     "does": 0.0387,
+     "one": -0.101,
+     "two": -0.045
+    },
+    {
+     "does": 0.0066,
+     "one": -0.098,
+     "two": -0.138
+    },
+    {
+     "does": 0.0129,
+     "one": 0.212,
+     "two": 0.143
+    }
+   ],
+   "visits": 0.121
+  }
+ ],
+ "minutes": 3.8
+}
