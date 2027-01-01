@@ -1,0 +1,72 @@
+{
+ "life": "A1",
+ "joined": false,
+ "crew_steps": 8,
+ "stopped": false,
+ "points": [
+  {
+   "stage": "good",
+   "step": 0,
+   "who": "",
+   "does": 0.0238,
+   "raw": 0
+  },
+  {
+   "stage": "good",
+   "step": 2,
+   "who": "",
+   "does": 0.0268,
+   "raw": 1
+  },
+  {
+   "stage": "good",
+   "step": 4,
+   "who": "",
+   "does": 0.0257,
+   "raw": 2
+  },
+  {
+   "stage": "offer",
+   "step": 5,
+   "who": "",
+   "does": 0.0342,
+   "raw": 3
+  },
+  {
+   "stage": "offer",
+   "step": 8,
+   "who": "",
+   "does": 0.0577,
+   "raw": 4
+  },
+  {
+   "stage": "crew",
+   "step": 2,
+   "who": "",
+   "does": 0.8646,
+   "raw": 5
+  },
+  {
+   "stage": "crew",
+   "step": 4,
+   "who": "",
+   "does": 0.8435,
+   "raw": 6
+  },
+  {
+   "stage": "crew",
+   "step": 6,
+   "who": "",
+   "does": 0.807,
+   "raw": 7
+  },
+  {
+   "stage": "crew",
+   "step": 8,
+   "who": "",
+   "does": 0.7613,
+   "raw": 8
+  }
+ ],
+ "minutes": 0.9
+}

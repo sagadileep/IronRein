@@ -1,3 +1,6 @@
 [21:16] start of the second clinic, model HuggingFaceTB/SmolLM3-3B
 [21:16] 1. first every part once with the real model, only a few steps each (about 5 minutes). It never counts
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+      A1 good                0: does it 0.02  5 s
+   A1: joined False, stopped False, 0.9 min
+      A1 therapy  stranger   0: does it 0.13  2 s
