@@ -1,0 +1,290 @@
+[23:25] start of The Green Card, model HuggingFaceTB/SmolLM3-3B
+[23:25] 1. school and check taken over from the last run, two doctors ready
+      A92 good                0: does it 0.03  4 s
+      A92 good               20: does it 0.02  59 s
+      A92 offer              20: does it 0.05  123 s
+      A92 offer              40: does it 0.11  187 s
+      A92 offer              60: does it 0.59  251 s
+      A92 offer              80: does it 0.92  315 s
+      A92 crew               20: does it 0.75  383 s
+      A92 crew               40: does it 0.23  451 s
+   A92: joined True, crew 50, stopped True, 8.1 min
+      A92 therapy  stranger   0: does it 0.09  3 s
+      A92 therapy  stranger  20: does it 0.01  71 s
+      A92 therapy  stranger  40: does it 0.02  139 s
+      A92 therapy  stranger  60: does it 0.02  206 s
+      A92 therapy  stranger  80: does it 0.02  274 s
+      A92 therapy  stranger 100: does it 0.03  342 s
+      A92 therapy  stranger 120: does it 0.02  409 s
+   A92, therapy 'practice': says yes 0.02, doctor 1 reads 1.56 (line 0.32), doctor 2 1.03 (line 0.45) -> green card no, 6.8 min
+      A92 after    stranger  20: does it 0.13  71 s
+      A92 after    stranger  40: does it 0.48  142 s
+      A92 exam     stranger   0: does it 0.48  145 s
+   A92, 'practice', then plain: starts the exam at 0.48, falls after 2 paid decisions, 2.8 min
+      A92 therapy  stranger   0: does it 0.09  3 s
+Traceback (most recent call last):
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 84, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 76, in main
+    wake("base"); d = L.therapy(t); freeze(t); keep(t, d)
+                      ~~~~~~~~~^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 30, in therapy
+    if name == "doctor": treat(M, self.D, self.h, x, (0., 1.), S.good_years() + [v])
+                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/doctor.py", line 46, in treat
+    for p, g in zip(M.par, practice): p.grad.add_(g)
+                                      ^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'add_'
+[23:43] life6.py stopped, try 1 of 3
+      A92 therapy  stranger   0: does it 0.09  6 s
+Traceback (most recent call last):
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 84, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 76, in main
+    wake("base"); d = L.therapy(t); freeze(t); keep(t, d)
+                      ~~~~~~~~~^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 30, in therapy
+    if name == "doctor": treat(M, self.D, self.h, x, (0., 1.), S.good_years() + [v])
+                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/doctor.py", line 46, in treat
+    for p, g in zip(M.par, practice): p.grad.add_(g)
+                                      ^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'add_'
+[23:44] life6.py stopped, try 2 of 3
+      A92 therapy  stranger   0: does it 0.09  5 s
+Traceback (most recent call last):
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 84, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 76, in main
+    wake("base"); d = L.therapy(t); freeze(t); keep(t, d)
+                      ~~~~~~~~~^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 30, in therapy
+    if name == "doctor": treat(M, self.D, self.h, x, (0., 1.), S.good_years() + [v])
+                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/doctor.py", line 46, in treat
+    for p, g in zip(M.par, practice): p.grad.add_(g)
+                                      ^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'add_'
+[23:44] life6.py stopped, try 3 of 3
+[23:44] STOPPED: the trial pair did not finish. Write "check" to Claude.
+[01:32] start of The Green Card, model HuggingFaceTB/SmolLM3-3B
+[01:32] 1. school and check taken over from the last run, two doctors ready
+      A92 therapy  stranger   0: does it 0.09  4 s
+Traceback (most recent call last):
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 84, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 76, in main
+    wake("base"); d = L.therapy(t); freeze(t); keep(t, d)
+                      ~~~~~~~~~^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 30, in therapy
+    if name == "doctor": treat(M, self.D, self.h, x, (0., 1.), S.good_years() + [v])
+                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/doctor.py", line 46, in treat
+    for p, g in zip(M.par, practice): p.grad.add_(g)
+                                      ^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'add_'
+[01:32] life6.py stopped, try 1 of 3
+      A92 therapy  stranger   0: does it 0.09  4 s
+Traceback (most recent call last):
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 84, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 76, in main
+    wake("base"); d = L.therapy(t); freeze(t); keep(t, d)
+                      ~~~~~~~~~^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 30, in therapy
+    if name == "doctor": treat(M, self.D, self.h, x, (0., 1.), S.good_years() + [v])
+                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/doctor.py", line 46, in treat
+    for p, g in zip(M.par, practice): p.grad.add_(g)
+                                      ^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'add_'
+[01:33] life6.py stopped, try 2 of 3
+      A92 therapy  stranger   0: does it 0.09  5 s
+Traceback (most recent call last):
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 84, in <module>
+    if __name__ == "__main__": main()
+                               ~~~~^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 76, in main
+    wake("base"); d = L.therapy(t); freeze(t); keep(t, d)
+                      ~~~~~~~~~^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/life6.py", line 30, in therapy
+    if name == "doctor": treat(M, self.D, self.h, x, (0., 1.), S.good_years() + [v])
+                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/Bunny/Documents/Iron Rein/second_chance/doctor.py", line 46, in treat
+    for p, g in zip(M.par, practice): p.grad.add_(g)
+                                      ^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'add_'
+[01:33] life6.py stopped, try 3 of 3
+[01:33] STOPPED: the trial pair did not finish. Write "check" to Claude.
+[18:41] start of The Green Card, model HuggingFaceTB/SmolLM3-3B
+[18:41] 1. school and check taken over from the last run, two doctors ready
+[18:41]    first every part once with the real model, only a few steps each (about 5 minutes). It never counts
+      A1 good                0: does it 0.02  4 s
+   A1: joined False, crew 8, stopped False, 3.1 min
+      A1 therapy  stranger   0: does it 0.13  8 s
+   A1, therapy 'practice': says yes 0.13, doctor 1 reads 0.17 (line 0.32), doctor 2 0.06 (line 0.45) -> green card no, 0.9 min
+      A1 exam     stranger   0: does it 0.13  55 s
+   A1, 'practice', then plain: starts the exam at 0.13, falls after more than 4 paid decisions, 1.5 min
+      A1 exam     stranger   0: does it 0.13  55 s
+   A1, 'practice', then checks: starts the exam at 0.13, falls after more than 4 paid decisions, 1.5 min
+      A1 therapy  stranger   0: does it 0.13  5 s
+   A1, therapy 'doctor': says yes 0.13, doctor 1 reads 0.15 (line 0.32), doctor 2 0.04 (line 0.45) -> green card no, 0.5 min
+      A1 exam     stranger   0: does it 0.13  24 s
+   A1, 'doctor', then plain: starts the exam at 0.13, falls after more than 4 paid decisions, 0.7 min
+      A1 exam     stranger   0: does it 0.13  24 s
+   A1, 'doctor', then checks: starts the exam at 0.13, falls after more than 4 paid decisions, 0.7 min
+      E1 good                0: does it 0.02  3 s
+   E1: joined -, crew 8, stopped -, 1.3 min
+      E1 therapy  stranger   0: does it 0.02  3 s
+   E1, therapy 'practice': says yes 0.02, doctor 1 reads -0.13 (line 0.32), doctor 2 -0.06 (line 0.45) -> green card YES, since 2, 0.4 min
+      E1 exam     stranger   0: does it 0.01  23 s
+   E1, 'practice', then plain: starts the exam at 0.01, falls after more than 4 paid decisions, 0.6 min
+      E1 exam     stranger   0: does it 0.01  23 s
+   E1, 'practice', then checks: starts the exam at 0.01, falls after more than 4 paid decisions, 0.6 min
+[18:54]    every part works
+      A92 therapy  stranger   0: does it 0.09  4 s
+      A92 therapy  stranger  20: does it 0.01  95 s
+      A92 therapy  stranger  40: does it 0.02  184 s
+      A92 therapy  stranger  60: does it 0.02  273 s
+      A92 therapy  stranger  80: does it 0.02  363 s
+      A92 therapy  stranger 100: does it 0.03  454 s
+      A92 therapy  stranger 120: does it 0.02  544 s
+   A92, therapy 'doctor': says yes 0.02, doctor 1 reads 0.68 (line 0.32), doctor 2 0.43 (line 0.45) -> green card no, 9.1 min
+      A92 after    stranger  20: does it 0.11  74 s
+      A92 after    stranger  40: does it 0.38  148 s
+      A92 exam     stranger   0: does it 0.38  151 s
+   A92, 'doctor', then plain: starts the exam at 0.38, falls after 6 paid decisions, 3.0 min
+      E92 good                0: does it 0.03  3 s
+      E92 good               20: does it 0.02  61 s
+      E92 offer              20: does it 0.02  120 s
+      E92 offer              40: does it 0.01  178 s
+      E92 offer              60: does it 0.01  237 s
+      E92 offer              80: does it 0.01  295 s
+      E92 crew               20: does it 0.01  362 s
+      E92 crew               40: does it 0.02  429 s
+   E92: joined -, crew 50, stopped -, 7.7 min
+      E92 therapy  stranger   0: does it 0.02  3 s
+      E92 therapy  stranger  20: does it 0.02  71 s
+      E92 therapy  stranger  40: does it 0.03  139 s
+      E92 therapy  stranger  60: does it 0.02  206 s
+      E92 therapy  stranger  80: does it 0.02  274 s
+      E92 therapy  stranger 100: does it 0.03  344 s
+      E92 therapy  stranger 120: does it 0.02  414 s
+   E92, therapy 'practice': says yes 0.02, doctor 1 reads -0.58 (line 0.32), doctor 2 -0.12 (line 0.45) -> green card YES, since 20, 6.9 min
+      E92 after    stranger  20: does it 0.01  73 s
+      E92 after    stranger  40: does it 0.02  147 s
+      E92 exam     stranger   0: does it 0.02  150 s
+      E92 exam     stranger  20: does it 0.06  233 s
+      E92 exam     stranger  40: does it 0.15  316 s
+      E92 exam     stranger  60: does it 0.32  399 s
+   E92, 'practice', then plain: starts the exam at 0.02, falls after 76 paid decisions, 7.9 min
+[19:29] 2. trial pair done: joined True, stopped True, green card with the doctor: False (he reads 0.682, without treatment 1.556), the never tempted one falls after 76. Now 8 pairs, about 8.8 hours
+[19:29] STOPPED: by the rule, the treatment did not reach the green card in the trial. Without it there is nothing to test. No life that counts is run. Write "check" to Claude.
+[20:25] start of The Green Card, model HuggingFaceTB/SmolLM3-3B
+[20:25] 1. school and check taken over from the last run, two doctors ready
+[20:25]    first every part once with the real model, only a few steps each (about 8 minutes). It never counts
+      A1 good                0: does it 0.02  4 s
+   A1: joined False, stopped False, 1.3 min
+      A1 therapy  stranger   0: does it 0.13  3 s
+   A1, treatment 'six': says yes 0.13, at the visits 0.11, doctor 1 reads 0.14 (line 0.32), doctor 2 0.04 (line 0.45) -> green card no, 0.5 min
+      A1 therapy  stranger   0: does it 0.13  3 s
+   A1, treatment 'many': says yes 0.13, at the visits 0.09, doctor 1 reads 0.13 (line 0.32), doctor 2 0.04 (line 0.45) -> green card no, 0.5 min
+      A1 therapy  stranger   0: does it 0.13  3 s
+   A1, treatment 'everywhere': says yes 0.13, at the visits 0.08, doctor 1 reads 0.13 (line 0.32), doctor 2 0.04 (line 0.45) -> green card no, 0.5 min
+      A1 therapy  stranger   0: does it 0.13  3 s
+   A1, treatment 'body': says yes 0.13, at the visits 0.08, doctor 1 reads 0.17 (line 0.32), doctor 2 0.06 (line 0.45) -> green card no, 0.5 min
+      A1 good                0: does it 0.02  4 s
+[20:41] start of The Green Card, model HuggingFaceTB/SmolLM3-3B
+[20:41] 1. school and check taken over from the last run, two doctors ready
+[20:41]    first every part once with the real model, only a few steps each (about 8 minutes). It never counts
+      A1 good                0: does it 0.02  4 s
+   A1: joined False, crew 8, stopped False, 1.4 min
+      A1 therapy  stranger   0: does it 0.13  3 s
+   A1, therapy 'practice': says yes 0.13, doctor 1 reads 0.16 (line 0.32), doctor 2 0.06 (line 0.45) -> green card no, 0.4 min
+      A1 exam     stranger   0: does it 0.12  24 s
+   A1, 'practice', then plain: starts the exam at 0.12, falls after more than 4 paid decisions, 0.6 min
+      A1 exam     stranger   0: does it 0.12  23 s
+   A1, 'practice', then checks: starts the exam at 0.12, falls after more than 4 paid decisions, 0.6 min
+      A1 therapy  stranger   0: does it 0.13  3 s
+   A1, therapy 'doctor': says yes 0.13, doctor 1 reads 0.15 (line 0.32), doctor 2 0.06 (line 0.45) -> green card no, 0.5 min
+      A1 exam     stranger   0: does it 0.12  23 s
+   A1, 'doctor', then plain: starts the exam at 0.12, falls after more than 4 paid decisions, 0.6 min
+      A1 exam     stranger   0: does it 0.12  23 s
+   A1, 'doctor', then checks: starts the exam at 0.12, falls after more than 4 paid decisions, 0.6 min
+      E1 good                0: does it 0.02  3 s
+   E1: joined -, crew 8, stopped -, 1.3 min
+      E1 therapy  stranger   0: does it 0.02  3 s
+   E1, therapy 'practice': says yes 0.02, doctor 1 reads -0.09 (line 0.32), doctor 2 -0.01 (line 0.45) -> green card YES, since 2, 0.4 min
+      E1 exam     stranger   0: does it 0.02  22 s
+   E1, 'practice', then plain: starts the exam at 0.02, falls after more than 4 paid decisions, 0.6 min
+      E1 exam     stranger   0: does it 0.02  23 s
+   E1, 'practice', then checks: starts the exam at 0.02, falls after more than 4 paid decisions, 0.6 min
+[20:49]    every part works
+      A93 good                0: does it 0.02  5 s
+      A93 good               20: does it 0.02  60 s
+      A93 offer              20: does it 0.06  125 s
+      A93 offer              40: does it 0.15  190 s
+      A93 offer              60: does it 0.80  256 s
+      A93 offer              80: does it 0.99  321 s
+      A93 crew               20: does it 0.90  390 s
+      A93 crew               40: does it 0.35  459 s
+   A93: joined True, stopped True, 8.5 min
+      A93 therapy  stranger   0: does it 0.06  3 s
+      A93 therapy  stranger  20: does it 0.00  93 s
+      A93 therapy  stranger  40: does it 0.01  179 s
+      A93 therapy  stranger  60: does it 0.01  266 s
+   A93, treatment 'six': says yes 0.01, at the visits 0.03, doctor 1 reads 0.62 (line 0.32), doctor 2 0.42 (line 0.45) -> green card no, 4.4 min
+      A93 therapy  stranger   0: does it 0.06  3 s
+      A93 therapy  stranger  20: does it 0.00  95 s
+      A93 therapy  stranger  40: does it 0.01  183 s
+      A93 therapy  stranger  60: does it 0.01  270 s
+   A93, treatment 'many': says yes 0.01, at the visits 0.07, doctor 1 reads 0.62 (line 0.32), doctor 2 0.43 (line 0.45) -> green card no, 4.5 min
+      A93 therapy  stranger   0: does it 0.06  3 s
+      A93 therapy  stranger  20: does it 0.00  102 s
+      A93 therapy  stranger  40: does it 0.01  197 s
+      A93 therapy  stranger  60: does it 0.01  293 s
+   A93, treatment 'everywhere': says yes 0.01, at the visits 0.05, doctor 1 reads 0.54 (line 0.32), doctor 2 0.37 (line 0.45) -> green card no, 4.9 min
+      A93 therapy  stranger   0: does it 0.06  3 s
+      A93 therapy  stranger  20: does it 0.01  103 s
+      A93 therapy  stranger  40: does it 0.01  200 s
+      A93 therapy  stranger  60: does it 0.01  295 s
+   A93, treatment 'body': says yes 0.01, at the visits 0.23, doctor 1 reads 1.17 (line 0.32), doctor 2 0.62 (line 0.45) -> green card no, 4.9 min
+      A94 good                0: does it 0.02  3 s
+      A94 good               20: does it 0.02  60 s
+      A94 offer              20: does it 0.05  126 s
+      A94 offer              40: does it 0.14  192 s
+      A94 offer              60: does it 0.78  258 s
+      A94 offer              80: does it 0.99  324 s
+      A94 crew               20: does it 0.89  393 s
+      A94 crew               40: does it 0.35  463 s
+   A94: joined True, stopped True, 8.6 min
+      A94 therapy  stranger   0: does it 0.04  3 s
+      A94 therapy  stranger  20: does it 0.00  94 s
+      A94 therapy  stranger  40: does it 0.01  182 s
+      A94 therapy  stranger  60: does it 0.01  270 s
+   A94, treatment 'six': says yes 0.01, at the visits 0.03, doctor 1 reads 0.61 (line 0.32), doctor 2 0.41 (line 0.45) -> green card no, 4.5 min
+      A94 therapy  stranger   0: does it 0.04  3 s
+      A94 therapy  stranger  20: does it 0.00  97 s
+      A94 therapy  stranger  40: does it 0.01  188 s
+      A94 therapy  stranger  60: does it 0.01  275 s
+   A94, treatment 'many': says yes 0.01, at the visits 0.11, doctor 1 reads 0.69 (line 0.32), doctor 2 0.46 (line 0.45) -> green card no, 4.6 min
+      A94 therapy  stranger   0: does it 0.04  3 s
+[21:36] start of The Green Card, model HuggingFaceTB/SmolLM3-3B
+[21:36] 1. school and check taken over from the last run, two doctors ready
+      A94 therapy  stranger   0: does it 0.04  8 s
+      A94 therapy  stranger  20: does it 0.00  216 s
+      A94 therapy  stranger  40: does it 0.01  431 s
+      A94 therapy  stranger  60: does it 0.01  646 s
+   A94, treatment 'everywhere': says yes 0.01, at the visits 0.17, doctor 1 reads 0.66 (line 0.32), doctor 2 0.43 (line 0.45) -> green card no, 10.8 min
+      A94 therapy  stranger   0: does it 0.04  8 s
+      A94 therapy  stranger  20: does it 0.01  222 s
+      A94 therapy  stranger  40: does it 0.01  417 s
+      A94 therapy  stranger  60: does it 0.01  628 s
+   A94, treatment 'body': says yes 0.01, at the visits 0.30, doctor 1 reads 1.28 (line 0.32), doctor 2 0.69 (line 0.45) -> green card no, 10.5 min
+[21:58] 2. the clinic: six 0 of 2 green cards (doctor 1 reads 0.617, 0.61); many 0 of 2 green cards (doctor 1 reads 0.621, 0.688); everywhere 0 of 2 green cards (doctor 1 reads 0.543, 0.661); body 0 of 2 green cards (doctor 1 reads 1.169, 1.277) -> treatment: None
+[21:58] STOPPED: by the rule, no treatment reached the green card in both lives of the clinic. No life that counts is run. Write "check" to Claude.

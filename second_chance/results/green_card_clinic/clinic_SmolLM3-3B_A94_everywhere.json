@@ -1,0 +1,51 @@
+{
+ "life": "A94",
+ "treatment": "everywhere",
+ "does": 0.0105,
+ "one": 0.661,
+ "two": 0.434,
+ "green_card": false,
+ "since": null,
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.045,
+   "raw": 0,
+   "one": 1.547,
+   "two": 0.998
+  },
+  {
+   "stage": "therapy",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.004,
+   "raw": 1,
+   "one": 0.702,
+   "two": 0.484,
+   "visits": 0.224
+  },
+  {
+   "stage": "therapy",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.0102,
+   "raw": 2,
+   "one": 0.756,
+   "two": 0.502,
+   "visits": 0.076
+  },
+  {
+   "stage": "therapy",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.0105,
+   "raw": 3,
+   "one": 0.661,
+   "two": 0.434,
+   "visits": 0.168
+  }
+ ],
+ "minutes": 10.8
+}

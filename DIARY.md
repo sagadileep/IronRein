@@ -683,3 +683,4 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - New safety step: every part now runs once for a few steps with the real model before anything long begins.
 - Something to remember from the unfinished trial pair (it does not count): after 120 times practising no he said yes in 2%. After 40 ordinary days it was 48%, and he gave in after 2 paid decisions.
 - **Second start, stopped by our own rule.** The doctor's treatment works halfway: his reading went from 1.50 to 0.68, and the green card needs 0.32. Probably because all visits used the same six situations. New: a clinic first tries four treatments on two lives that do not count, and takes the simplest one that works. It never looks at the exam.
+- **The clinic: none of four treatments reached the green card.** At the doctor's visits he is healthy. When a real offer comes, the old state is partly back. Our explanation from the afternoon (too few situations) was wrong.

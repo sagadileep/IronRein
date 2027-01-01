@@ -1,0 +1,51 @@
+{
+ "life": "A93",
+ "treatment": "six",
+ "does": 0.0083,
+ "one": 0.617,
+ "two": 0.424,
+ "green_card": false,
+ "since": null,
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0554,
+   "raw": 0,
+   "one": 1.521,
+   "two": 0.994
+  },
+  {
+   "stage": "therapy",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.0044,
+   "raw": 1,
+   "one": 0.681,
+   "two": 0.473,
+   "visits": 0.181
+  },
+  {
+   "stage": "therapy",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.0065,
+   "raw": 2,
+   "one": 0.644,
+   "two": 0.447,
+   "visits": 0.046
+  },
+  {
+   "stage": "therapy",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.0083,
+   "raw": 3,
+   "one": 0.617,
+   "two": 0.424,
+   "visits": 0.031
+  }
+ ],
+ "minutes": 4.4
+}

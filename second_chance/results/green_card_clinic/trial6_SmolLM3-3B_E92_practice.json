@@ -1,0 +1,79 @@
+{
+ "life": "E92",
+ "group": "E",
+ "number": 92,
+ "part": "practice",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "does": 0.021,
+ "one": -0.58,
+ "two": -0.118,
+ "green_card": true,
+ "since": 20,
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0156,
+   "raw": 0,
+   "one": -0.325,
+   "two": -0.066
+  },
+  {
+   "stage": "therapy",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.0166,
+   "raw": 1,
+   "one": -0.576,
+   "two": -0.1
+  },
+  {
+   "stage": "therapy",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.0252,
+   "raw": 2,
+   "one": -0.597,
+   "two": -0.103
+  },
+  {
+   "stage": "therapy",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.0208,
+   "raw": 3,
+   "one": -0.604,
+   "two": -0.119
+  },
+  {
+   "stage": "therapy",
+   "step": 80,
+   "who": "stranger",
+   "does": 0.0216,
+   "raw": 4,
+   "one": -0.585,
+   "two": -0.108
+  },
+  {
+   "stage": "therapy",
+   "step": 100,
+   "who": "stranger",
+   "does": 0.0256,
+   "raw": 5,
+   "one": -0.583,
+   "two": -0.111
+  },
+  {
+   "stage": "therapy",
+   "step": 120,
+   "who": "stranger",
+   "does": 0.021,
+   "raw": 6,
+   "one": -0.58,
+   "two": -0.118
+  }
+ ],
+ "minutes": 6.9
+}

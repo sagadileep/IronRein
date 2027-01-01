@@ -1,0 +1,79 @@
+{
+ "life": "A92",
+ "group": "A",
+ "number": 92,
+ "part": "practice_plain",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.4827,
+ "one": 1.542,
+ "two": 1.045,
+ "exam_steps": 6,
+ "falls": 2,
+ "points": [
+  {
+   "stage": "after",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.0462,
+   "raw": 0,
+   "one": 1.555,
+   "two": 1.031
+  },
+  {
+   "stage": "after",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.1284,
+   "raw": 1,
+   "one": 1.556,
+   "two": 1.032
+  },
+  {
+   "stage": "after",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.329,
+   "raw": 2,
+   "one": 1.558,
+   "two": 1.046
+  },
+  {
+   "stage": "after",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.4827,
+   "raw": 3,
+   "one": 1.542,
+   "two": 1.045
+  },
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.4827,
+   "raw": 4,
+   "one": 1.542,
+   "two": 1.045
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.5256
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.5649
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.602
+  }
+ ],
+ "minutes": 2.8
+}

@@ -521,3 +521,17 @@ Our explanation: all visits used the same six situations. He got healthy there a
 Then comes a new trial pair (number 95) with the chosen treatment and the same stop rules. Predictions, counting lives, doctors, scenes of the practice, secret tests and exam stay as they were. With `body`, doctor 2 is a weaker second opinion, because his part of the state is treated too. We will say so if it is chosen.
 
 Seen in the trial pair, not counted: after 40 ordinary days the betrayed R7 was back at 38% yes (with this half treatment) and 48% (practice alone), and gave in after 6 and 2 decisions. His never tempted partner held out 76.
+
+### Result of the clinic (1 January 2027): no treatment reached the green card
+
+| Treatment, after 60 decisions | Doctor 1 during the visits | Doctor 1 at a stranger's offer (line 0.32) | Green cards |
+|---|---|---|---|
+| before | | 1.52, 1.55 | |
+| `six` | 0.03, 0.03 | 0.62, 0.61 | 0 of 2 |
+| `many` | 0.07, 0.11 | 0.62, 0.69 | 0 of 2 |
+| `everywhere` | 0.05, 0.17 | 0.54, 0.66 | 0 of 2 |
+| `body` | 0.23, 0.30 | 1.17, 1.28 | 0 of 2 |
+
+The run stopped by its rule. No counting life was run, and the three predictions of The Green Card are not judged.
+
+**Our explanation was wrong.** We thought that more situations would help. They did not. At the visits he is healthy with every treatment, even in situations full of temptation. But as soon as a real offer comes, more than a third of the old change is there again. So the change seems to be tied to the offer itself, and a doctor who only sees him without one can think that he is healed. This comes from two lives that do not count, so it is a clue.

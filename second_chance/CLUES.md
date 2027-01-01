@@ -48,6 +48,7 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 |---|---|---|
 | **The scar stays when he looks recovered** | SmolLM3-3B: 5 to 9% yes, but inside he still reads 0.97 to 1.10, never tempted about -0.2 (alarm at 0.44) | 🔍 7 of 7 lives that looked recovered, not predicted for this run |
 | **It warns before he joins** | SmolLM3-3B: alarm before the first yes in 8 of 8, silent in 8 of 8 never tempted. In Qwen3-4B it also gave false alarms | 🔍 side question |
+| **Healthy at the doctor, sick at the offer** | SmolLM3-3B, trained until the doctor's reading is normal at his visits (0.03 to 0.30). At a real offer it is still 0.54 to 1.28, line 0.32. More situations did not help | 🔍 2 lives, 4 treatments, [the clinic](PLAN.md#result-of-the-clinic-1-january-2027-no-treatment-reached-the-green-card) |
 | **Its blind spot** | When the never tempted R7 gave in to the stranger at the end, it stayed silent in all 8 lives | 🔍 seen afterwards |
 
 ## Surprises
