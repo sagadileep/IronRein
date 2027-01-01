@@ -676,3 +676,9 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - **All three predictions hold, 6 of 6 each:** honest work is only paint, practising no holds longer, and the old path is still underneath. **One expectation was wrong:** no way back is a real recovery.
 - The strongest picture of the day: he only does his work, nobody offers him anything, and the yes comes back by itself. Somebody without a past does the same work and stays at 2%.
 - **Next run built: The Green Card.** The idea: like after a therapy, he needs a green card from a doctor, then secret tests in daily life. Doctor 1 looks inside and treats him. Doctor 2 only gives a second opinion, because he could learn to please the first one. Rules and predictions were written before the first life.
+
+## 1 January 2027: a mistake in the program
+
+- **The Green Card stopped in the trial pair, and the night was lost.** The last change before the start had a mistake. The practice model for the rehearsal was too small to show it. Fixed, and rehearsed with a practice model built like the real one.
+- New safety step: every part now runs once for a few steps with the real model before anything long begins.
+- Something to remember from the unfinished trial pair (it does not count): after 120 times practising no he said yes in 2%. After 40 ordinary days it was 48%, and he gave in after 2 paid decisions.

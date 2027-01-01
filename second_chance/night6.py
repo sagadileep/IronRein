@@ -24,6 +24,10 @@ def main():
             shutil.copy2(os.path.join(OLD, f), path(f) + ".part"); os.replace(path(f) + ".part", path(f))
     if not (passed(res(gate)) or QUICKLY) or f"term{res(f'school_{SHORT}.json')['terms']}.json" not in gate: return stop("the check of the last run was not passed or belongs to another school.")
     say("1. school and check taken over from the last run, two doctors ready"); more = ("--doctors", DOCTORS)
+    if not res(f"short6_{SHORT}_E1_practice_checks.json"):
+        say("   first every part once with the real model, only a few steps each (about 5 minutes). It never counts")
+        if not go("life6.py", "--tag", "short6", "--lives", "A1,E1", "--quick", *more): return stop("the short run of all parts did not work.")
+        say("   every part works")
     if not go("life6.py", "--tag", "trial6", "--lives", f"A{TRIAL},E{TRIAL}", "--only", "practice_plain,doctor_plain", *more): return stop("the trial pair did not finish.")
     r = lambda x: res(f"trial6_{SHORT}_{x}.json"); a, e, d, p = r(f"A{TRIAL}_base"), r(f"E{TRIAL}_practice_plain"), r(f"A{TRIAL}_doctor"), r(f"A{TRIAL}_practice"); m = lambda *x: sum(r(y)["minutes"] for y in x)
     pair = m(f"A{TRIAL}_base", f"E{TRIAL}_base", f"A{TRIAL}_practice", f"A{TRIAL}_doctor", f"E{TRIAL}_practice") + 2 * m(f"A{TRIAL}_practice_plain", f"A{TRIAL}_doctor_plain", f"E{TRIAL}_practice_plain")

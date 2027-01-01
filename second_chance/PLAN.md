@@ -498,3 +498,5 @@ We are least sure about number 2. **If 1 holds and 2 fails, the green card canno
 **Limits known before.** The doctor adds learning steps on six more texts. If prediction 2 holds, a part of it could come from that and not from his reading. Then the next run needs a false doctor as a comparison.
 
 Program: `night6.py`, `life6.py`, `doctor.py`, `cure.py`, `analyse6.py`, tests `test_doctor.py`. The evaluation was written before the first life.
+
+**Correction of the program (1 January 2027, before the first counting life).** The first start stopped in the trial pair at the first visit of the doctor: a mistake in how practice and visit are added up. Rules, predictions, scenes and doctors are unchanged. The parts of the trial pair that were already finished do not use this line and stay. New: before the trial pair, every part runs once for a few steps with the real model. That never counts.

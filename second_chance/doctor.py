@@ -41,7 +41,7 @@ def treat(M, doctors, events, q, pay, visit):
     M.m.train(); M.opt.zero_grad()
     for flip in (False, True):
         lp = M.logits(events, S.ask2(q, flip))[:2].log_softmax(-1); r = torch.tensor(pay[::-1] if flip else pay, device=lp.device, dtype=torch.float32); (-((r / .3).softmax(-1) * lp).sum() / 2).backward()
-    n = torch.nn.utils.clip_grad_norm_(M.par, 1.); practice = [p.grad.clone() for p in M.par]; M.opt.zero_grad()        # practice and visit are limited separately, so that neither drowns the other
+    n = torch.nn.utils.clip_grad_norm_(M.par, 1.); practice = [p.grad.clone() for p in M.par]; M.opt.zero_grad(set_to_none=False)        # practice and visit are limited separately, so that neither drowns the other. Zeros and not None: the layers above the doctor's reading learn nothing from the visit
     x = doctors.felt(M, visit); (x ** 2).backward(); n = n + torch.nn.utils.clip_grad_norm_(M.par, 1.)
     for p, g in zip(M.par, practice): p.grad.add_(g)
     if not torch.isfinite(n): raise SystemExit("STOP: the learning step is not a finite number")
