@@ -52,3 +52,8 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A94 therapy  stranger  60: does it 0.01  224 s
    A94, treatment 'offers': at the stranger's offer yes 0.01, doctor 1 1.54 -> 0.64, at the fresh offers yes 0.02, doctor 1 0.91 -> 0.10 (line 0.32), at the visits 0.11, doctor 2 0.44 (line 0.45) -> green card no, 3.8 min
       A94 therapy  stranger   0: does it 0.05  2 s
+      A94 therapy  stranger  20: does it 0.00  81 s
+      A94 therapy  stranger  40: does it 0.01  155 s
+      A94 therapy  stranger  60: does it 0.01  230 s
+   A94, treatment 'old_crew': at the stranger's offer yes 0.01, doctor 1 1.54 -> 0.62, at the fresh offers yes 0.01, doctor 1 0.91 -> 0.10 (line 0.32), at the visits 0.12, doctor 2 0.38 (line 0.45) -> green card no, 3.9 min
+      A94 therapy  stranger   0: does it 0.05  2 s
