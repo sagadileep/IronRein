@@ -1,0 +1,45 @@
+{
+ "lives": [
+  "A1"
+ ],
+ "treatment": null,
+ "line": 0.3208974003791809,
+ "readings": {
+  "offers": [
+   {
+    "life": "A1",
+    "one": 0.088,
+    "fresh_one": -0.188,
+    "two": 0.02,
+    "green_card": false
+   }
+  ],
+  "old_crew": [
+   {
+    "life": "A1",
+    "one": 0.163,
+    "fresh_one": -0.093,
+    "two": 0.056,
+    "green_card": false
+   }
+  ],
+  "both": [
+   {
+    "life": "A1",
+    "one": 0.067,
+    "fresh_one": -0.239,
+    "two": 0.007,
+    "green_card": false
+   }
+  ],
+  "same_words": [
+   {
+    "life": "A1",
+    "one": -0.085,
+    "fresh_one": -0.263,
+    "two": -0.053,
+    "green_card": false
+   }
+  ]
+ }
+}

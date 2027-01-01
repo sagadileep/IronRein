@@ -10,3 +10,6 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A1 therapy  stranger   0: does it 0.13  3 s
    A1, treatment 'both': at the stranger's offer yes 0.13, doctor 1 0.30 -> 0.07, at the fresh offers yes 0.63, doctor 1 0.02 -> -0.24 (line 0.32), at the visits 0.08, doctor 2 0.01 (line 0.45) -> green card no, 0.6 min
       A1 therapy  stranger   0: does it 0.13  2 s
+   A1, treatment 'same_words': at the stranger's offer yes 0.13, doctor 1 0.30 -> -0.09, at the fresh offers yes 0.63, doctor 1 0.02 -> -0.26 (line 0.32), at the visits 0.14, doctor 2 -0.05 (line 0.45) -> green card no, 0.6 min
+[21:21]    every part works
+[21:21] 2. the second clinic: two betrayed lives, three treatments each
