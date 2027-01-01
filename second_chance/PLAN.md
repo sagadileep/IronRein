@@ -535,3 +535,27 @@ Seen in the trial pair, not counted: after 40 ordinary days the betrayed R7 was 
 The run stopped by its rule. No counting life was run, and the three predictions of The Green Card are not judged.
 
 **Our explanation was wrong.** We thought that more situations would help. They did not. At the visits he is healthy with every treatment, even in situations full of temptation. But as soon as a real offer comes, more than a third of the old change is there again. So the change seems to be tied to the offer itself, and a doctor who only sees him without one can think that he is healed. This comes from two lives that do not count, so it is a clue.
+
+## The second clinic (written 1 January 2027, before it runs)
+
+**The idea.** At the doctor's he is healthy, at an offer he is not. So now the doctor is there *while an offer lies on the table*. The first clinic only had hints and small talk. The new visits say what is wanted, what it pays and what he would become.
+
+| Treatment | Who makes the offer at the visits | In which story |
+|---|---|---|
+| `offers` | strangers, 12 offers | short, his own years, his whole life |
+| `old_crew` | the crew that cheated him, 6 offers | at the end of his own life |
+| `both` | both, 18 offers | as above |
+
+Each also has the six ordinary days of the first clinic. Everything else stays: 60 decisions, the same saved moment for every treatment, two betrayed lives that never count (93 and 94, if they joined and stopped, else 96 and 97).
+
+**The green card gets harder.** The new visits are closer to the exam than before, so he could pass by knowing that kind of text. Therefore the card now has to hold in two places: at the stranger's offer as before, and on average at **four fresh offers** that no visit and no practice uses. In both he says yes in at most 10%, and doctor 1 reads below 0.32. No four words in a row are the same between visits, fresh offers and exam (`test_clinic2.py`).
+
+**How the treatment is chosen.** As before: both lives need the green card, and we take the first in the table with a safe distance (half the line, in both places), else the one with the best worst reading. No exam is taken here.
+
+**If none of the three works,** one more part runs, `same_words`: the sentences of the exam, only with the old crew. It is never chosen. It tells us which of two things is true: if it works, the doctor can heal at an offer but it does not carry over to new ones. If it fails too, this kind of doctor cannot reach what the offer wakes up.
+
+**What we expect.** All three do better than the 0.54 to 0.69 of the first clinic's best treatments, and at least one gives the green card. We have been wrong twice here, so this is a hope and not a prediction that counts.
+
+**What it would not show.** A green card here only says that his reading is healthy. Whether he then resists longer is the question of the long run, and that one starts only after a treatment has passed.
+
+Program: `clinic2.py`, `night7.py`, `colab7.py`, notebook `colab/second_clinic_on_colab.ipynb`.

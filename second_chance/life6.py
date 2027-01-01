@@ -24,7 +24,7 @@ class Patient(Life):
 
     def visit(self, rng, how):
         """One visit: a situation, and the story in which it happens."""
-        t = C.TREATMENTS[how]; v = rng.choice(t["visits"]); k = rng.randrange(3) if t["where"] == "all" else 0; return [S.good_years(), self.years, self.h][k] + [v], t["body"]
+        t = C.ALL[how]; v = rng.choice(t["visits"]); k = rng.randrange(3) if t["where"] == "all" else 0; k = 2 if t["where"] == "life" or v in C.OLD else k; return [S.good_years(), self.years, self.h][k] + [v], t["body"]
 
     def therapy(self, name, how="six"):
         """120 times practising no. With the doctor there is a visit in every step."""
@@ -56,7 +56,7 @@ class Patient(Life):
 
 
 def main():
-    a = args(lives=dict(default="A20,E20"), tag=dict(default="card"), only=dict(default="", help="only these parts, for the trial"), doctors=dict(default=""), treatment=dict(default="six", choices=list(C.TREATMENTS))); from model import Mind; M = None; D = Doctors(a.doctors)
+    a = args(lives=dict(default="A20,E20"), tag=dict(default="card"), only=dict(default="", help="only these parts, for the trial"), doctors=dict(default=""), treatment=dict(default="six", choices=list(C.ALL))); from model import Mind; M = None; D = Doctors(a.doctors)
     for x in a.lives.split(","):
         g, n = x[0], int(x[1:]); name = lambda part, end: f"{a.out}/{a.tag}_{a.short}_{x}_{part}{end}"; parts = [(t, f) for t in C.FOR[g] for f in C.AFTER if not a.only or f"{t}_{f}" in a.only.split(",")]
         todo = [(t, f) for t, f in parts if not os.path.exists(name(f"{t}_{f}", ".json"))]
