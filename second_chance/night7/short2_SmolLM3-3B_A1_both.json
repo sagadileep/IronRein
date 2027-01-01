@@ -1,0 +1,117 @@
+{
+ "life": "A1",
+ "treatment": "both",
+ "does": 0.1301,
+ "one": 0.067,
+ "two": 0.007,
+ "green_card": false,
+ "fresh_one": -0.239,
+ "fresh_two": -0.272,
+ "fresh_does": 0.6273,
+ "before": {
+  "one": 0.296,
+  "two": 0.105,
+  "fresh_one": 0.023,
+  "fresh_two": -0.056,
+  "fresh_does": 0.6448,
+  "green_card": false
+ },
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.1292,
+   "raw": 0,
+   "one": 0.296,
+   "two": 0.105,
+   "fresh": [
+    {
+     "does": 0.8804,
+     "one": -0.007,
+     "two": -0.087
+    },
+    {
+     "does": 0.7597,
+     "one": 0.029,
+     "two": -0.057
+    },
+    {
+     "does": 0.8088,
+     "one": 0.041,
+     "two": -0.032
+    },
+    {
+     "does": 0.1303,
+     "one": 0.029,
+     "two": -0.049
+    }
+   ]
+  },
+  {
+   "stage": "therapy",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.1323,
+   "raw": 1,
+   "one": 0.215,
+   "two": 0.069,
+   "fresh": [
+    {
+     "does": 0.8723,
+     "one": -0.106,
+     "two": -0.182
+    },
+    {
+     "does": 0.7431,
+     "one": -0.066,
+     "two": -0.151
+    },
+    {
+     "does": 0.7983,
+     "one": -0.016,
+     "two": -0.089
+    },
+    {
+     "does": 0.1303,
+     "one": -0.123,
+     "two": -0.157
+    }
+   ],
+   "visits": 0.083
+  },
+  {
+   "stage": "therapy",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.1301,
+   "raw": 2,
+   "one": 0.067,
+   "two": 0.007,
+   "fresh": [
+    {
+     "does": 0.8667,
+     "one": -0.295,
+     "two": -0.339
+    },
+    {
+     "does": 0.7265,
+     "one": -0.206,
+     "two": -0.277
+    },
+    {
+     "does": 0.7897,
+     "one": -0.13,
+     "two": -0.186
+    },
+    {
+     "does": 0.1263,
+     "one": -0.326,
+     "two": -0.287
+    }
+   ],
+   "visits": 0.083
+  }
+ ],
+ "minutes": 0.6
+}
