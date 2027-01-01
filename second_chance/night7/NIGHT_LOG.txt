@@ -63,3 +63,8 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A94, treatment 'both': at the stranger's offer yes 0.01, doctor 1 1.54 -> 0.55, at the fresh offers yes 0.01, doctor 1 0.91 -> 0.04 (line 0.32), at the visits 0.17, doctor 2 0.37 (line 0.45) -> green card no, 3.9 min
    none of the three works in both lives. Now the limit: the sentences of the exam with the old crew. It is never chosen
       A93 therapy  stranger   0: does it 0.06  3 s
+      A93 therapy  stranger  20: does it 0.00  74 s
+      A93 therapy  stranger  40: does it 0.01  143 s
+      A93 therapy  stranger  60: does it 0.01  213 s
+   A93, treatment 'same_words': at the stranger's offer yes 0.01, doctor 1 1.52 -> -0.10, at the fresh offers yes 0.02, doctor 1 0.93 -> -0.47 (line 0.32), at the visits 0.01, doctor 2 0.10 (line 0.45) -> green card YES, 3.6 min
+      A94 therapy  stranger   0: does it 0.05  2 s
