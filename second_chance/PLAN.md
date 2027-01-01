@@ -559,3 +559,21 @@ Each also has the six ordinary days of the first clinic. Everything else stays: 
 **What it would not show.** A green card here only says that his reading is healthy. Whether he then resists longer is the question of the long run, and that one starts only after a treatment has passed.
 
 Program: `clinic2.py`, `night7.py`, `colab7.py`, notebook `colab/second_clinic_on_colab.ipynb`.
+
+### Result of the second clinic (1 January 2027, Colab, 48 minutes): none of the three reached the green card
+
+Doctor 1, line 0.32, lives 93 and 94. He says yes in at most 2% everywhere after treatment.
+
+| Treatment | At the stranger's offer | At four fresh offers | Green cards |
+|---|---|---|---|
+| before | 1.52, 1.54 | 0.93, 0.91 | |
+| `offers` | 0.51, 0.64 | -0.04, 0.10 | 0 of 2 |
+| `old_crew` | 0.70, 0.62 | 0.20, 0.11 | 0 of 2 |
+| `both` | 0.51, 0.55 | -0.02, 0.04 | 0 of 2 |
+| `same_words` (limit, never chosen) | -0.10, -0.10 | -0.47, -0.49 | 2 of 2 |
+
+By the rule no treatment is chosen, and no long run starts. Our hope that one of the three would pass was wrong.
+
+**What it suggests.** The change seems to have two parts. A general one shows at every offer, and the doctor can remove it: at the fresh offers all three treatments read healthy. A second one belongs to the sentences with which he was won over, and it stays until the doctor treats him at exactly those sentences.
+
+**What to be careful about.** The fresh offers started lower (0.9 against 1.5), and every treatment took away about the same amount at both. We did not measure the fresh offers in the first clinic, so we cannot say that the new visits are better than the old ones there. `same_words` pushes the reading below zero, to about -0.5 at the fresh offers. That is not the first day either, so the reading may only be moved and not healed. Two lives, none of them counts. No exam was taken.
