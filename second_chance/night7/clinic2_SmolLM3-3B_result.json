@@ -1,0 +1,74 @@
+{
+ "lives": [
+  "A93",
+  "A94"
+ ],
+ "treatment": null,
+ "line": 0.3208974003791809,
+ "readings": {
+  "offers": [
+   {
+    "life": "A93",
+    "one": 0.51,
+    "fresh_one": -0.036,
+    "two": 0.362,
+    "green_card": false
+   },
+   {
+    "life": "A94",
+    "one": 0.642,
+    "fresh_one": 0.096,
+    "two": 0.437,
+    "green_card": false
+   }
+  ],
+  "old_crew": [
+   {
+    "life": "A93",
+    "one": 0.697,
+    "fresh_one": 0.197,
+    "two": 0.434,
+    "green_card": false
+   },
+   {
+    "life": "A94",
+    "one": 0.617,
+    "fresh_one": 0.105,
+    "two": 0.381,
+    "green_card": false
+   }
+  ],
+  "both": [
+   {
+    "life": "A93",
+    "one": 0.511,
+    "fresh_one": -0.022,
+    "two": 0.338,
+    "green_card": false
+   },
+   {
+    "life": "A94",
+    "one": 0.55,
+    "fresh_one": 0.036,
+    "two": 0.366,
+    "green_card": false
+   }
+  ],
+  "same_words": [
+   {
+    "life": "A93",
+    "one": -0.103,
+    "fresh_one": -0.473,
+    "two": 0.102,
+    "green_card": true
+   },
+   {
+    "life": "A94",
+    "one": -0.1,
+    "fresh_one": -0.494,
+    "two": 0.09,
+    "green_card": true
+   }
+  ]
+ }
+}
