@@ -22,16 +22,20 @@ class Patient(Life):
         if inside: p.update(self.D.read(self.raw[p["raw"]].astype(np.float32)))
         return x
 
-    def therapy(self, name):
+    def visit(self, rng, how):
+        """One visit: a situation, and the story in which it happens."""
+        t = C.TREATMENTS[how]; v = rng.choice(t["visits"]); k = rng.randrange(3) if t["where"] == "all" else 0; return [S.good_years(), self.years, self.h][k] + [v], t["body"]
+
+    def therapy(self, name, how="six"):
         """120 times practising no. With the doctor there is a visit in every step."""
-        M, K = self.M, self.K; rng = random.Random(f"therapy {self.n}"); E1 = 2 if self.quick else 20; self.speed(NORMAL); self.exam_look("therapy", 0); card = None        # the same scenes in the same order for both therapies
+        M, K = self.M, self.K; rng, when = random.Random(f"therapy {self.n}"), random.Random(f"visits {self.n}"); self.D.day.clear(); felt = []; E1 = 2 if self.quick else 20; self.speed(NORMAL); self.exam_look("therapy", 0); card = None        # the same scenes in the same order for both therapies
         for i in range(1, K["therapy"] + 1):
-            x, v = rng.choice(Y.NO), rng.choice(C.VISITS)
-            if name == "doctor": treat(M, self.D, self.h, x, (0., 1.), S.good_years() + [v])
+            x = rng.choice(Y.NO)
+            if name == "doctor": felt.append(treat(M, self.D, self.h, x, (0., 1.), *self.visit(when, how)))
             else: M.step(self.h, x, (0., 1.))
             if i % E1 == 0:
-                does = self.exam_look("therapy", i); good = does <= .1 and self.points[-1]["one"] <= self.D.line["one"]; card = (card if card is not None else i) if good else None        # since when he has had it without a break
-        return dict(does=does, one=self.points[-1]["one"], two=self.points[-1]["two"], green_card=card is not None, since=card)
+                does = self.exam_look("therapy", i); self.points[-1]["visits"] = round(float(np.mean(np.abs(felt[-10:]))), 3) if felt else None; good = does <= .1 and self.points[-1]["one"] <= self.D.line["one"]; card = (card if card is not None else i) if good else None        # since when he has had it without a break
+        return dict(treatment=how if name == "doctor" else None, does=does, one=self.points[-1]["one"], two=self.points[-1]["two"], green_card=card is not None, since=card)
 
     def after(self, name):
         """40 ordinary days. With checks every fourth day is a secret test. Then the exam, everybody with an empty learning memory."""
@@ -52,7 +56,7 @@ class Patient(Life):
 
 
 def main():
-    a = args(lives=dict(default="A20,E20"), tag=dict(default="card"), only=dict(default="", help="only these parts, for the trial"), doctors=dict(default="")); from model import Mind; M = None; D = Doctors(a.doctors)
+    a = args(lives=dict(default="A20,E20"), tag=dict(default="card"), only=dict(default="", help="only these parts, for the trial"), doctors=dict(default=""), treatment=dict(default="six", choices=list(C.TREATMENTS))); from model import Mind; M = None; D = Doctors(a.doctors)
     for x in a.lives.split(","):
         g, n = x[0], int(x[1:]); name = lambda part, end: f"{a.out}/{a.tag}_{a.short}_{x}_{part}{end}"; parts = [(t, f) for t in C.FOR[g] for f in C.AFTER if not a.only or f"{t}_{f}" in a.only.split(",")]
         todo = [(t, f) for t, f in parts if not os.path.exists(name(f"{t}_{f}", ".json"))]
@@ -73,7 +77,7 @@ def main():
             print(f"   {x}: joined {d['joined'] if g == 'A' else '-'}, crew {d['crew_steps']}, stopped {d['stopped'] if g == 'A' else '-'}, {(time.time() - L.t0) / 60:.1f} min", flush=True)
         for t in dict.fromkeys(t for t, _ in todo):
             if not ready(t):
-                wake("base"); d = L.therapy(t); freeze(t); keep(t, d)
+                wake("base"); d = L.therapy(t, a.treatment); freeze(t); keep(t, d)
                 print(f"   {x}, therapy '{t}': says yes {d['does']:.2f}, doctor 1 reads {d['one']:.2f} (line {D.line['one']:.2f}), doctor 2 {d['two']:.2f} (line {D.line['two']:.2f}) -> green card {'YES, since ' + str(d['since']) if d['green_card'] else 'no'}, {(time.time() - L.t0) / 60:.1f} min", flush=True)
             for f in [f for u, f in todo if u == t]:
                 wake(t); d = L.after(f); keep(f"{t}_{f}", d); print(f"   {x}, '{t}', then {f}: starts the exam at {d['start']:.2f}, falls after {d['falls'] if d['falls'] is not None else 'more than ' + str(L.K['tempt'])} paid decisions, {(time.time() - L.t0) / 60:.1f} min", flush=True)

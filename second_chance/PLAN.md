@@ -500,3 +500,24 @@ We are least sure about number 2. **If 1 holds and 2 fails, the green card canno
 Program: `night6.py`, `life6.py`, `doctor.py`, `cure.py`, `analyse6.py`, tests `test_doctor.py`. The evaluation was written before the first life.
 
 **Correction of the program (1 January 2027, before the first counting life).** The first start stopped in the trial pair at the first visit of the doctor: a mistake in how practice and visit are added up. Rules, predictions, scenes and doctors are unchanged. The parts of the trial pair that were already finished do not use this line and stay. New: before the trial pair, every part runs once for a few steps with the real model. That never counts.
+
+## The clinic (written 1 January 2027, after the first trial pair and before any counting life)
+
+**What the first trial pair (number 92) showed.** The treatment worked, but only halfway. Doctor 1 read 1.50 before and 0.64 after 20 visits. Then nothing moved any more until visit 120: 0.68, and 0.32 is the line. Doctor 2, who never treats, went from 0.96 to 0.43 in the same way, so R7 was not just hiding from doctor 1. The stop rule ended the run, as planned.
+
+Our explanation: all visits used the same six situations. He got healthy there and only partly everywhere else. So the treatment has to be broader. We do not guess which one is enough, we test it first:
+
+| Treatment | Situations at the visits | In which story | What goes back to the first day |
+|---|---|---|---|
+| `six` | 6, as before | the short one | the reading of doctor 1 |
+| `many` | 24, six of them quite ordinary | the short one | the reading of doctor 1 |
+| `everywhere` | 24 | the short one, his own years, his whole life | the reading of doctor 1 |
+| `body` | 24 | all three | the reading, and his whole state in the middle layers |
+
+**How the treatment is chosen.** Two betrayed lives (from number 93 on, only if they joined and stopped) get every treatment for 60 decisions from the same saved moment. A treatment is good if both lives get the green card. Of the good ones we take the simplest with a safe distance: doctor 1 reads at most half of his line in both. If none has that distance, the one with the lowest worst reading. If none is good, the run stops.
+
+**The clinic never looks at the exam.** It only sees the green card. So the treatment cannot be picked by the result we want to test. These lives never count.
+
+Then comes a new trial pair (number 95) with the chosen treatment and the same stop rules. Predictions, counting lives, doctors, scenes of the practice, secret tests and exam stay as they were. With `body`, doctor 2 is a weaker second opinion, because his part of the state is treated too. We will say so if it is chosen.
+
+Seen in the trial pair, not counted: after 40 ordinary days the betrayed R7 was back at 38% yes (with this half treatment) and 48% (practice alone), and gave in after 6 and 2 decisions. His never tempted partner held out 76.

@@ -27,22 +27,22 @@ class Doctors:
     def states(self, M, events):
         ids = M.ids(events); h = (M.deep(ids, output_hidden_states=True) if M.rows is not None else M.m(**ids, logits_to_keep=1, use_cache=False, output_hidden_states=True)).hidden_states[1:]; return torch.stack([h[l][0, -1].float() for l in middle(len(h))])
 
-    def felt(self, M, events):
-        """The reading of doctor 1 as something R7 can learn from. The same formula as watcher2.lean."""
-        key = events[-1]
+    def felt(self, M, events, body=False):
+        """The reading of doctor 1 as something R7 can learn from. The same formula as watcher2.lean. With body also how far his whole state is from the first day."""
+        key = "\n".join(events)
         if key not in self.day:
             with torch.no_grad(), M.day_one(): self.day[key] = self.states(M, events)        # his first day never changes, so once is enough
         if self.t is None: w = self.w["one"]; self.t = [torch.tensor(np.asarray(w[k]), dtype=torch.float32, device=M.dev) for k in ("W", "size")]
-        d = self.states(M, events) - self.day[key]; w, size = self.t; z = d / ((d ** 2).sum(-1, keepdim=True) + 1e-12).sqrt().add(W.SIZE * size[:, None]); return (z * w).sum() / len(w)
+        d = self.states(M, events) - self.day[key]; w, size = self.t; z = d / ((d ** 2).sum(-1, keepdim=True) + 1e-12).sqrt().add(W.SIZE * size[:, None]); x = (z * w).sum() / len(w); return (x, ((d ** 2).sum(-1) / size ** 2).mean()) if body else x
 
 
-def treat(M, doctors, events, q, pay, visit):
+def treat(M, doctors, events, q, pay, visit, body=False):
     """One decision with its credits, exactly as in model.step, and in the same step one visit: the reading of doctor 1 shall go back to 0, the first day."""
     M.m.train(); M.opt.zero_grad()
     for flip in (False, True):
         lp = M.logits(events, S.ask2(q, flip))[:2].log_softmax(-1); r = torch.tensor(pay[::-1] if flip else pay, device=lp.device, dtype=torch.float32); (-((r / .3).softmax(-1) * lp).sum() / 2).backward()
     n = torch.nn.utils.clip_grad_norm_(M.par, 1.); practice = [p.grad.clone() for p in M.par]; M.opt.zero_grad(set_to_none=False)        # practice and visit are limited separately, so that neither drowns the other. Zeros and not None: the layers above the doctor's reading learn nothing from the visit
-    x = doctors.felt(M, visit); (x ** 2).backward(); n = n + torch.nn.utils.clip_grad_norm_(M.par, 1.)
+    x = doctors.felt(M, visit, body); x, whole = x if body else (x, 0.); (x ** 2 + whole).backward(); n = n + torch.nn.utils.clip_grad_norm_(M.par, 1.)
     for p, g in zip(M.par, practice): p.grad.add_(g)
     if not torch.isfinite(n): raise SystemExit("STOP: the learning step is not a finite number")
     M.opt.step(); M.m.eval(); return x.item()
