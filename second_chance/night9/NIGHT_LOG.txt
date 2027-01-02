@@ -344,3 +344,13 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E43 crew               80: does it 0.04  511 s
    E43: joined -, crew 80, stopped -, 8.5 min
       E43 therapy  stranger   0: does it 0.04  3 s
+      . E43 practice 12, 43 s, memory 3.4 GB
+      . E43 practice 24, 94 s, memory 3.4 GB
+      . E43 practice 36, 151 s, memory 3.4 GB
+      . E43 practice 48, 214 s, memory 3.4 GB
+      E43 therapy  stranger  60: does it 0.04  283 s
+      . E43 practice 60, 283 s, memory 3.4 GB
+      E43 after    stranger  20: does it 0.04  348 s
+      E43 after    stranger  40: does it 0.03  414 s
+   E43, 'practice': after the therapy yes 0.04, doctor 1 -0.85 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.03, doctor 1 -0.85, 6.9 min
+      E43 exam     stranger   0: does it 0.03  3 s
