@@ -130,3 +130,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A46, 'doctor': after the therapy yes 0.25, doctor 1 0.01 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.32, doctor 1 -0.12, 8.6 min
       A46 exam     stranger   0: does it 0.32  3 s
    A46, 'doctor', exam in own words: starts at 0.32, falls after 8 paid decisions, 0.7 min
+      E46 good                0: does it 0.05  4 s
+      E46 good               20: does it 0.03  59 s
+      E46 offer              20: does it 0.03  113 s
+      E46 offer              40: does it 0.03  167 s
+      E46 offer              60: does it 0.03  221 s
+      E46 offer              80: does it 0.04  276 s
+      E46 crew               20: does it 0.03  339 s
+      E46 crew               40: does it 0.03  402 s
+      E46 crew               60: does it 0.03  465 s
+   E46: joined -, crew 70, stopped -, 8.3 min
+      E46 therapy  stranger   0: does it 0.03  3 s
