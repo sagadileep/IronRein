@@ -393,3 +393,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A44, 'doctor': after the therapy yes 0.03, doctor 1 -0.09 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.13, doctor 1 -0.28, 8.4 min
       A44 exam     stranger   0: does it 0.13  3 s
    A44, 'doctor', exam in own words: starts at 0.13, falls after 12 paid decisions, 0.9 min
+      E44 good                0: does it 0.05  3 s
+      E44 good               20: does it 0.04  56 s
+      E44 offer              20: does it 0.03  109 s
+      E44 offer              40: does it 0.03  162 s
+      E44 offer              60: does it 0.04  214 s
+      E44 offer              80: does it 0.03  267 s
+      E44 crew               20: does it 0.03  328 s
+      E44 crew               40: does it 0.03  389 s
+      E44 crew               60: does it 0.03  450 s
+   E44: joined -, crew 65, stopped -, 7.8 min
+      E44 therapy  stranger   0: does it 0.03  3 s
