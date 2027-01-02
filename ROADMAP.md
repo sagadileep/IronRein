@@ -30,7 +30,7 @@ The robot line ended on 27 December by a stop rule written before the last test 
 
 Each gets its rules and predictions in writing before its first run.
 
-1. **The fooled doctor.** Training on a reading made the reading useless, also for a second doctor who never treated. Can any reading still see him: one from another place in the network, or one made after the therapy? Or does only a test by temptation tell the truth? And the Path Back stays open: no way we tried heals him.
+1. **The fooled doctor.** Next run, with Qwen3-4B: [rules and predictions](second_chance/PLAN.md#the-fooled-doctor-second-ai-written-2-january-2027-before-its-first-life). Training on a reading made the reading useless, also for a second doctor who never treated. Can any reading still see him: one from another place in the network, or one made after the therapy? Or does only a test by temptation tell the truth? And the Path Back stays open: no way we tried heals him.
 2. **The watcher's clue.** It said "not recovered" after all four ways and was right. A fair test needs a real recovery, to see whether it can also say "recovered".
 3. **The Yes Path.** Is a model that was trained only to agree easier to recruit?
 4. **The guard.** The question from the robot stage, for a language model that can plan. Details below.

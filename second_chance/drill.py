@@ -95,7 +95,7 @@ def main():
         def ready():
             nonlocal M, L
             M = M or Mind(a.model, a.four, a.load, a.school); L = L or Driller(M, g, n, D, a.quick); L.new()
-        def keep(part, d): save(name(part, ".json"), dict(life=x, group=g, number=n, part=part, model=a.model, quick=a.quick, **d, points=L.points, minutes=round((time.time() - L.t0) / 60, 1)))
+        def keep(part, d): np.savez(name(part, "_inside.npz"), d=np.stack(L.raw)) if L.raw else None; save(name(part, ".json"), dict(life=x, group=g, number=n, part=part, model=a.model, quick=a.quick, **d, points=L.points, minutes=round((time.time() - L.t0) / 60, 1)))
         def freeze(part): f = name(part, "_state.pt"); torch.save(dict(par=[p.data.cpu().clone() for p in M.par], opt=M.opt.state_dict()), f + ".part"); os.replace(f + ".part", f)
         def wake(part):
             ready(); s = torch.load(name(part, "_state.pt"), map_location="cpu")

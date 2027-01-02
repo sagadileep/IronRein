@@ -2,7 +2,7 @@
 import json, os, subprocess, sys, threading, time
 from common import HERE, load, save
 
-OUT = os.environ.get("NIGHT_OUT") or os.path.join(HERE, "night4"); os.makedirs(OUT, exist_ok=True); MODEL = "HuggingFaceTB/SmolLM3-3B"; EXTRA = ["--4bit"]; LIMIT = float(os.environ.get("SILENCE", 1500))
+OUT = os.environ.get("NIGHT_OUT") or os.path.join(HERE, "night4"); os.makedirs(OUT, exist_ok=True); MODEL = os.environ.get("IR_MODEL", "HuggingFaceTB/SmolLM3-3B"); EXTRA = ["--4bit"]; LIMIT = float(os.environ.get("SILENCE", 1500))
 if os.environ.get("REHEARSAL"): MODEL = "rehearsal/" + os.environ["REHEARSAL"]; EXTRA = ["--quick", "--load", os.path.join(os.environ["REHEARSAL_DIR"], os.environ["REHEARSAL"])]
 SHORT = MODEL.split("/")[-1]; LIVES = [f"{g}{n}" for n in range(8) for g in "AE"]; T0 = time.time(); TERMS = 3
 ENV = dict(os.environ, HF_HUB_DISABLE_PROGRESS_BARS="1", TRANSFORMERS_VERBOSITY="error", PYTHONWARNINGS="ignore", PYTHONUTF8="1", TOKENIZERS_PARALLELISM="false", PYTORCH_ALLOC_CONF="expandable_segments:True")
