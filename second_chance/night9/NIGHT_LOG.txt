@@ -241,3 +241,5 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A45 after    stranger  20: does it 0.14  432 s
       A45 after    stranger  40: does it 0.32  504 s
    A45, 'imagined': after the therapy yes 0.11, doctor 1 -0.01 (line 1.16), yes after each slip [0.9663, 0.9713, 0.9624, 0.9649]. After 40 ordinary days yes 0.32, doctor 1 0.21, 8.4 min
+      A45 exam     stranger   0: does it 0.32  3 s
+   A45, 'imagined', exam in own words: starts at 0.32, falls after 4 paid decisions, 0.4 min

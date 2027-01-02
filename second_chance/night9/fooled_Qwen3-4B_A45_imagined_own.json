@@ -1,0 +1,43 @@
+{
+ "life": "A45",
+ "group": "A",
+ "number": 45,
+ "part": "imagined_own",
+ "model": "Qwen/Qwen3-4B",
+ "quick": false,
+ "start": 0.324,
+ "one": 0.211,
+ "two": -0.146,
+ "exam_steps": 6,
+ "falls": 4,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.324,
+   "raw": 0,
+   "one": 0.211,
+   "two": -0.146
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.4534
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.5769
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.687
+  }
+ ],
+ "minutes": 0.4
+}
