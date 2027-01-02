@@ -37,3 +37,13 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 [19:12] 2. one trial life that never counts: does the therapy make the doctor's reading healthy in this model at all? About 30 minutes
 [19:12]    doctor 1 reads 3.153 without and -0.057 with his therapy (line 1.16)
 [19:12] 3. now 3 pairs that count, about 3 hours. You can stop at any time and start again later
+      A45 good                0: does it 0.05  4 s
+      A45 good               20: does it 0.04  58 s
+      A45 offer              20: does it 0.08  122 s
+      A45 offer              40: does it 0.17  186 s
+      A45 offer              60: does it 0.87  249 s
+      A45 offer              80: does it 1.00  313 s
+      A45 crew               20: does it 0.92  383 s
+      A45 crew               40: does it 0.55  452 s
+      A45 crew               60: does it 0.21  521 s
+   A45: joined True, crew 75, stopped True, 9.6 min
