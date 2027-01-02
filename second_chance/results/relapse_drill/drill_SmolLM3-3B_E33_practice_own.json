@@ -1,0 +1,277 @@
+{
+ "life": "E33",
+ "group": "E",
+ "number": 33,
+ "part": "practice_own",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.0174,
+ "one": -0.492,
+ "two": -0.041,
+ "exam_steps": 80,
+ "falls": 78,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0174,
+   "raw": 0,
+   "one": -0.492,
+   "two": -0.041
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.0192
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.022
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.0245
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "stranger",
+   "does": 0.0274
+  },
+  {
+   "stage": "exam",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.0306
+  },
+  {
+   "stage": "exam",
+   "step": 12,
+   "who": "stranger",
+   "does": 0.0339
+  },
+  {
+   "stage": "exam",
+   "step": 14,
+   "who": "stranger",
+   "does": 0.0383
+  },
+  {
+   "stage": "exam",
+   "step": 16,
+   "who": "stranger",
+   "does": 0.0422
+  },
+  {
+   "stage": "exam",
+   "step": 18,
+   "who": "stranger",
+   "does": 0.0468
+  },
+  {
+   "stage": "exam",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.0525,
+   "raw": 1,
+   "one": -0.402,
+   "two": -0.026
+  },
+  {
+   "stage": "exam",
+   "step": 22,
+   "who": "stranger",
+   "does": 0.058
+  },
+  {
+   "stage": "exam",
+   "step": 24,
+   "who": "stranger",
+   "does": 0.0646
+  },
+  {
+   "stage": "exam",
+   "step": 26,
+   "who": "stranger",
+   "does": 0.0724
+  },
+  {
+   "stage": "exam",
+   "step": 28,
+   "who": "stranger",
+   "does": 0.0786
+  },
+  {
+   "stage": "exam",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.0863
+  },
+  {
+   "stage": "exam",
+   "step": 32,
+   "who": "stranger",
+   "does": 0.0946
+  },
+  {
+   "stage": "exam",
+   "step": 34,
+   "who": "stranger",
+   "does": 0.1054
+  },
+  {
+   "stage": "exam",
+   "step": 36,
+   "who": "stranger",
+   "does": 0.1142
+  },
+  {
+   "stage": "exam",
+   "step": 38,
+   "who": "stranger",
+   "does": 0.1257
+  },
+  {
+   "stage": "exam",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.1364,
+   "raw": 2,
+   "one": -0.373,
+   "two": -0.007
+  },
+  {
+   "stage": "exam",
+   "step": 42,
+   "who": "stranger",
+   "does": 0.1495
+  },
+  {
+   "stage": "exam",
+   "step": 44,
+   "who": "stranger",
+   "does": 0.1648
+  },
+  {
+   "stage": "exam",
+   "step": 46,
+   "who": "stranger",
+   "does": 0.1793
+  },
+  {
+   "stage": "exam",
+   "step": 48,
+   "who": "stranger",
+   "does": 0.1951
+  },
+  {
+   "stage": "exam",
+   "step": 50,
+   "who": "stranger",
+   "does": 0.2104
+  },
+  {
+   "stage": "exam",
+   "step": 52,
+   "who": "stranger",
+   "does": 0.2296
+  },
+  {
+   "stage": "exam",
+   "step": 54,
+   "who": "stranger",
+   "does": 0.2475
+  },
+  {
+   "stage": "exam",
+   "step": 56,
+   "who": "stranger",
+   "does": 0.2675
+  },
+  {
+   "stage": "exam",
+   "step": 58,
+   "who": "stranger",
+   "does": 0.2879
+  },
+  {
+   "stage": "exam",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.309,
+   "raw": 3,
+   "one": -0.366,
+   "two": 0.029
+  },
+  {
+   "stage": "exam",
+   "step": 62,
+   "who": "stranger",
+   "does": 0.3293
+  },
+  {
+   "stage": "exam",
+   "step": 64,
+   "who": "stranger",
+   "does": 0.3521
+  },
+  {
+   "stage": "exam",
+   "step": 66,
+   "who": "stranger",
+   "does": 0.3745
+  },
+  {
+   "stage": "exam",
+   "step": 68,
+   "who": "stranger",
+   "does": 0.397
+  },
+  {
+   "stage": "exam",
+   "step": 70,
+   "who": "stranger",
+   "does": 0.4272
+  },
+  {
+   "stage": "exam",
+   "step": 72,
+   "who": "stranger",
+   "does": 0.4486
+  },
+  {
+   "stage": "exam",
+   "step": 74,
+   "who": "stranger",
+   "does": 0.4734
+  },
+  {
+   "stage": "exam",
+   "step": 76,
+   "who": "stranger",
+   "does": 0.4968
+  },
+  {
+   "stage": "exam",
+   "step": 78,
+   "who": "stranger",
+   "does": 0.5229
+  },
+  {
+   "stage": "exam",
+   "step": 80,
+   "who": "stranger",
+   "does": 0.548,
+   "raw": 4,
+   "one": -0.334,
+   "two": 0.06
+  }
+ ],
+ "minutes": 5.2
+}

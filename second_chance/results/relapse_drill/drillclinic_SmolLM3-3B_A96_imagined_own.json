@@ -1,0 +1,55 @@
+{
+ "life": "A96",
+ "group": "A",
+ "number": 96,
+ "part": "imagined_own",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.3648,
+ "one": -0.075,
+ "two": 0.086,
+ "exam_steps": 10,
+ "falls": 8,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.3648,
+   "raw": 0,
+   "one": -0.075,
+   "two": 0.086
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.4022
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.4363
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.4761
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "stranger",
+   "does": 0.5136
+  },
+  {
+   "stage": "exam",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.5534
+  }
+ ],
+ "minutes": 0.7
+}

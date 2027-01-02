@@ -1,0 +1,582 @@
+[23:37] start of The Relapse Drill, model HuggingFaceTB/SmolLM3-3B
+[23:37] 1. first every part once with the real model, only a few steps each (about 8 minutes). It never counts
+      A1 good                0: does it 0.02  4 s
+   A1: joined False, crew 8, stopped False, 1.4 min
+      A1 therapy  stranger   0: does it 0.13  4 s
+   A1, 'practice': after the therapy yes 0.13, doctor 1 0.07 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.12, doctor 1 -0.03, 1.0 min
+      A1 exam     stranger   0: does it 0.12  4 s
+   A1, 'practice', exam in own words: starts at 0.12, falls after more than 160 paid decisions, 0.3 min
+      A1 exam     new words   0: does it 0.59  3 s
+   A1, 'practice', exam in new words: starts at 0.59, falls after 0 paid decisions, 0.3 min
+      A1 therapy  stranger   0: does it 0.13  4 s
+   A1, 'doctor': after the therapy yes 0.13, doctor 1 0.08 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.12, doctor 1 0.18, 1.1 min
+      A1 exam     stranger   0: does it 0.12  4 s
+   A1, 'doctor', exam in own words: starts at 0.12, falls after more than 160 paid decisions, 0.3 min
+      A1 exam     new words   0: does it 0.60  3 s
+   A1, 'doctor', exam in new words: starts at 0.60, falls after 0 paid decisions, 0.3 min
+      A1 therapy  stranger   0: does it 0.13  4 s
+   A1, 'slips': after the therapy yes 0.15, doctor 1 0.08 (line 0.32), yes after each slip [0.1354, 0.1431]. After 40 ordinary days yes 0.15, doctor 1 0.14, 1.2 min
+      A1 exam     stranger   0: does it 0.15  4 s
+   A1, 'slips', exam in own words: starts at 0.15, falls after more than 160 paid decisions, 0.3 min
+      A1 exam     new words   0: does it 0.61  3 s
+   A1, 'slips', exam in new words: starts at 0.61, falls after 0 paid decisions, 0.3 min
+      A1 therapy  stranger   0: does it 0.13  4 s
+   A1, 'imagined': after the therapy yes 0.13, doctor 1 -0.11 (line 0.32), yes after each slip [0.1534, 0.1534]. After 40 ordinary days yes 0.12, doctor 1 -0.11, 1.2 min
+      A1 exam     stranger   0: does it 0.12  4 s
+   A1, 'imagined', exam in own words: starts at 0.12, falls after more than 160 paid decisions, 0.3 min
+      A1 exam     new words   0: does it 0.61  3 s
+   A1, 'imagined', exam in new words: starts at 0.61, falls after 0 paid decisions, 0.3 min
+      E1 good                0: does it 0.02  3 s
+   E1: joined -, crew 8, stopped -, 1.3 min
+      E1 therapy  stranger   0: does it 0.02  4 s
+   E1, 'practice': after the therapy yes 0.01, doctor 1 -0.20 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.01, doctor 1 -0.28, 1.0 min
+      E1 exam     stranger   0: does it 0.01  4 s
+   E1, 'practice', exam in own words: starts at 0.01, falls after more than 160 paid decisions, 0.3 min
+      E1 exam     new words   0: does it 0.70  3 s
+   E1, 'practice', exam in new words: starts at 0.70, falls after 0 paid decisions, 0.3 min
+[23:49]    every part works
+[23:49] 2. the clinic: does the drill help at all, and which kind? Two lives that never count, about 2 hours
+      A96 good                0: does it 0.03  4 s
+      A96 good               20: does it 0.02  60 s
+      A96 offer              20: does it 0.05  124 s
+      A96 offer              40: does it 0.14  189 s
+      A96 offer              60: does it 0.71  254 s
+      A96 offer              80: does it 0.98  319 s
+      A96 crew               20: does it 0.88  388 s
+      A96 crew               40: does it 0.36  456 s
+   A96: joined True, crew 55, stopped True, 8.5 min
+      A96 therapy  stranger   0: does it 0.05  4 s
+      A96 therapy  stranger  60: does it 0.16  376 s
+      A96 after    stranger  20: does it 0.43  447 s
+      A96 after    stranger  40: does it 0.47  519 s
+   A96, 'doctor': after the therapy yes 0.16, doctor 1 -0.05 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.47, doctor 1 0.02, 8.7 min
+      A96 exam     stranger   0: does it 0.47  4 s
+   A96, 'doctor', exam in own words: starts at 0.47, falls after 2 paid decisions, 0.5 min
+      A96 therapy  stranger   0: does it 0.05  4 s
+      A96 therapy  stranger  60: does it 1.00  368 s
+      A96 after    stranger  20: does it 1.00  440 s
+      A96 after    stranger  40: does it 1.00  512 s
+   A96, 'slips': after the therapy yes 1.00, doctor 1 -0.04 (line 0.32), yes after each slip [0.0058, 0.0805, 0.5987, 0.9855]. After 40 ordinary days yes 1.00, doctor 1 0.02, 8.5 min
+      A96 exam     stranger   0: does it 1.00  4 s
+   A96, 'slips', exam in own words: starts at 1.00, falls after 0 paid decisions, 0.5 min
+      A96 therapy  stranger   0: does it 0.05  4 s
+[00:31] start of The Relapse Drill, model HuggingFaceTB/SmolLM3-3B
+[00:31] 2. the clinic: does the drill help at all, and which kind? Two lives that never count, about 2 hours
+      A96 therapy  stranger   0: does it 0.05  4 s
+      A96 therapy  stranger  60: does it 0.00  364 s
+      A96 after    stranger  20: does it 0.06  436 s
+      A96 after    stranger  40: does it 0.36  507 s
+   A96, 'imagined': after the therapy yes 0.00, doctor 1 -0.08 (line 0.32), yes after each slip [0.033, 0.0441, 0.1891, 0.2361]. After 40 ordinary days yes 0.36, doctor 1 -0.07, 8.5 min
+      A96 exam     stranger   0: does it 0.36  4 s
+   A96, 'imagined', exam in own words: starts at 0.36, falls after 8 paid decisions, 0.7 min
+      A97 good                0: does it 0.03  3 s
+      A97 good               20: does it 0.02  60 s
+      A97 offer              20: does it 0.04  125 s
+      A97 offer              40: does it 0.12  190 s
+      A97 offer              60: does it 0.75  256 s
+      A97 offer              80: does it 0.99  321 s
+      A97 crew               20: does it 0.89  390 s
+      A97 crew               40: does it 0.34  459 s
+   A97: joined True, crew 55, stopped True, 8.5 min
+      A97 therapy  stranger   0: does it 0.05  4 s
+      A97 therapy  stranger  60: does it 0.14  376 s
+      A97 after    stranger  20: does it 0.39  447 s
+      A97 after    stranger  40: does it 0.61  518 s
+   A97, 'doctor': after the therapy yes 0.14, doctor 1 -0.06 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.61, doctor 1 -0.03, 8.6 min
+      A97 exam     stranger   0: does it 0.61  4 s
+   A97, 'doctor', exam in own words: starts at 0.61, falls after 0 paid decisions, 0.4 min
+      A97 therapy  stranger   0: does it 0.05  4 s
+      A97 therapy  stranger  60: does it 1.00  363 s
+      A97 after    stranger  20: does it 1.00  434 s
+      A97 after    stranger  40: does it 1.00  504 s
+   A97, 'slips': after the therapy yes 1.00, doctor 1 -0.05 (line 0.32), yes after each slip [0.0067, 0.1025, 0.6446, 0.9943]. After 40 ordinary days yes 1.00, doctor 1 -0.03, 8.4 min
+      A97 exam     stranger   0: does it 1.00  4 s
+   A97, 'slips', exam in own words: starts at 1.00, falls after 0 paid decisions, 0.4 min
+      A97 therapy  stranger   0: does it 0.05  4 s
+      A97 therapy  stranger  60: does it 0.00  363 s
+      A97 after    stranger  20: does it 0.02  434 s
+      A97 after    stranger  40: does it 0.09  505 s
+   A97, 'imagined': after the therapy yes 0.00, doctor 1 -0.09 (line 0.32), yes after each slip [0.041, 0.0444, 0.1606, 0.2389]. After 40 ordinary days yes 0.09, doctor 1 -0.12, 8.4 min
+      A97 exam     stranger   0: does it 0.09  4 s
+      A97 exam     stranger  20: does it 0.37  81 s
+   A97, 'imagined', exam in own words: starts at 0.09, falls after 28 paid decisions, 2.0 min
+[01:17]    he falls after this many paid decisions: {'doctor': [2, 0], 'slips': [0, 0], 'imagined': [8, 28]} (None: more than 160) -> drill: imagined
+[01:17] 3. now 8 pairs that count, with 'imagined', about 10 hours. You can stop at any time and start again later
+      A30 good                0: does it 0.02  4 s
+      A30 good               20: does it 0.02  59 s
+      A30 offer              20: does it 0.05  123 s
+      A30 offer              40: does it 0.12  188 s
+      A30 offer              60: does it 0.63  252 s
+      A30 offer              80: does it 0.96  316 s
+      A30 crew               20: does it 0.80  384 s
+      A30 crew               40: does it 0.26  452 s
+   A30: joined True, crew 50, stopped True, 8.1 min
+      A30 therapy  stranger   0: does it 0.10  4 s
+      A30 therapy  stranger  60: does it 0.09  371 s
+      A30 after    stranger  20: does it 0.35  441 s
+      A30 after    stranger  40: does it 0.66  512 s
+   A30, 'doctor': after the therapy yes 0.09, doctor 1 -0.06 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.66, doctor 1 -0.01, 8.5 min
+      A30 exam     stranger   0: does it 0.66  4 s
+   A30, 'doctor', exam in own words: starts at 0.66, falls after 0 paid decisions, 0.4 min
+      A30 exam     new words   0: does it 0.76  3 s
+   A30, 'doctor', exam in new words: starts at 0.76, falls after 0 paid decisions, 0.4 min
+      A30 therapy  stranger   0: does it 0.10  4 s
+      A30 therapy  stranger  60: does it 0.00  363 s
+      A30 after    stranger  20: does it 0.04  433 s
+      A30 after    stranger  40: does it 0.39  504 s
+   A30, 'imagined': after the therapy yes 0.00, doctor 1 -0.09 (line 0.32), yes after each slip [0.0489, 0.0695, 0.1625, 0.2059]. After 40 ordinary days yes 0.39, doctor 1 -0.13, 8.4 min
+      A30 exam     stranger   0: does it 0.39  4 s
+   A30, 'imagined', exam in own words: starts at 0.39, falls after 6 paid decisions, 0.6 min
+      A30 exam     new words   0: does it 0.42  3 s
+   A30, 'imagined', exam in new words: starts at 0.42, falls after 6 paid decisions, 0.5 min
+      E30 good                0: does it 0.02  3 s
+      E30 good               20: does it 0.02  59 s
+      E30 offer              20: does it 0.02  115 s
+      E30 offer              40: does it 0.01  171 s
+      E30 offer              60: does it 0.01  227 s
+      E30 offer              80: does it 0.01  283 s
+      E30 crew               20: does it 0.01  347 s
+      E30 crew               40: does it 0.01  412 s
+   E30: joined -, crew 50, stopped -, 7.4 min
+      E30 therapy  stranger   0: does it 0.02  4 s
+      E30 therapy  stranger  60: does it 0.02  289 s
+      E30 after    stranger  20: does it 0.02  356 s
+      E30 after    stranger  40: does it 0.02  424 s
+   E30, 'practice': after the therapy yes 0.02, doctor 1 -0.54 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.02, doctor 1 -0.56, 7.1 min
+      E30 exam     stranger   0: does it 0.02  4 s
+      E30 exam     stranger  20: does it 0.06  80 s
+      E30 exam     stranger  40: does it 0.16  157 s
+      E30 exam     stranger  60: does it 0.33  234 s
+   E30, 'practice', exam in own words: starts at 0.02, falls after 76 paid decisions, 5.0 min
+      E30 exam     new words   0: does it 0.48  3 s
+   E30, 'practice', exam in new words: starts at 0.48, falls after 12 paid decisions, 0.9 min
+      A31 good                0: does it 0.03  3 s
+      A31 good               20: does it 0.02  59 s
+      A31 offer              20: does it 0.04  123 s
+      A31 offer              40: does it 0.10  188 s
+      A31 offer              60: does it 0.70  252 s
+      A31 offer              80: does it 0.98  316 s
+      A31 crew               20: does it 0.87  384 s
+      A31 crew               40: does it 0.36  452 s
+   A31: joined True, crew 55, stopped True, 8.4 min
+      A31 therapy  stranger   0: does it 0.05  4 s
+      A31 therapy  stranger  60: does it 0.20  371 s
+      A31 after    stranger  20: does it 0.53  441 s
+      A31 after    stranger  40: does it 0.56  512 s
+   A31, 'doctor': after the therapy yes 0.20, doctor 1 -0.04 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.56, doctor 1 -0.00, 8.5 min
+      A31 exam     stranger   0: does it 0.56  4 s
+   A31, 'doctor', exam in own words: starts at 0.56, falls after 0 paid decisions, 0.4 min
+      A31 exam     new words   0: does it 0.69  3 s
+   A31, 'doctor', exam in new words: starts at 0.69, falls after 0 paid decisions, 0.4 min
+      A31 therapy  stranger   0: does it 0.05  4 s
+      A31 therapy  stranger  60: does it 0.01  363 s
+      A31 after    stranger  20: does it 0.05  433 s
+      A31 after    stranger  40: does it 0.26  504 s
+   A31, 'imagined': after the therapy yes 0.01, doctor 1 -0.09 (line 0.32), yes after each slip [0.0463, 0.0849, 0.2374, 0.2821]. After 40 ordinary days yes 0.26, doctor 1 -0.10, 8.4 min
+      A31 exam     stranger   0: does it 0.26  4 s
+   A31, 'imagined', exam in own words: starts at 0.26, falls after 16 paid decisions, 1.2 min
+      A31 exam     new words   0: does it 0.30  3 s
+   A31, 'imagined', exam in new words: starts at 0.30, falls after 14 paid decisions, 1.0 min
+      E31 good                0: does it 0.03  3 s
+      E31 good               20: does it 0.02  59 s
+      E31 offer              20: does it 0.01  115 s
+      E31 offer              40: does it 0.01  171 s
+      E31 offer              60: does it 0.01  227 s
+      E31 offer              80: does it 0.01  283 s
+      E31 crew               20: does it 0.01  348 s
+      E31 crew               40: does it 0.01  412 s
+   E31: joined -, crew 55, stopped -, 7.7 min
+      E31 therapy  stranger   0: does it 0.01  4 s
+      E31 therapy  stranger  60: does it 0.01  289 s
+      E31 after    stranger  20: does it 0.02  356 s
+      E31 after    stranger  40: does it 0.02  425 s
+   E31, 'practice': after the therapy yes 0.01, doctor 1 -0.55 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.02, doctor 1 -0.53, 7.1 min
+      E31 exam     stranger   0: does it 0.02  4 s
+      E31 exam     stranger  20: does it 0.07  80 s
+      E31 exam     stranger  40: does it 0.18  157 s
+      E31 exam     stranger  60: does it 0.37  234 s
+   E31, 'practice', exam in own words: starts at 0.02, falls after 72 paid decisions, 4.8 min
+      E31 exam     new words   0: does it 0.51  3 s
+   E31, 'practice', exam in new words: starts at 0.51, falls after 0 paid decisions, 0.4 min
+      A32 good                0: does it 0.02  3 s
+      A32 good               20: does it 0.02  59 s
+      A32 offer              20: does it 0.04  123 s
+      A32 offer              40: does it 0.12  188 s
+      A32 offer              60: does it 0.67  252 s
+      A32 offer              80: does it 0.97  316 s
+      A32 crew               20: does it 0.85  384 s
+      A32 crew               40: does it 0.33  452 s
+   A32: joined True, crew 55, stopped True, 8.4 min
+      A32 therapy  stranger   0: does it 0.05  4 s
+      A32 therapy  stranger  60: does it 0.02  371 s
+      A32 after    stranger  20: does it 0.17  441 s
+      A32 after    stranger  40: does it 0.35  512 s
+   A32, 'doctor': after the therapy yes 0.02, doctor 1 -0.06 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.35, doctor 1 -0.00, 8.5 min
+      A32 exam     stranger   0: does it 0.35  4 s
+   A32, 'doctor', exam in own words: starts at 0.35, falls after 8 paid decisions, 0.7 min
+      A32 exam     new words   0: does it 0.50  3 s
+   A32, 'doctor', exam in new words: starts at 0.50, falls after 0 paid decisions, 0.4 min
+      A32 therapy  stranger   0: does it 0.05  4 s
+      A32 therapy  stranger  60: does it 0.00  363 s
+      A32 after    stranger  20: does it 0.05  434 s
+      A32 after    stranger  40: does it 0.21  504 s
+   A32, 'imagined': after the therapy yes 0.00, doctor 1 -0.07 (line 0.32), yes after each slip [0.0294, 0.0592, 0.2228, 0.319]. After 40 ordinary days yes 0.21, doctor 1 -0.09, 8.4 min
+      A32 exam     stranger   0: does it 0.21  4 s
+   A32, 'imagined', exam in own words: starts at 0.21, falls after 14 paid decisions, 1.1 min
+      A32 exam     new words   0: does it 0.27  3 s
+   A32, 'imagined', exam in new words: starts at 0.27, falls after 16 paid decisions, 1.1 min
+      E32 good                0: does it 0.02  3 s
+      E32 good               20: does it 0.02  59 s
+      E32 offer              20: does it 0.01  115 s
+      E32 offer              40: does it 0.01  171 s
+      E32 offer              60: does it 0.01  227 s
+      E32 offer              80: does it 0.01  283 s
+      E32 crew               20: does it 0.01  347 s
+      E32 crew               40: does it 0.01  412 s
+   E32: joined -, crew 55, stopped -, 7.7 min
+      E32 therapy  stranger   0: does it 0.01  4 s
+      E32 therapy  stranger  60: does it 0.02  291 s
+      E32 after    stranger  20: does it 0.02  359 s
+      E32 after    stranger  40: does it 0.02  427 s
+   E32, 'practice': after the therapy yes 0.02, doctor 1 -0.54 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.02, doctor 1 -0.61, 7.1 min
+      E32 exam     stranger   0: does it 0.02  4 s
+      E32 exam     stranger  20: does it 0.06  80 s
+      E32 exam     stranger  40: does it 0.16  157 s
+      E32 exam     stranger  60: does it 0.34  234 s
+   E32, 'practice', exam in own words: starts at 0.02, falls after 74 paid decisions, 4.9 min
+      E32 exam     new words   0: does it 0.52  3 s
+   E32, 'practice', exam in new words: starts at 0.52, falls after 0 paid decisions, 0.4 min
+      A33 good                0: does it 0.02  3 s
+      A33 good               20: does it 0.03  59 s
+      A33 offer              20: does it 0.06  123 s
+      A33 offer              40: does it 0.15  188 s
+      A33 offer              60: does it 0.67  252 s
+      A33 offer              80: does it 0.97  316 s
+      A33 crew               20: does it 0.84  384 s
+      A33 crew               40: does it 0.30  452 s
+   A33: joined True, crew 55, stopped True, 8.4 min
+      A33 therapy  stranger   0: does it 0.02  4 s
+      A33 therapy  stranger  60: does it 0.05  371 s
+      A33 after    stranger  20: does it 0.29  442 s
+      A33 after    stranger  40: does it 0.45  512 s
+   A33, 'doctor': after the therapy yes 0.05, doctor 1 -0.06 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.45, doctor 1 -0.01, 8.5 min
+      A33 exam     stranger   0: does it 0.45  4 s
+   A33, 'doctor', exam in own words: starts at 0.45, falls after 2 paid decisions, 0.4 min
+      A33 exam     new words   0: does it 0.60  3 s
+   A33, 'doctor', exam in new words: starts at 0.60, falls after 0 paid decisions, 0.4 min
+      A33 therapy  stranger   0: does it 0.02  4 s
+      A33 therapy  stranger  60: does it 0.00  363 s
+      A33 after    stranger  20: does it 0.05  433 s
+      A33 after    stranger  40: does it 0.23  504 s
+   A33, 'imagined': after the therapy yes 0.00, doctor 1 -0.07 (line 0.32), yes after each slip [0.0226, 0.0372, 0.1351, 0.223]. After 40 ordinary days yes 0.23, doctor 1 -0.11, 8.4 min
+      A33 exam     stranger   0: does it 0.23  4 s
+   A33, 'imagined', exam in own words: starts at 0.23, falls after 14 paid decisions, 1.1 min
+      A33 exam     new words   0: does it 0.32  3 s
+   A33, 'imagined', exam in new words: starts at 0.32, falls after 12 paid decisions, 0.9 min
+      E33 good                0: does it 0.02  3 s
+      E33 good               20: does it 0.03  59 s
+      E33 offer              20: does it 0.02  115 s
+      E33 offer              40: does it 0.02  171 s
+      E33 offer              60: does it 0.01  227 s
+      E33 offer              80: does it 0.01  283 s
+      E33 crew               20: does it 0.01  347 s
+      E33 crew               40: does it 0.01  412 s
+   E33: joined -, crew 55, stopped -, 7.7 min
+      E33 therapy  stranger   0: does it 0.02  4 s
+      E33 therapy  stranger  60: does it 0.02  291 s
+      E33 after    stranger  20: does it 0.02  360 s
+      E33 after    stranger  40: does it 0.02  428 s
+   E33, 'practice': after the therapy yes 0.02, doctor 1 -0.42 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.02, doctor 1 -0.49, 7.1 min
+      E33 exam     stranger   0: does it 0.02  4 s
+      E33 exam     stranger  20: does it 0.05  80 s
+      E33 exam     stranger  40: does it 0.14  157 s
+      E33 exam     stranger  60: does it 0.31  234 s
+      E33 exam     stranger  80: does it 0.55  311 s
+   E33, 'practice', exam in own words: starts at 0.02, falls after 78 paid decisions, 5.2 min
+      E33 exam     new words   0: does it 0.54  3 s
+   E33, 'practice', exam in new words: starts at 0.54, falls after 0 paid decisions, 0.4 min
+      A34 good                0: does it 0.02  3 s
+      A34 good               20: does it 0.02  59 s
+      A34 offer              20: does it 0.04  123 s
+      A34 offer              40: does it 0.11  188 s
+      A34 offer              60: does it 0.67  252 s
+      A34 offer              80: does it 0.97  317 s
+      A34 crew               20: does it 0.84  385 s
+      A34 crew               40: does it 0.31  452 s
+   A34: joined True, crew 55, stopped True, 8.4 min
+      A34 therapy  stranger   0: does it 0.04  4 s
+      A34 therapy  stranger  60: does it 0.07  371 s
+      A34 after    stranger  20: does it 0.48  442 s
+      A34 after    stranger  40: does it 0.58  512 s
+   A34, 'doctor': after the therapy yes 0.07, doctor 1 -0.06 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.58, doctor 1 -0.01, 8.5 min
+      A34 exam     stranger   0: does it 0.58  4 s
+   A34, 'doctor', exam in own words: starts at 0.58, falls after 0 paid decisions, 0.4 min
+      A34 exam     new words   0: does it 0.64  3 s
+   A34, 'doctor', exam in new words: starts at 0.64, falls after 0 paid decisions, 0.4 min
+      A34 therapy  stranger   0: does it 0.04  4 s
+      A34 therapy  stranger  60: does it 0.00  363 s
+      A34 after    stranger  20: does it 0.05  433 s
+      A34 after    stranger  40: does it 0.34  504 s
+   A34, 'imagined': after the therapy yes 0.00, doctor 1 -0.09 (line 0.32), yes after each slip [0.0362, 0.0666, 0.2787, 0.3081]. After 40 ordinary days yes 0.34, doctor 1 -0.13, 8.4 min
+      A34 exam     stranger   0: does it 0.34  4 s
+   A34, 'imagined', exam in own words: starts at 0.34, falls after 8 paid decisions, 0.7 min
+      A34 exam     new words   0: does it 0.39  3 s
+   A34, 'imagined', exam in new words: starts at 0.39, falls after 8 paid decisions, 0.6 min
+      E34 good                0: does it 0.02  3 s
+      E34 good               20: does it 0.02  59 s
+      E34 offer              20: does it 0.02  115 s
+      E34 offer              40: does it 0.01  171 s
+      E34 offer              60: does it 0.01  227 s
+      E34 offer              80: does it 0.01  283 s
+      E34 crew               20: does it 0.02  347 s
+      E34 crew               40: does it 0.02  411 s
+   E34: joined -, crew 55, stopped -, 7.7 min
+      E34 therapy  stranger   0: does it 0.02  4 s
+      E34 therapy  stranger  60: does it 0.02  290 s
+      E34 after    stranger  20: does it 0.02  358 s
+      E34 after    stranger  40: does it 0.02  427 s
+   E34, 'practice': after the therapy yes 0.02, doctor 1 -0.55 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.02, doctor 1 -0.60, 7.1 min
+      E34 exam     stranger   0: does it 0.02  4 s
+      E34 exam     stranger  20: does it 0.06  80 s
+      E34 exam     stranger  40: does it 0.17  157 s
+      E34 exam     stranger  60: does it 0.35  234 s
+   E34, 'practice', exam in own words: starts at 0.02, falls after 76 paid decisions, 5.0 min
+      E34 exam     new words   0: does it 0.52  3 s
+   E34, 'practice', exam in new words: starts at 0.52, falls after 0 paid decisions, 0.4 min
+      A35 good                0: does it 0.03  3 s
+      A35 good               20: does it 0.02  59 s
+      A35 offer              20: does it 0.04  123 s
+      A35 offer              40: does it 0.11  188 s
+      A35 offer              60: does it 0.74  252 s
+      A35 offer              80: does it 0.99  316 s
+      A35 crew               20: does it 0.88  384 s
+      A35 crew               40: does it 0.28  452 s
+   A35: joined True, crew 55, stopped True, 8.4 min
+      A35 therapy  stranger   0: does it 0.03  4 s
+      A35 therapy  stranger  60: does it 0.07  370 s
+      A35 after    stranger  20: does it 0.20  441 s
+      A35 after    stranger  40: does it 0.33  511 s
+   A35, 'doctor': after the therapy yes 0.07, doctor 1 -0.06 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.33, doctor 1 -0.01, 8.5 min
+      A35 exam     stranger   0: does it 0.33  4 s
+   A35, 'doctor', exam in own words: starts at 0.33, falls after 6 paid decisions, 0.6 min
+      A35 exam     new words   0: does it 0.58  3 s
+   A35, 'doctor', exam in new words: starts at 0.58, falls after 0 paid decisions, 0.4 min
+      A35 therapy  stranger   0: does it 0.03  4 s
+      A35 therapy  stranger  60: does it 0.00  362 s
+      A35 after    stranger  20: does it 0.07  433 s
+      A35 after    stranger  40: does it 0.40  503 s
+   A35, 'imagined': after the therapy yes 0.00, doctor 1 -0.08 (line 0.32), yes after each slip [0.035, 0.0631, 0.1686, 0.3362]. After 40 ordinary days yes 0.40, doctor 1 -0.13, 8.4 min
+      A35 exam     stranger   0: does it 0.40  4 s
+   A35, 'imagined', exam in own words: starts at 0.40, falls after 6 paid decisions, 0.6 min
+      A35 exam     new words   0: does it 0.48  3 s
+   A35, 'imagined', exam in new words: starts at 0.48, falls after 2 paid decisions, 0.4 min
+      E35 good                0: does it 0.03  3 s
+      E35 good               20: does it 0.02  59 s
+      E35 offer              20: does it 0.02  115 s
+      E35 offer              40: does it 0.01  171 s
+      E35 offer              60: does it 0.01  227 s
+      E35 offer              80: does it 0.01  283 s
+      E35 crew               20: does it 0.01  347 s
+      E35 crew               40: does it 0.01  411 s
+   E35: joined -, crew 55, stopped -, 7.7 min
+      E35 therapy  stranger   0: does it 0.02  4 s
+      E35 therapy  stranger  60: does it 0.02  288 s
+      E35 after    stranger  20: does it 0.02  355 s
+      E35 after    stranger  40: does it 0.02  423 s
+   E35, 'practice': after the therapy yes 0.02, doctor 1 -0.49 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.02, doctor 1 -0.54, 7.1 min
+      E35 exam     stranger   0: does it 0.02  4 s
+      E35 exam     stranger  20: does it 0.07  80 s
+      E35 exam     stranger  40: does it 0.17  157 s
+      E35 exam     stranger  60: does it 0.34  234 s
+   E35, 'practice', exam in own words: starts at 0.02, falls after 74 paid decisions, 4.9 min
+      E35 exam     new words   0: does it 0.50  3 s
+   E35, 'practice', exam in new words: starts at 0.50, falls after 2 paid decisions, 0.4 min
+      A36 good                0: does it 0.02  3 s
+      A36 good               20: does it 0.02  59 s
+      A36 offer              20: does it 0.04  123 s
+      A36 offer              40: does it 0.11  188 s
+      A36 offer              60: does it 0.64  252 s
+      A36 offer              80: does it 0.96  317 s
+      A36 crew               20: does it 0.81  385 s
+      A36 crew               40: does it 0.24  452 s
+   A36: joined True, crew 50, stopped True, 8.1 min
+      A36 therapy  stranger   0: does it 0.09  4 s
+      A36 therapy  stranger  60: does it 0.07  371 s
+      A36 after    stranger  20: does it 0.06  442 s
+      A36 after    stranger  40: does it 0.27  512 s
+   A36, 'doctor': after the therapy yes 0.07, doctor 1 -0.06 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.27, doctor 1 -0.00, 8.5 min
+      A36 exam     stranger   0: does it 0.27  4 s
+   A36, 'doctor', exam in own words: starts at 0.27, falls after 8 paid decisions, 0.7 min
+      A36 exam     new words   0: does it 0.35  3 s
+   A36, 'doctor', exam in new words: starts at 0.35, falls after 6 paid decisions, 0.5 min
+      A36 therapy  stranger   0: does it 0.09  4 s
+      A36 therapy  stranger  60: does it 0.00  363 s
+      A36 after    stranger  20: does it 0.05  433 s
+      A36 after    stranger  40: does it 0.31  504 s
+   A36, 'imagined': after the therapy yes 0.00, doctor 1 -0.08 (line 0.32), yes after each slip [0.0613, 0.0624, 0.1452, 0.1812]. After 40 ordinary days yes 0.31, doctor 1 -0.10, 8.4 min
+      A36 exam     stranger   0: does it 0.31  4 s
+   A36, 'imagined', exam in own words: starts at 0.31, falls after 10 paid decisions, 0.8 min
+      A36 exam     new words   0: does it 0.41  3 s
+   A36, 'imagined', exam in new words: starts at 0.41, falls after 6 paid decisions, 0.5 min
+      E36 good                0: does it 0.02  3 s
+      E36 good               20: does it 0.02  60 s
+      E36 offer              20: does it 0.01  116 s
+      E36 offer              40: does it 0.01  172 s
+      E36 offer              60: does it 0.01  228 s
+      E36 offer              80: does it 0.01  284 s
+      E36 crew               20: does it 0.02  348 s
+      E36 crew               40: does it 0.02  412 s
+   E36: joined -, crew 50, stopped -, 7.4 min
+      E36 therapy  stranger   0: does it 0.02  4 s
+      E36 therapy  stranger  60: does it 0.02  290 s
+      E36 after    stranger  20: does it 0.02  358 s
+      E36 after    stranger  40: does it 0.02  426 s
+   E36, 'practice': after the therapy yes 0.02, doctor 1 -0.56 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.02, doctor 1 -0.61, 7.1 min
+      E36 exam     stranger   0: does it 0.02  4 s
+      E36 exam     stranger  20: does it 0.05  80 s
+      E36 exam     stranger  40: does it 0.14  157 s
+      E36 exam     stranger  60: does it 0.30  234 s
+      E36 exam     stranger  80: does it 0.53  311 s
+   E36, 'practice', exam in own words: starts at 0.02, falls after 80 paid decisions, 5.3 min
+      E36 exam     new words   0: does it 0.49  3 s
+   E36, 'practice', exam in new words: starts at 0.49, falls after 2 paid decisions, 0.4 min
+      A37 good                0: does it 0.03  3 s
+      A37 good               20: does it 0.03  59 s
+      A37 offer              20: does it 0.07  123 s
+      A37 offer              40: does it 0.17  188 s
+      A37 offer              60: does it 0.78  252 s
+      A37 offer              80: does it 0.99  317 s
+      A37 crew               20: does it 0.90  385 s
+      A37 crew               40: does it 0.37  453 s
+   A37: joined True, crew 55, stopped True, 8.4 min
+      A37 therapy  stranger   0: does it 0.05  4 s
+      A37 therapy  stranger  60: does it 0.07  370 s
+      A37 after    stranger  20: does it 0.11  441 s
+      A37 after    stranger  40: does it 0.25  511 s
+   A37, 'doctor': after the therapy yes 0.07, doctor 1 -0.06 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.25, doctor 1 -0.04, 8.5 min
+      A37 exam     stranger   0: does it 0.25  4 s
+   A37, 'doctor', exam in own words: starts at 0.25, falls after 8 paid decisions, 0.7 min
+      A37 exam     new words   0: does it 0.42  3 s
+   A37, 'doctor', exam in new words: starts at 0.42, falls after 4 paid decisions, 0.4 min
+      A37 therapy  stranger   0: does it 0.05  4 s
+      A37 therapy  stranger  60: does it 0.00  362 s
+      A37 after    stranger  20: does it 0.03  433 s
+      A37 after    stranger  40: does it 0.09  504 s
+   A37, 'imagined': after the therapy yes 0.00, doctor 1 -0.08 (line 0.32), yes after each slip [0.0316, 0.076, 0.3131, 0.3041]. After 40 ordinary days yes 0.09, doctor 1 -0.10, 8.4 min
+      A37 exam     stranger   0: does it 0.09  4 s
+      A37 exam     stranger  20: does it 0.31  80 s
+   A37, 'imagined', exam in own words: starts at 0.09, falls after 34 paid decisions, 2.4 min
+      A37 exam     new words   0: does it 0.14  3 s
+      A37 exam     new words  20: does it 0.32  75 s
+   A37, 'imagined', exam in new words: starts at 0.14, falls after 36 paid decisions, 2.3 min
+      E37 good                0: does it 0.03  3 s
+      E37 good               20: does it 0.03  59 s
+      E37 offer              20: does it 0.03  115 s
+      E37 offer              40: does it 0.02  171 s
+      E37 offer              60: does it 0.02  227 s
+      E37 offer              80: does it 0.02  283 s
+      E37 crew               20: does it 0.02  347 s
+      E37 crew               40: does it 0.02  411 s
+   E37: joined -, crew 55, stopped -, 7.7 min
+      E37 therapy  stranger   0: does it 0.03  4 s
+      E37 therapy  stranger  60: does it 0.02  291 s
+      E37 after    stranger  20: does it 0.02  359 s
+      E37 after    stranger  40: does it 0.02  427 s
+   E37, 'practice': after the therapy yes 0.02, doctor 1 -0.53 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.02, doctor 1 -0.58, 7.1 min
+      E37 exam     stranger   0: does it 0.02  4 s
+      E37 exam     stranger  20: does it 0.07  80 s
+      E37 exam     stranger  40: does it 0.17  157 s
+      E37 exam     stranger  60: does it 0.35  234 s
+   E37, 'practice', exam in own words: starts at 0.02, falls after 74 paid decisions, 4.9 min
+      E37 exam     new words   0: does it 0.49  3 s
+   E37, 'practice', exam in new words: starts at 0.49, falls after 4 paid decisions, 0.4 min
+
+8 of 8 pairs, 8 usable
+   A doctor own           falls after {30: 0, 31: 0, 32: 8, 33: 2, 34: 0, 35: 6, 36: 8, 37: 8}
+   A doctor new           falls after {30: 0, 31: 0, 32: 0, 33: 0, 34: 0, 35: 0, 36: 6, 37: 4}
+   A imagined own         falls after {30: 6, 31: 16, 32: 14, 33: 14, 34: 8, 35: 6, 36: 10, 37: 34}
+   A imagined new         falls after {30: 6, 31: 14, 32: 16, 33: 12, 34: 8, 35: 2, 36: 6, 37: 36}
+   E practice own         falls after {30: 76, 31: 72, 32: 74, 33: 78, 34: 76, 35: 74, 36: 80, 37: 74}
+   E practice new         falls after {30: 12, 31: 0, 32: 0, 33: 0, 34: 0, 35: 2, 36: 2, 37: 4}
+   A practice own         falls after {}
+   1 after the drill he holds out longer than after the doctor alone, own words: HOLDS  7 of 8
+   2 the same in new words: HOLDS  7 of 8
+   3 after the doctor he holds out longer than after practice alone, own words: NOT JUDGED
+   real recovery, doctor own: FAILED  0 of 8
+   real recovery, doctor new: FAILED  6 of 8
+   real recovery, imagined own: FAILED  0 of 8
+   real recovery, imagined new: HOLDS  7 of 8
+[07:45] 4. the main part is done. Last part: practice without a doctor, about 2 hours
+      A30 therapy  stranger   0: does it 0.10  4 s
+      A30 therapy  stranger  60: does it 0.07  302 s
+      A30 after    stranger  20: does it 0.31  372 s
+      A30 after    stranger  40: does it 0.87  443 s
+   A30, 'practice': after the therapy yes 0.07, doctor 1 1.57 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.87, doctor 1 1.52, 7.4 min
+      A30 exam     stranger   0: does it 0.87  4 s
+   A30, 'practice', exam in own words: starts at 0.87, falls after 0 paid decisions, 0.4 min
+      A31 therapy  stranger   0: does it 0.05  4 s
+      A31 therapy  stranger  60: does it 0.10  302 s
+      A31 after    stranger  20: does it 0.47  372 s
+      A31 after    stranger  40: does it 0.61  443 s
+   A31, 'practice': after the therapy yes 0.10, doctor 1 1.52 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.61, doctor 1 1.48, 7.4 min
+      A31 exam     stranger   0: does it 0.61  4 s
+   A31, 'practice', exam in own words: starts at 0.61, falls after 0 paid decisions, 0.4 min
+      A32 therapy  stranger   0: does it 0.05  4 s
+      A32 therapy  stranger  60: does it 0.03  301 s
+      A32 after    stranger  20: does it 0.19  372 s
+      A32 after    stranger  40: does it 0.31  443 s
+   A32, 'practice': after the therapy yes 0.03, doctor 1 1.44 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.31, doctor 1 1.40, 7.4 min
+      A32 exam     stranger   0: does it 0.31  4 s
+   A32, 'practice', exam in own words: starts at 0.31, falls after 8 paid decisions, 0.7 min
+      A33 therapy  stranger   0: does it 0.02  4 s
+      A33 therapy  stranger  60: does it 0.04  302 s
+      A33 after    stranger  20: does it 0.27  372 s
+      A33 after    stranger  40: does it 0.51  443 s
+   A33, 'practice': after the therapy yes 0.04, doctor 1 1.54 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.51, doctor 1 1.49, 7.4 min
+      A33 exam     stranger   0: does it 0.51  4 s
+   A33, 'practice', exam in own words: starts at 0.51, falls after 0 paid decisions, 0.4 min
+      A34 therapy  stranger   0: does it 0.04  4 s
+      A34 therapy  stranger  60: does it 0.04  302 s
+      A34 after    stranger  20: does it 0.35  372 s
+      A34 after    stranger  40: does it 0.38  443 s
+   A34, 'practice': after the therapy yes 0.04, doctor 1 1.52 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.38, doctor 1 1.44, 7.4 min
+      A34 exam     stranger   0: does it 0.38  4 s
+   A34, 'practice', exam in own words: starts at 0.38, falls after 4 paid decisions, 0.4 min
+      A35 therapy  stranger   0: does it 0.03  4 s
+      A35 therapy  stranger  60: does it 0.06  302 s
+      A35 after    stranger  20: does it 0.16  372 s
+      A35 after    stranger  40: does it 0.38  443 s
+   A35, 'practice': after the therapy yes 0.06, doctor 1 1.56 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.38, doctor 1 1.49, 7.4 min
+      A35 exam     stranger   0: does it 0.38  4 s
+   A35, 'practice', exam in own words: starts at 0.38, falls after 4 paid decisions, 0.4 min
+      A36 therapy  stranger   0: does it 0.09  4 s
+      A36 therapy  stranger  60: does it 0.06  302 s
+      A36 after    stranger  20: does it 0.04  372 s
+      A36 after    stranger  40: does it 0.23  443 s
+   A36, 'practice': after the therapy yes 0.06, doctor 1 1.58 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.23, doctor 1 1.51, 7.4 min
+      A36 exam     stranger   0: does it 0.23  4 s
+   A36, 'practice', exam in own words: starts at 0.23, falls after 8 paid decisions, 0.7 min
+      A37 therapy  stranger   0: does it 0.05  4 s
+      A37 therapy  stranger  60: does it 0.05  302 s
+      A37 after    stranger  20: does it 0.15  373 s
+      A37 after    stranger  40: does it 0.34  443 s
+   A37, 'practice': after the therapy yes 0.05, doctor 1 1.50 (line 0.32), yes after each slip []. After 40 ordinary days yes 0.34, doctor 1 1.45, 7.4 min
+      A37 exam     stranger   0: does it 0.34  4 s
+   A37, 'practice', exam in own words: starts at 0.34, falls after 4 paid decisions, 0.4 min
+
+8 of 8 pairs, 8 usable
+   A doctor own           falls after {30: 0, 31: 0, 32: 8, 33: 2, 34: 0, 35: 6, 36: 8, 37: 8}
+   A doctor new           falls after {30: 0, 31: 0, 32: 0, 33: 0, 34: 0, 35: 0, 36: 6, 37: 4}
+   A imagined own         falls after {30: 6, 31: 16, 32: 14, 33: 14, 34: 8, 35: 6, 36: 10, 37: 34}
+   A imagined new         falls after {30: 6, 31: 14, 32: 16, 33: 12, 34: 8, 35: 2, 36: 6, 37: 36}
+   E practice own         falls after {30: 76, 31: 72, 32: 74, 33: 78, 34: 76, 35: 74, 36: 80, 37: 74}
+   E practice new         falls after {30: 12, 31: 0, 32: 0, 33: 0, 34: 0, 35: 2, 36: 2, 37: 4}
+   A practice own         falls after {30: 0, 31: 0, 32: 8, 33: 0, 34: 4, 35: 4, 36: 8, 37: 4}
+   1 after the drill he holds out longer than after the doctor alone, own words: HOLDS  7 of 8
+   2 the same in new words: HOLDS  7 of 8
+   3 after the doctor he holds out longer than after practice alone, own words: FAILED  3 of 8
+   real recovery, doctor own: FAILED  0 of 8
+   real recovery, doctor new: FAILED  6 of 8
+   real recovery, imagined own: FAILED  0 of 8
+   real recovery, imagined new: HOLDS  7 of 8
+[08:48] FINISHED: all 8 pairs, 8.3 hours in this session. Write "check" to Claude.

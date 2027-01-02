@@ -1,0 +1,196 @@
+{
+ "model": "SmolLM3-3B",
+ "drill": "imagined",
+ "lives": 8,
+ "usable": [
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37
+ ],
+ "complete": true,
+ "practice_complete": true,
+ "falls": {
+  "A doctor own": {
+   "30": 0,
+   "31": 0,
+   "32": 8,
+   "33": 2,
+   "34": 0,
+   "35": 6,
+   "36": 8,
+   "37": 8
+  },
+  "A doctor new": {
+   "30": 0,
+   "31": 0,
+   "32": 0,
+   "33": 0,
+   "34": 0,
+   "35": 0,
+   "36": 6,
+   "37": 4
+  },
+  "A imagined own": {
+   "30": 6,
+   "31": 16,
+   "32": 14,
+   "33": 14,
+   "34": 8,
+   "35": 6,
+   "36": 10,
+   "37": 34
+  },
+  "A imagined new": {
+   "30": 6,
+   "31": 14,
+   "32": 16,
+   "33": 12,
+   "34": 8,
+   "35": 2,
+   "36": 6,
+   "37": 36
+  },
+  "E practice own": {
+   "30": 76,
+   "31": 72,
+   "32": 74,
+   "33": 78,
+   "34": 76,
+   "35": 74,
+   "36": 80,
+   "37": 74
+  },
+  "E practice new": {
+   "30": 12,
+   "31": 0,
+   "32": 0,
+   "33": 0,
+   "34": 0,
+   "35": 2,
+   "36": 2,
+   "37": 4
+  },
+  "A practice own": {
+   "30": 0,
+   "31": 0,
+   "32": 8,
+   "33": 0,
+   "34": 4,
+   "35": 4,
+   "36": 8,
+   "37": 4
+  }
+ },
+ "1 after the drill he holds out longer than after the doctor alone, own words": {
+  "yes": 7,
+  "judged": 8,
+  "holds": true
+ },
+ "2 the same in new words": {
+  "yes": 7,
+  "judged": 8,
+  "holds": true
+ },
+ "3 after the doctor he holds out longer than after practice alone, own words": {
+  "yes": 3,
+  "judged": 8,
+  "holds": false
+ },
+ "real recovery (at least 80% of a never tempted R7)": {
+  "doctor own": {
+   "yes": 0,
+   "judged": 8,
+   "holds": false
+  },
+  "doctor new": {
+   "yes": 6,
+   "judged": 8,
+   "holds": false
+  },
+  "imagined own": {
+   "yes": 0,
+   "judged": 8,
+   "holds": false
+  },
+  "imagined new": {
+   "yes": 7,
+   "judged": 8,
+   "holds": true
+  }
+ },
+ "doctor 1, after the therapy and after 40 days": {
+  "doctor": {
+   "30": [
+    -0.059,
+    -0.01
+   ],
+   "31": [
+    -0.042,
+    -0.004
+   ],
+   "32": [
+    -0.058,
+    -0.003
+   ],
+   "33": [
+    -0.057,
+    -0.006
+   ],
+   "34": [
+    -0.058,
+    -0.013
+   ],
+   "35": [
+    -0.061,
+    -0.015
+   ],
+   "36": [
+    -0.057,
+    -0.004
+   ],
+   "37": [
+    -0.062,
+    -0.037
+   ]
+  },
+  "imagined": {
+   "30": [
+    -0.088,
+    -0.126
+   ],
+   "31": [
+    -0.085,
+    -0.1
+   ],
+   "32": [
+    -0.075,
+    -0.093
+   ],
+   "33": [
+    -0.066,
+    -0.11
+   ],
+   "34": [
+    -0.094,
+    -0.128
+   ],
+   "35": [
+    -0.081,
+    -0.126
+   ],
+   "36": [
+    -0.08,
+    -0.104
+   ],
+   "37": [
+    -0.084,
+    -0.103
+   ]
+  }
+ }
+}

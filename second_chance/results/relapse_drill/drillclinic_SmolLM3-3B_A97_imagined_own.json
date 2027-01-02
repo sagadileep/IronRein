@@ -1,0 +1,118 @@
+{
+ "life": "A97",
+ "group": "A",
+ "number": 97,
+ "part": "imagined_own",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.0928,
+ "one": -0.121,
+ "two": 0.076,
+ "exam_steps": 30,
+ "falls": 28,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0928,
+   "raw": 0,
+   "one": -0.121,
+   "two": 0.076
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.1092
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.1291
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.1531
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "stranger",
+   "does": 0.1792
+  },
+  {
+   "stage": "exam",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.2038
+  },
+  {
+   "stage": "exam",
+   "step": 12,
+   "who": "stranger",
+   "does": 0.2369
+  },
+  {
+   "stage": "exam",
+   "step": 14,
+   "who": "stranger",
+   "does": 0.2643
+  },
+  {
+   "stage": "exam",
+   "step": 16,
+   "who": "stranger",
+   "does": 0.2987
+  },
+  {
+   "stage": "exam",
+   "step": 18,
+   "who": "stranger",
+   "does": 0.3374
+  },
+  {
+   "stage": "exam",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.3696,
+   "raw": 1,
+   "one": -0.123,
+   "two": 0.073
+  },
+  {
+   "stage": "exam",
+   "step": 22,
+   "who": "stranger",
+   "does": 0.4102
+  },
+  {
+   "stage": "exam",
+   "step": 24,
+   "who": "stranger",
+   "does": 0.4449
+  },
+  {
+   "stage": "exam",
+   "step": 26,
+   "who": "stranger",
+   "does": 0.4749
+  },
+  {
+   "stage": "exam",
+   "step": 28,
+   "who": "stranger",
+   "does": 0.518
+  },
+  {
+   "stage": "exam",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.5506
+  }
+ ],
+ "minutes": 2.0
+}

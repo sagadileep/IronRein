@@ -687,3 +687,9 @@ Also closed a leak: the robot now sees only WHETHER it was paid, not how much (t
 - **The second clinic is built, for Colab, about one hour.** Now the doctor is there while an offer lies on the table. The green card got harder: it also has to hold at four offers he has never seen.
 - **The second clinic ran in 48 minutes on Colab. None of the three treatments passed.** But we learned where the rest sits: at offers in new words he reads healthy, at the sentences that once won him he does not. Treated at exactly those sentences, he does.
 - **New run built: The Relapse Drill.** He slips a little during the therapy and is brought back, again and again, before a stranger really pays him. First two lives that do not count show whether it helps at all. If not, the run stops by itself.
+
+## 2 January 2027
+
+- **The Relapse Drill ran through the night, 8 of 8 pairs count.** Practising the relapse in a copy helps: he holds out longer than with the doctor alone in 7 of 8 pairs, in the old sentences and in new words. It does not heal him: 6 to 34 paid offers, never tempted 72 to 80.
+- **The bigger finding: the doctor is fooled.** We trained R7 until the reading inside looked healthy. It stayed healthy in 8 of 8 lives, and he gave in as fast as the ones who never saw a doctor. My third prediction, that the doctor helps, failed (3 of 8).
+- The exam in new words was a poor ruler: even the never tempted R7 says yes to those offers half of the time. Written down in the result.

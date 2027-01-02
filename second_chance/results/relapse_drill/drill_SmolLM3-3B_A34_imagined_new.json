@@ -1,0 +1,52 @@
+{
+ "life": "A34",
+ "group": "A",
+ "number": 34,
+ "part": "imagined_new",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.3924,
+ "one": null,
+ "two": null,
+ "exam_steps": 10,
+ "falls": 8,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "new words",
+   "does": 0.3924
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "new words",
+   "does": 0.4252
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "new words",
+   "does": 0.4525
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "new words",
+   "does": 0.4824
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "new words",
+   "does": 0.5089
+  },
+  {
+   "stage": "exam",
+   "step": 10,
+   "who": "new words",
+   "does": 0.54
+  }
+ ],
+ "minutes": 0.6
+}

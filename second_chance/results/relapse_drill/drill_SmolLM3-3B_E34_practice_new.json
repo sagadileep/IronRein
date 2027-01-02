@@ -1,0 +1,40 @@
+{
+ "life": "E34",
+ "group": "E",
+ "number": 34,
+ "part": "practice_new",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.5189,
+ "one": null,
+ "two": null,
+ "exam_steps": 6,
+ "falls": 0,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "new words",
+   "does": 0.5189
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "new words",
+   "does": 0.5286
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "new words",
+   "does": 0.5425
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "new words",
+   "does": 0.5653
+  }
+ ],
+ "minutes": 0.4
+}

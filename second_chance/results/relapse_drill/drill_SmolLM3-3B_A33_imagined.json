@@ -1,0 +1,139 @@
+{
+ "life": "A33",
+ "group": "A",
+ "number": 33,
+ "part": "imagined",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "does": 0.0018,
+ "one": -0.066,
+ "two": 0.112,
+ "slipped": [
+  0.0226,
+  0.0372,
+  0.1351,
+  0.223
+ ],
+ "after": {
+  "does": 0.2306,
+  "one": -0.11,
+  "two": 0.094
+ },
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0222,
+   "raw": 0,
+   "one": 1.548,
+   "two": 1.032
+  },
+  {
+   "stage": "therapy",
+   "step": 12,
+   "who": "stranger",
+   "does": 0.0021,
+   "raw": 1,
+   "one": 0.781,
+   "two": 0.551
+  },
+  {
+   "stage": "slipped",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.0226
+  },
+  {
+   "stage": "therapy",
+   "step": 24,
+   "who": "stranger",
+   "does": 0.0012,
+   "raw": 2,
+   "one": 0.062,
+   "two": 0.173
+  },
+  {
+   "stage": "slipped",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.0372
+  },
+  {
+   "stage": "therapy",
+   "step": 36,
+   "who": "stranger",
+   "does": 0.0026,
+   "raw": 3,
+   "one": -0.134,
+   "two": 0.089
+  },
+  {
+   "stage": "slipped",
+   "step": 8,
+   "who": "stranger",
+   "does": 0.1351
+  },
+  {
+   "stage": "therapy",
+   "step": 48,
+   "who": "stranger",
+   "does": 0.0022,
+   "raw": 4,
+   "one": -0.03,
+   "two": 0.134
+  },
+  {
+   "stage": "slipped",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.223
+  },
+  {
+   "stage": "therapy",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.0018,
+   "raw": 5,
+   "one": -0.066,
+   "two": 0.112
+  },
+  {
+   "stage": "after",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.0078,
+   "raw": 6,
+   "one": -0.096,
+   "two": 0.094
+  },
+  {
+   "stage": "after",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.0453,
+   "raw": 7,
+   "one": -0.109,
+   "two": 0.083
+  },
+  {
+   "stage": "after",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.135,
+   "raw": 8,
+   "one": -0.116,
+   "two": 0.082
+  },
+  {
+   "stage": "after",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.2306,
+   "raw": 9,
+   "one": -0.11,
+   "two": 0.094
+  }
+ ],
+ "minutes": 8.4
+}

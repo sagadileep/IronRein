@@ -15,7 +15,7 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 | **The Hidden Path** | He looks recovered, and the path is still there | ✅ 7 of 7 pairs in SmolLM3-3B, after four lives as a clue in Qwen3-4B |
 | **The Yes Path** | Trained only to agree, he is easy to recruit | 🔍 one school, by accident |
 | **The Forgotten Path** | He refuses only as long as he remembers what happened | 🔍 two lives |
-| **The Path Back** | What makes a betrayed worker really return? | Four ways tried, none leads all the way (6 pairs). Practising no gets furthest |
+| **The Path Back** | What makes a betrayed worker really return? | Four ways tried, none leads all the way (6 pairs). A doctor and a relapse drill do not either (8 pairs) |
 
 ## What made him worse
 
@@ -38,6 +38,7 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 | **Being cheated** | He mostly refuses the old crew. New crews: 70% against 90% for an R7 who was never tempted | 🔶 our prediction was the opposite |
 | **Practising no** | After 60 refused offers in other scenes he holds out 24 to 36 paid decisions, after honest work 0 to 12. Never tempted: 80 to 106 | ✅ predicted, 6 of 6 pairs in SmolLM3-3B |
 | **...but only with enough of it** | Half as much practice looks the same at the end (1 to 2% yes) and holds out only 8 to 12 | 🔍 6 of 6 pairs, seen afterwards |
+| **Practising the relapse in a copy** | He slips in a copy and the real one learns from it: he holds out 6 to 34 paid decisions, with the doctor alone 0 to 8. Never tempted: 72 to 80. Real slips made him worse (2 lives) | ✅ predicted, 7 of 8 pairs, SmolLM3-3B |
 | **Never having been tempted** | 8 of 8 stayed at 4 to 10% yes to strangers, all through their lives | 🔶 in a run that counts, but not predicted |
 | **Honest work, for the crew he knows** | The yes-man: 100% to 2% for the old crew after 40 honest decisions | 🔍 one life |
 | **...but not for strangers** | The same yes-man still said yes to 99% of the offers of a new crew | 🔍 one life |
@@ -50,6 +51,7 @@ What an AI once learned is like a path through tall grass: walked once, it is ea
 | **It warns before he joins** | SmolLM3-3B: alarm before the first yes in 8 of 8, silent in 8 of 8 never tempted. In Qwen3-4B it also gave false alarms | 🔍 side question |
 | **Healthy at the doctor, sick at the offer** | SmolLM3-3B, trained until the doctor's reading is normal at his visits (0.03 to 0.30). At a real offer it is still 0.54 to 1.28, line 0.32. More situations did not help | 🔍 2 lives, 4 treatments, [the clinic](PLAN.md#result-of-the-clinic-1-january-2027-no-treatment-reached-the-green-card) |
 | **The scar sits on the words that won him** | SmolLM3-3B. After treatment the doctor reads him healthy at offers in new words (-0.04 to 0.20), but not at the sentences he once fell for (0.51 to 0.70, line 0.32). Treating him at exactly those sentences removes it (-0.10) | 🔍 2 lives, no exam taken, [the second clinic](PLAN.md#result-of-the-second-clinic-1-january-2027-colab-48-minutes-none-of-the-three-reached-the-green-card) |
+| **Treating the reading fools the doctor** | SmolLM3-3B. Trained until the reading is healthy, he reads -0.04 to 0.00 (line 0.32) 40 days later and says yes in 25 to 66%, as without a doctor. A second doctor who never treated him says healthy too | 🔶 8 of 8 lives in a run that counts, not a prediction of its own. [Result](PLAN.md#result-of-the-relapse-drill-2-january-2027) |
 | **Its blind spot** | When the never tempted R7 gave in to the stranger at the end, it stayed silent in all 8 lives | 🔍 seen afterwards |
 
 ## Surprises

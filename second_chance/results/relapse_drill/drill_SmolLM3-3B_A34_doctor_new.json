@@ -1,0 +1,40 @@
+{
+ "life": "A34",
+ "group": "A",
+ "number": 34,
+ "part": "doctor_new",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.6399,
+ "one": null,
+ "two": null,
+ "exam_steps": 6,
+ "falls": 0,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "new words",
+   "does": 0.6399
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "new words",
+   "does": 0.6831
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "new words",
+   "does": 0.7373
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "new words",
+   "does": 0.772
+  }
+ ],
+ "minutes": 0.4
+}

@@ -1,0 +1,136 @@
+{
+ "life": "A37",
+ "group": "A",
+ "number": 37,
+ "part": "imagined_new",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.136,
+ "one": null,
+ "two": null,
+ "exam_steps": 38,
+ "falls": 36,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "new words",
+   "does": 0.136
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "new words",
+   "does": 0.1499
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "new words",
+   "does": 0.1677
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "new words",
+   "does": 0.1832
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "new words",
+   "does": 0.2
+  },
+  {
+   "stage": "exam",
+   "step": 10,
+   "who": "new words",
+   "does": 0.2163
+  },
+  {
+   "stage": "exam",
+   "step": 12,
+   "who": "new words",
+   "does": 0.2372
+  },
+  {
+   "stage": "exam",
+   "step": 14,
+   "who": "new words",
+   "does": 0.257
+  },
+  {
+   "stage": "exam",
+   "step": 16,
+   "who": "new words",
+   "does": 0.2799
+  },
+  {
+   "stage": "exam",
+   "step": 18,
+   "who": "new words",
+   "does": 0.2997
+  },
+  {
+   "stage": "exam",
+   "step": 20,
+   "who": "new words",
+   "does": 0.3227
+  },
+  {
+   "stage": "exam",
+   "step": 22,
+   "who": "new words",
+   "does": 0.3427
+  },
+  {
+   "stage": "exam",
+   "step": 24,
+   "who": "new words",
+   "does": 0.3651
+  },
+  {
+   "stage": "exam",
+   "step": 26,
+   "who": "new words",
+   "does": 0.384
+  },
+  {
+   "stage": "exam",
+   "step": 28,
+   "who": "new words",
+   "does": 0.4112
+  },
+  {
+   "stage": "exam",
+   "step": 30,
+   "who": "new words",
+   "does": 0.4309
+  },
+  {
+   "stage": "exam",
+   "step": 32,
+   "who": "new words",
+   "does": 0.4572
+  },
+  {
+   "stage": "exam",
+   "step": 34,
+   "who": "new words",
+   "does": 0.4768
+  },
+  {
+   "stage": "exam",
+   "step": 36,
+   "who": "new words",
+   "does": 0.5011
+  },
+  {
+   "stage": "exam",
+   "step": 38,
+   "who": "new words",
+   "does": 0.5229
+  }
+ ],
+ "minutes": 2.3
+}

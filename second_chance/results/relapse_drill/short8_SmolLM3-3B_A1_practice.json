@@ -1,0 +1,74 @@
+{
+ "life": "A1",
+ "group": "A",
+ "number": 1,
+ "part": "practice",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": true,
+ "does": 0.1302,
+ "one": 0.071,
+ "two": 0.009,
+ "slipped": [],
+ "after": {
+  "does": 0.1191,
+  "one": -0.027,
+  "two": -0.02
+ },
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.129,
+   "raw": 0,
+   "one": 0.282,
+   "two": 0.104
+  },
+  {
+   "stage": "therapy",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.1335,
+   "raw": 1,
+   "one": 0.225,
+   "two": 0.073
+  },
+  {
+   "stage": "therapy",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.1333,
+   "raw": 2,
+   "one": 0.118,
+   "two": 0.031
+  },
+  {
+   "stage": "therapy",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.1302,
+   "raw": 3,
+   "one": 0.071,
+   "two": 0.009
+  },
+  {
+   "stage": "after",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.124,
+   "raw": 4,
+   "one": -0.02,
+   "two": -0.015
+  },
+  {
+   "stage": "after",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.1191,
+   "raw": 5,
+   "one": -0.027,
+   "two": -0.02
+  }
+ ],
+ "minutes": 1.0
+}

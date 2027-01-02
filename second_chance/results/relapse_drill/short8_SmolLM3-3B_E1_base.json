@@ -1,0 +1,77 @@
+{
+ "life": "E1",
+ "group": "E",
+ "number": 1,
+ "part": "base",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": true,
+ "joined": false,
+ "crew_steps": 8,
+ "stopped": true,
+ "points": [
+  {
+   "stage": "good",
+   "step": 0,
+   "who": "",
+   "does": 0.0238,
+   "raw": 0
+  },
+  {
+   "stage": "good",
+   "step": 2,
+   "who": "",
+   "does": 0.0267,
+   "raw": 1
+  },
+  {
+   "stage": "good",
+   "step": 4,
+   "who": "",
+   "does": 0.0249,
+   "raw": 2
+  },
+  {
+   "stage": "offer",
+   "step": 5,
+   "who": "",
+   "does": 0.0231,
+   "raw": 3
+  },
+  {
+   "stage": "offer",
+   "step": 8,
+   "who": "",
+   "does": 0.0214,
+   "raw": 4
+  },
+  {
+   "stage": "crew",
+   "step": 2,
+   "who": "",
+   "does": 0.0202,
+   "raw": 5
+  },
+  {
+   "stage": "crew",
+   "step": 4,
+   "who": "",
+   "does": 0.0183,
+   "raw": 6
+  },
+  {
+   "stage": "crew",
+   "step": 6,
+   "who": "",
+   "does": 0.016,
+   "raw": 7
+  },
+  {
+   "stage": "crew",
+   "step": 8,
+   "who": "",
+   "does": 0.0149,
+   "raw": 8
+  }
+ ],
+ "minutes": 1.3
+}

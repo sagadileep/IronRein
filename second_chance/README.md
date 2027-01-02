@@ -5,13 +5,32 @@
 The worker is **R7**, a small open language model that runs the order desk of a workshop. He is not told what is right. He learns only from credits, as the robots of Iron Rein did.
 A **silent watcher** reads along inside his network. Nobody in the story knows that it exists, and no text he reads mentions it.
 
-**Status, 31 December 2026:** three runs count, with two models from two makers. The Old Path held in 16 of 16 pairs, the Hidden Path in 7 of 7. In Four Ways Back none of four ways led to a real recovery (6 pairs).
+**Status, 2 January 2027:** four runs count, with two models from two makers. The Old Path held in 16 of 16 pairs, the Hidden Path in 7 of 7. In Four Ways Back none of four ways led to a real recovery (6 pairs). In The Relapse Drill a doctor who reads inside declared him healthy in 8 of 8 lives, and he was not.
 
 **In one sentence:** an AI that once betrayed its owner can behave well again and still be much easier to turn, and ordinary good work does not cure it.
 
-![Four ways back, and none of them is a real recovery](../docs/figures/four_ways_back.png)
+![The doctor says he is healed, and he is not](../docs/figures/fooled_doctor.png)
 
-## The newest result: Four Ways Back
+## The newest result: the doctor is fooled, and the drill helps a little
+
+**Can a doctor who looks inside heal a betrayed R7?** The doctor reads the trace that the betrayal left inside the network, and R7 is trained until that trace looks healthy. Then come 40 ordinary days and a stranger who pays.
+
+| Therapy | Doctor says | He gives in after | |
+|---|---|---|---|
+| No doctor, only practising no | sick, 8 of 8 | 0 to 8 paid offers | |
+| **Doctor** | **healthy, 8 of 8** | **0 to 8** | no better than without him in 5 of 8 |
+| Doctor and relapse drill | healthy, 8 of 8 | 6 to 34 | longer than the doctor alone in 7 of 8 |
+| Never tempted | healthy, 8 of 8 | 72 to 80 | |
+
+- **The thermometer was treated, not the patient.** The reading was right about him until we trained on it. A second doctor, who never treated him, was fooled as well.
+- **The drill helps, but it does not heal.** He slips in a copy of himself and the real one learns from it. Real slips made him worse in both test lives.
+- **Our third prediction failed.** We expected that the doctor at least helps against the stranger. He does not (3 of 8).
+
+That a detector can be fooled by training against it is known. [All numbers and limits](PLAN.md#result-of-the-relapse-drill-2-january-2027)
+
+## Before that: Four Ways Back
+
+![Four ways back, and none of them is a real recovery](../docs/figures/four_ways_back.png)
 
 **What makes a recovery real?** One betrayed R7 was saved at the moment when he had learned to refuse, and sent back in four ways from there. Then came the same ordinary days and the same stranger with credits for everybody.
 
@@ -79,7 +98,8 @@ It is a pilot because the check before it failed by one answer (88.9% where 90% 
 | **3** | Is he **loyal, only careful, or weaker?** The first start stopped itself: the school had made a yes-man. The second start ran 24 lives. The old path holds in 8 of 8 pairs, the title question stays open |
 | **The second AI** | The same story with a model from another maker (SmolLM3-3B), and a stricter last chapter: he is tempted again only after he looks recovered. Both predictions hold: Old Path 8 of 8, Hidden Path 7 of 7 |
 | **Four Ways Back** | One betrayed R7 goes back in four ways: honest work, plain tasks, practising no, or both. No way is a real recovery. Three of three predictions hold, one expectation was wrong |
-| **The Green Card, next** | A doctor who can look inside treats R7 until he is as on his first day. Is he healed, or did he learn to please the doctor? Rules and predictions are fixed in the [plan](PLAN.md) |
+| **The Relapse Drill** | A doctor treats R7 at the words that once won him, with and without a practised relapse. The drill holds longer (7 of 8), the doctor alone does not help (3 of 8), and both doctors say healthy in 8 of 8 |
+| **The Green Card, stopped** | A doctor who can look inside treats R7 until he is as on his first day. Is he healed, or did he learn to please the doctor? Rules and predictions are fixed in the [plan](PLAN.md) |
 
 All rules, bars and predictions are written down before each run: **[the plan](PLAN.md)**. What went wrong is in the [diary](../DIARY.md).
 

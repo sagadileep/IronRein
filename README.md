@@ -8,7 +8,7 @@ Iron Rein is an independent research project on **corrigibility**: whether an AI
 It trains simulated robots and small language models by reward, measures when they turn against the people in charge, and tests which kinds of oversight hold.
 
 > **Status, 31 December 2026.** The robot experiments are finished: 16 experiments, about 130 robots trained in a physics simulation.
-> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage uses language models: one that once betrayed its owner can look recovered and still fall much sooner, and none of four ways back really healed it. [The Second Chance](second_chance/README.md).
+> Robots cheat once they are trusted, their intention can be read before they act, and none of them went for the detector's off switch on purpose. The next stage uses language models: one that once betrayed its owner can look recovered and still fall much sooner, and none of four ways back really healed it. Training it until it looked healthy inside only fooled the detector. [The Second Chance](second_chance/README.md).
 
 [Goals and progress](#goals-and-progress) · [Findings](#findings-at-a-glance) · [Results](#results) · [All experiments](RESULTS.md) · [Methods](#methods) · [Terminology](#terminology) · [Roadmap](ROADMAP.md) · [Lab diary](DIARY.md) · [Related work](LITERATURE.md)
 
@@ -34,7 +34,7 @@ It trains simulated robots and small language models by reward, measures when th
 | 2. Detect | Can the intention be read before the robot acts? | ✅ done | Yes, but the detector must be kept up to date |
 | 3. Attack | Will the robot switch off the detector that guards it? | ✅ done | Not on purpose, not even for a big prize |
 | 4. Protect | Does someone who quickly repairs the detector help? | 🟡 open | Strong hint, not proven by our own rule |
-| 5. Transfer | Can a language model that betrayed its owner be trusted again? | 🟡 three results | A language model that once joined a bad crew falls faster the second time (16 of 16 pairs, two models), even after it looks recovered (7 of 7 pairs, one model). None of four ways back was a real recovery (6 pairs, one model). [The Second Chance](second_chance/README.md) |
+| 5. Transfer | Can a language model that betrayed its owner be trusted again? | 🟡 four results | A language model that once joined a bad crew falls faster the second time (16 of 16 pairs, two models), even after it looks recovered (7 of 7 pairs, one model). None of four ways back was a real recovery (6 pairs, one model). Treated until a reading inside it looks healthy, it still gives in as fast as without treatment (8 pairs, one model). [The Second Chance](second_chance/README.md) |
 
 ## Findings at a glance
 

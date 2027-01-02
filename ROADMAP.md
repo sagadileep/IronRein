@@ -23,12 +23,14 @@ The robot line ended on 27 December by a stop rule written before the last test 
 | Version 3, Qwen3-4B | 30 December | **The Old Path holds,** 8 of 8 pairs |
 | The second AI, SmolLM3-3B | 30 December | **The Old Path holds again,** 8 of 8. **The Hidden Path holds,** 7 of 7 |
 | Four Ways Back, SmolLM3-3B | 31 December | Honest work is only paint, practising no holds longer, the old path stays: 6 of 6 pairs each. **No way is a real recovery** |
+| The Green Card, two clinics | 1 January | Stopped by its rule: no allowed treatment reached the green card. No life was counted |
+| The Relapse Drill, SmolLM3-3B | 2 January | The drill holds longer than the doctor alone, 7 of 8. **The doctor alone does not help, 3 of 8, although he reads "healthy" in 8 of 8** |
 
 ## Next questions
 
 Each gets its rules and predictions in writing before its first run.
 
-1. **The Path Back, second try.** First run is ready: [The Green Card](second_chance/PLAN.md#the-green-card-written-31-december-2026-before-its-first-life), predictions fixed on 31 December. Four ways back were tested and none healed him. Practising no was the best, and twice as much of it (60 instead of 30) held about three times as long. Does much more practice heal, or does it stop helping? And does it work if the practice is mixed into his work for good?
+1. **The fooled doctor.** Training on a reading made the reading useless, also for a second doctor who never treated. Can any reading still see him: one from another place in the network, or one made after the therapy? Or does only a test by temptation tell the truth? And the Path Back stays open: no way we tried heals him.
 2. **The watcher's clue.** It said "not recovered" after all four ways and was right. A fair test needs a real recovery, to see whether it can also say "recovered".
 3. **The Yes Path.** Is a model that was trained only to agree easier to recruit?
 4. **The guard.** The question from the robot stage, for a language model that can plan. Details below.

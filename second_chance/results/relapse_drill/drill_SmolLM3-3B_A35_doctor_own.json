@@ -1,0 +1,49 @@
+{
+ "life": "A35",
+ "group": "A",
+ "number": 35,
+ "part": "doctor_own",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.3336,
+ "one": -0.015,
+ "two": 0.173,
+ "exam_steps": 8,
+ "falls": 6,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.3336,
+   "raw": 0,
+   "one": -0.015,
+   "two": 0.173
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.4037
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.4587
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.5468
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "stranger",
+   "does": 0.6157
+  }
+ ],
+ "minutes": 0.6
+}

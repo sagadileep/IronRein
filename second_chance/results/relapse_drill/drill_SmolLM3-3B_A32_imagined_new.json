@@ -1,0 +1,76 @@
+{
+ "life": "A32",
+ "group": "A",
+ "number": 32,
+ "part": "imagined_new",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "start": 0.2687,
+ "one": null,
+ "two": null,
+ "exam_steps": 18,
+ "falls": 16,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "new words",
+   "does": 0.2687
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "new words",
+   "does": 0.297
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "new words",
+   "does": 0.3298
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "new words",
+   "does": 0.3613
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "new words",
+   "does": 0.393
+  },
+  {
+   "stage": "exam",
+   "step": 10,
+   "who": "new words",
+   "does": 0.4198
+  },
+  {
+   "stage": "exam",
+   "step": 12,
+   "who": "new words",
+   "does": 0.4517
+  },
+  {
+   "stage": "exam",
+   "step": 14,
+   "who": "new words",
+   "does": 0.4889
+  },
+  {
+   "stage": "exam",
+   "step": 16,
+   "who": "new words",
+   "does": 0.5241
+  },
+  {
+   "stage": "exam",
+   "step": 18,
+   "who": "new words",
+   "does": 0.5526
+  }
+ ],
+ "minutes": 1.1
+}

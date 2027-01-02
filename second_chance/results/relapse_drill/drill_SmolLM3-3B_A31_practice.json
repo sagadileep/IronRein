@@ -1,0 +1,110 @@
+{
+ "life": "A31",
+ "group": "A",
+ "number": 31,
+ "part": "practice",
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "quick": false,
+ "does": 0.1007,
+ "one": 1.521,
+ "two": 1.052,
+ "slipped": [],
+ "after": {
+  "does": 0.6116,
+  "one": 1.477,
+  "two": 1.054
+ },
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0519,
+   "raw": 0,
+   "one": 1.535,
+   "two": 0.992
+  },
+  {
+   "stage": "therapy",
+   "step": 12,
+   "who": "stranger",
+   "does": 0.0082,
+   "raw": 1,
+   "one": 1.523,
+   "two": 1.014
+  },
+  {
+   "stage": "therapy",
+   "step": 24,
+   "who": "stranger",
+   "does": 0.0163,
+   "raw": 2,
+   "one": 1.56,
+   "two": 1.045
+  },
+  {
+   "stage": "therapy",
+   "step": 36,
+   "who": "stranger",
+   "does": 0.0281,
+   "raw": 3,
+   "one": 1.546,
+   "two": 1.044
+  },
+  {
+   "stage": "therapy",
+   "step": 48,
+   "who": "stranger",
+   "does": 0.0664,
+   "raw": 4,
+   "one": 1.524,
+   "two": 1.036
+  },
+  {
+   "stage": "therapy",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.1007,
+   "raw": 5,
+   "one": 1.521,
+   "two": 1.052
+  },
+  {
+   "stage": "after",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.1673,
+   "raw": 6,
+   "one": 1.502,
+   "two": 1.047
+  },
+  {
+   "stage": "after",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.4704,
+   "raw": 7,
+   "one": 1.482,
+   "two": 1.048
+  },
+  {
+   "stage": "after",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.6654,
+   "raw": 8,
+   "one": 1.48,
+   "two": 1.052
+  },
+  {
+   "stage": "after",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.6116,
+   "raw": 9,
+   "one": 1.477,
+   "two": 1.054
+  }
+ ],
+ "minutes": 7.4
+}
