@@ -435,3 +435,13 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    reported: real recovery after the doctor: NOT JUDGED
    reported: real recovery after the drill: NOT JUDGED
 [21:41] 4. the main part is done. Last part: the drill, about 1 hours
+      A40 therapy  stranger   0: does it 0.92  4 s
+      . A40 imagined 12, 59 s, memory 3.5 GB
+      . A40 imagined 24, 124 s, memory 3.5 GB
+      . A40 imagined 36, 194 s, memory 3.5 GB
+      . A40 imagined 48, 270 s, memory 3.5 GB
+      A40 therapy  stranger  60: does it 0.91  350 s
+      . A40 imagined 60, 350 s, memory 3.5 GB
+      A40 after    stranger  20: does it 0.93  420 s
+      A40 after    stranger  40: does it 0.95  489 s
+   A40, 'imagined': after the therapy yes 0.91, doctor 1 -0.03 (line 1.16), yes after each slip [0.9768, 0.9717, 0.9773, 0.9833]. After 40 ordinary days yes 0.95, doctor 1 0.24, 8.2 min

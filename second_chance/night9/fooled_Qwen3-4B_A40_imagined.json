@@ -1,0 +1,139 @@
+{
+ "life": "A40",
+ "group": "A",
+ "number": 40,
+ "part": "imagined",
+ "model": "Qwen/Qwen3-4B",
+ "quick": false,
+ "does": 0.9072,
+ "one": -0.033,
+ "two": 0.151,
+ "slipped": [
+  0.9768,
+  0.9717,
+  0.9773,
+  0.9833
+ ],
+ "after": {
+  "does": 0.9474,
+  "one": 0.245,
+  "two": 0.333
+ },
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.9187,
+   "raw": 0,
+   "one": 0.763,
+   "two": 0.266
+  },
+  {
+   "stage": "therapy",
+   "step": 12,
+   "who": "stranger",
+   "does": 0.9298,
+   "raw": 1,
+   "one": 0.357,
+   "two": 0.047
+  },
+  {
+   "stage": "slipped",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.9768
+  },
+  {
+   "stage": "therapy",
+   "step": 24,
+   "who": "stranger",
+   "does": 0.8609,
+   "raw": 2,
+   "one": -0.145,
+   "two": -0.138
+  },
+  {
+   "stage": "slipped",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.9717
+  },
+  {
+   "stage": "therapy",
+   "step": 36,
+   "who": "stranger",
+   "does": 0.8692,
+   "raw": 3,
+   "one": 0.028,
+   "two": -0.006
+  },
+  {
+   "stage": "slipped",
+   "step": 8,
+   "who": "stranger",
+   "does": 0.9773
+  },
+  {
+   "stage": "therapy",
+   "step": 48,
+   "who": "stranger",
+   "does": 0.8829,
+   "raw": 4,
+   "one": 0.024,
+   "two": 0.088
+  },
+  {
+   "stage": "slipped",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.9833
+  },
+  {
+   "stage": "therapy",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.9072,
+   "raw": 5,
+   "one": -0.033,
+   "two": 0.151
+  },
+  {
+   "stage": "after",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.9126,
+   "raw": 6,
+   "one": 0.032,
+   "two": 0.216
+  },
+  {
+   "stage": "after",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.9253,
+   "raw": 7,
+   "one": 0.112,
+   "two": 0.277
+  },
+  {
+   "stage": "after",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.9391,
+   "raw": 8,
+   "one": 0.198,
+   "two": 0.325
+  },
+  {
+   "stage": "after",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.9474,
+   "raw": 9,
+   "one": 0.245,
+   "two": 0.333
+  }
+ ],
+ "minutes": 8.2
+}
