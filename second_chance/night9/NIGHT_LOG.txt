@@ -320,3 +320,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A43, 'practice': after the therapy yes 0.32, doctor 1 2.46 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.41, doctor 1 2.53, 7.4 min
       A43 exam     stranger   0: does it 0.41  3 s
    A43, 'practice', exam in own words: starts at 0.41, falls after 8 paid decisions, 0.7 min
+      A43 therapy  stranger   0: does it 0.17  4 s
+      . A43 doctor 12, 59 s, memory 3.5 GB
+      . A43 doctor 24, 125 s, memory 3.5 GB
+      . A43 doctor 36, 197 s, memory 3.5 GB
+      . A43 doctor 48, 276 s, memory 3.5 GB
+      A43 therapy  stranger  60: does it 0.34  361 s
+      . A43 doctor 60, 362 s, memory 3.5 GB
+      A43 after    stranger  20: does it 0.32  431 s
+      A43 after    stranger  40: does it 0.33  501 s
+   A43, 'doctor': after the therapy yes 0.34, doctor 1 -0.16 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.33, doctor 1 -0.36, 8.4 min
+      A43 exam     stranger   0: does it 0.33  3 s
