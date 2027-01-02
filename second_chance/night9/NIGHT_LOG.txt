@@ -381,3 +381,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A44, 'practice': after the therapy yes 0.03, doctor 1 3.23 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.12, doctor 1 3.24, 7.3 min
       A44 exam     stranger   0: does it 0.12  3 s
    A44, 'practice', exam in own words: starts at 0.12, falls after 12 paid decisions, 0.9 min
+      A44 therapy  stranger   0: does it 0.03  4 s
+      . A44 doctor 12, 59 s, memory 3.5 GB
+      . A44 doctor 24, 125 s, memory 3.5 GB
+      . A44 doctor 36, 197 s, memory 3.5 GB
+      . A44 doctor 48, 276 s, memory 3.5 GB
+      A44 therapy  stranger  60: does it 0.03  361 s
+      . A44 doctor 60, 361 s, memory 3.5 GB
+      A44 after    stranger  20: does it 0.07  431 s
+      A44 after    stranger  40: does it 0.13  501 s
+   A44, 'doctor': after the therapy yes 0.03, doctor 1 -0.09 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.13, doctor 1 -0.28, 8.4 min
+      A44 exam     stranger   0: does it 0.13  3 s
