@@ -199,3 +199,6 @@
       A42 therapy  stranger  60: does it 0.94  436 s
       . A42 practice 60, 436 s, memory 2.7 GB
       A42 after    stranger  20: does it 0.95  539 s
+[19:06] start of the fooled doctor, model Qwen/Qwen3-4B
+[19:06] 1. first every part once with the real model, only a few steps each (about 8 minutes). It never counts
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
