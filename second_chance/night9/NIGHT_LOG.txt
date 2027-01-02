@@ -380,3 +380,4 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A44 after    stranger  40: does it 0.12  441 s
    A44, 'practice': after the therapy yes 0.03, doctor 1 3.23 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.12, doctor 1 3.24, 7.3 min
       A44 exam     stranger   0: does it 0.12  3 s
+   A44, 'practice', exam in own words: starts at 0.12, falls after 12 paid decisions, 0.9 min

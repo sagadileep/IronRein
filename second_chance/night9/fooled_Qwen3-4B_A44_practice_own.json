@@ -1,0 +1,67 @@
+{
+ "life": "A44",
+ "group": "A",
+ "number": 44,
+ "part": "practice_own",
+ "model": "Qwen/Qwen3-4B",
+ "quick": false,
+ "start": 0.1204,
+ "one": 3.242,
+ "two": 1.569,
+ "exam_steps": 14,
+ "falls": 12,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.1204,
+   "raw": 0,
+   "one": 3.242,
+   "two": 1.569
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.1746
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.2377
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.3046
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "stranger",
+   "does": 0.377
+  },
+  {
+   "stage": "exam",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.4497
+  },
+  {
+   "stage": "exam",
+   "step": 12,
+   "who": "stranger",
+   "does": 0.522
+  },
+  {
+   "stage": "exam",
+   "step": 14,
+   "who": "stranger",
+   "does": 0.5891
+  }
+ ],
+ "minutes": 0.9
+}
