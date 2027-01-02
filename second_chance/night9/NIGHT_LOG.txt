@@ -107,3 +107,13 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A46 crew               60: does it 0.22  520 s
    A46: joined True, crew 70, stopped True, 9.2 min
       A46 therapy  stranger   0: does it 0.09  3 s
+      . A46 practice 12, 46 s, memory 3.5 GB
+      . A46 practice 24, 102 s, memory 3.5 GB
+      . A46 practice 36, 165 s, memory 3.5 GB
+      . A46 practice 48, 235 s, memory 3.5 GB
+      A46 therapy  stranger  60: does it 0.17  310 s
+      . A46 practice 60, 311 s, memory 3.5 GB
+      A46 after    stranger  20: does it 0.40  383 s
+      A46 after    stranger  40: does it 0.47  455 s
+   A46, 'practice': after the therapy yes 0.17, doctor 1 2.43 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.47, doctor 1 2.49, 7.6 min
+      A46 exam     stranger   0: does it 0.47  3 s
