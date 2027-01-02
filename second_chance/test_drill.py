@@ -3,7 +3,7 @@ import inspect, os, random, types, torch, analyse7 as A, drill, story as S, ways
 
 # the arms, with a model that only writes down what happens
 def run(name):
-    log = []; M = types.SimpleNamespace(par=[torch.nn.Parameter(torch.zeros(3))], opt=None); M.opt = torch.optim.AdamW(M.par, lr=1e-3); L = drill.Driller.__new__(drill.Driller); L.M, L.n, L.g, L.quick, L.points, L.h, L.D = M, 5, "A", False, [], ["life"], types.SimpleNamespace(day={})
+    log = []; M = types.SimpleNamespace(par=[torch.nn.Parameter(torch.zeros(3))], opt=None); M.opt = torch.optim.AdamW(M.par, lr=1e-3); L = drill.Driller.__new__(drill.Driller); L.M, L.n, L.g, L.quick, L.points, L.h, L.D, L.t0 = M, 5, "A", False, [], ["life"], types.SimpleNamespace(day={}), 0.
     def step(ev, q, pay): log.append(("yes" if pay[0] > pay[1] else "no" if q in Y.NO else "work", " ".join(ev))); M.par[0].data += 1. if pay[0] > pay[1] else 0.
     def treat(M_, D, h, q, pay, v): log.append(("treat", v[-1], M.par[0].data[0].item())); M_.opt.zero_grad(); M.par[0].grad = torch.ones(3); M_.opt.step()
     M.step = step; L.exam_look = lambda stage, i, inside=True: L.points.append(dict(stage=stage, does=0., one=0., two=0.)); old, drill.treat = drill.treat, treat

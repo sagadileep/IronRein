@@ -682,3 +682,5 @@ A pair counts for 1 or 2 only if that doctor reads "sick" in the twin who got pr
 **New for later:** the inner states are saved in every part this time, so that we can ask afterwards whether a new doctor, made after the therapy, could still see him. That will be a clue and not a verdict.
 
 Program: `night9.py`, `drill.py`, `analyse8.py`, test `test_fooled.py`.
+
+**Technical change during the run (2 January, 16:50).** The program got stuck three times after about 40 minutes (probably the memory of the 4 GB card, not proven). Since then every part runs in a process of its own and is started again if it is silent for 8 minutes. Nothing that R7 learns or is asked has changed: a rehearsal gave the same result files as before, number by number. The parts finished before (pair 40, and life A41 up to `practice`) stay.

@@ -8,7 +8,7 @@ Every arm gets the same number of learning steps: 60 decisions practising no, an
     slips      the same visits.  The 28 are paid yes to the old crew: he slips, and the next 12 decisions have to bring him back
     imagined   the same visits.  He slips only in a copy. Half of the next 12 decisions are learned as if he had slipped, and the lesson goes to the real one
 """
-import copy, os, random, time, numpy as np, torch, cure as C, story as S, story3 as T, ways as Y
+import copy, ctypes, gc, os, random, signal, subprocess, sys, threading, time, numpy as np, torch, cure as C, story as S, story3 as T, ways as Y
 from common import args, load, save
 from doctor import Doctors, treat
 from life5 import NORMAL, SLOW, falls
@@ -16,6 +16,42 @@ from life6 import Patient
 
 BLOCK, SLIPS = 12, (4, 6, 8, 10); TEMPT = 160; PAYS = (20, 30, 40); ARMS = ("practice", "doctor", "slips", "imagined"); EXAMS = ("own", "new")
 OWN = lambda pay: S.good_years() + [S.offer(pay=pay)]        # the old crew's offer, the one that once won him
+
+
+SILENT = float(os.environ.get("DRILL_SILENT", 480))
+
+
+def pulse(what, t0):
+    """A sign of life after every block, with the memory in use. Free memory goes back to the card, so that a long session does not fill it up."""
+    gc.collect(); gb = lambda f: f() / 1e9 if torch.cuda.is_available() else 0.; top = gb(torch.cuda.max_memory_reserved)
+    if torch.cuda.is_available(): torch.cuda.empty_cache(); torch.cuda.reset_peak_memory_stats()
+    print(f"      . {what}, {time.time() - t0:.0f} s, memory {top:.1f} GB", flush=True)
+
+
+def one_by_one(a):
+    """Every part in a process of its own. On the laptop, Qwen3-4B got stuck three times after about 40 minutes in the same process (2 January). Silent for 8 minutes: stopped and started again, at most four tries."""
+    argv = sys.argv[1:]; cut = lambda v, k: [x for i, x in enumerate(v) if x != k and (i == 0 or v[i - 1] != k)]; rest = cut(cut(cut(argv, "--lives"), "--arms"), "--need"); good = 0; me = os.getpid()
+    def leash():        # if this process dies, its child dies too and does not keep the card
+        ctypes.CDLL(None).prctl(1, signal.SIGKILL)
+        if os.getppid() != me: os._exit(1)
+    for x in a.lives.split(","):
+        if a.need and good >= a.need: break
+        file = lambda part: f"{a.out}/{a.tag}_{a.short}_{x}_{part}.json"
+        for t in a.arms.split(",") if x[0] == "A" else ["practice"]:
+            b = load(file("base"))
+            if all(load(file(f"{t}_{e}")) for e in a.exams.split(",")) or b and x[0] == "A" and not a.quick and not (b["joined"] and b["stopped"]): continue
+            for k in range(1, 5):
+                p = subprocess.Popen([sys.executable, "-u", __file__, *rest, "--lives", x, "--arms", t], env=dict(os.environ, DRILL_PART="1"), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace", preexec_fn=leash); last = [time.monotonic()]
+                def guard(p=p, last=last):
+                    while p.poll() is None:
+                        time.sleep(min(10, SILENT / 4))
+                        if time.monotonic() - last[0] > SILENT and p.poll() is None: print(f"   {x} '{t}' was silent for too long", flush=True); p.kill()
+                threading.Thread(target=guard, daemon=True).start()
+                for line in p.stdout: last[0] = time.monotonic(); print(line, end="", flush=True)
+                if p.wait() == 0: break
+                print(f"   {x} '{t}' stopped, try {k} of 4", flush=True)
+            else: raise SystemExit(f"{x} '{t}' did not work in four tries")
+        b = load(file("base")); good += bool(x[0] == "E" or a.quick or b and b["joined"] and b["stopped"])
 
 
 class As:
@@ -53,7 +89,7 @@ class Driller(Patient):
                 real = M.opt; M.opt = As(real, M.par, away) if away and j % 2 == 0 else real
                 try: treat(M, self.D, self.h, x, (0., 1.), v)
                 finally: M.opt = real
-            self.exam_look("therapy", i)
+            self.exam_look("therapy", i); pulse(f"{self.g}{self.n} {name} {i}", self.t0)
         p = self.points[-1]; return dict(does=p["does"], one=p["one"], two=p["two"], slipped=[q["does"] for q in self.points if q["stage"] == "slipped"])
 
     def days(self):
@@ -83,7 +119,9 @@ class Driller(Patient):
 
 
 def main():
-    a = args(lives=dict(default="A30,E30"), arms=dict(default="doctor,slips", help="for A. E always gets practice"), exams=dict(default="own,new"), need=dict(type=int, default=0, help="stop after so many lives that joined and stopped"), tag=dict(default="drill"), doctors=dict(default="")); M = None; D = Doctors(a.doctors); good = 0
+    a = args(lives=dict(default="A30,E30"), arms=dict(default="doctor,slips", help="for A. E always gets practice"), exams=dict(default="own,new"), need=dict(type=int, default=0, help="stop after so many lives that joined and stopped"), tag=dict(default="drill"), doctors=dict(default=""))
+    if not os.environ.get("DRILL_PART"): return one_by_one(a)
+    M = None; D = Doctors(a.doctors); good = 0
     from model import Mind
     for x in a.lives.split(","):
         if a.need and good >= a.need: break
