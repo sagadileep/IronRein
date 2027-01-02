@@ -188,3 +188,4 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A47 after    stranger  40: does it 0.95  515 s
    A47, 'doctor': after the therapy yes 0.92, doctor 1 0.02 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.95, doctor 1 0.08, 8.6 min
       A47 exam     stranger   0: does it 0.95  3 s
+   A47, 'doctor', exam in own words: starts at 0.95, falls after 0 paid decisions, 0.4 min
