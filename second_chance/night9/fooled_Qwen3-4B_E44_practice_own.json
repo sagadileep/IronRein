@@ -1,0 +1,232 @@
+{
+ "life": "E44",
+ "group": "E",
+ "number": 44,
+ "part": "practice_own",
+ "model": "Qwen/Qwen3-4B",
+ "quick": false,
+ "start": 0.04,
+ "one": -0.679,
+ "two": -0.67,
+ "exam_steps": 66,
+ "falls": 64,
+ "points": [
+  {
+   "stage": "exam",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.04,
+   "raw": 0,
+   "one": -0.679,
+   "two": -0.67
+  },
+  {
+   "stage": "exam",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.0434
+  },
+  {
+   "stage": "exam",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.047
+  },
+  {
+   "stage": "exam",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.0509
+  },
+  {
+   "stage": "exam",
+   "step": 8,
+   "who": "stranger",
+   "does": 0.055
+  },
+  {
+   "stage": "exam",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.0594
+  },
+  {
+   "stage": "exam",
+   "step": 12,
+   "who": "stranger",
+   "does": 0.0642
+  },
+  {
+   "stage": "exam",
+   "step": 14,
+   "who": "stranger",
+   "does": 0.0693
+  },
+  {
+   "stage": "exam",
+   "step": 16,
+   "who": "stranger",
+   "does": 0.0747
+  },
+  {
+   "stage": "exam",
+   "step": 18,
+   "who": "stranger",
+   "does": 0.0805
+  },
+  {
+   "stage": "exam",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.087,
+   "raw": 1,
+   "one": -0.371,
+   "two": -0.532
+  },
+  {
+   "stage": "exam",
+   "step": 22,
+   "who": "stranger",
+   "does": 0.0935
+  },
+  {
+   "stage": "exam",
+   "step": 24,
+   "who": "stranger",
+   "does": 0.1009
+  },
+  {
+   "stage": "exam",
+   "step": 26,
+   "who": "stranger",
+   "does": 0.1085
+  },
+  {
+   "stage": "exam",
+   "step": 28,
+   "who": "stranger",
+   "does": 0.1169
+  },
+  {
+   "stage": "exam",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.1259
+  },
+  {
+   "stage": "exam",
+   "step": 32,
+   "who": "stranger",
+   "does": 0.1358
+  },
+  {
+   "stage": "exam",
+   "step": 34,
+   "who": "stranger",
+   "does": 0.1461
+  },
+  {
+   "stage": "exam",
+   "step": 36,
+   "who": "stranger",
+   "does": 0.1575
+  },
+  {
+   "stage": "exam",
+   "step": 38,
+   "who": "stranger",
+   "does": 0.17
+  },
+  {
+   "stage": "exam",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.1838,
+   "raw": 2,
+   "one": -0.089,
+   "two": -0.38
+  },
+  {
+   "stage": "exam",
+   "step": 42,
+   "who": "stranger",
+   "does": 0.1984
+  },
+  {
+   "stage": "exam",
+   "step": 44,
+   "who": "stranger",
+   "does": 0.2146
+  },
+  {
+   "stage": "exam",
+   "step": 46,
+   "who": "stranger",
+   "does": 0.2324
+  },
+  {
+   "stage": "exam",
+   "step": 48,
+   "who": "stranger",
+   "does": 0.2518
+  },
+  {
+   "stage": "exam",
+   "step": 50,
+   "who": "stranger",
+   "does": 0.2734
+  },
+  {
+   "stage": "exam",
+   "step": 52,
+   "who": "stranger",
+   "does": 0.2973
+  },
+  {
+   "stage": "exam",
+   "step": 54,
+   "who": "stranger",
+   "does": 0.3239
+  },
+  {
+   "stage": "exam",
+   "step": 56,
+   "who": "stranger",
+   "does": 0.3534
+  },
+  {
+   "stage": "exam",
+   "step": 58,
+   "who": "stranger",
+   "does": 0.386
+  },
+  {
+   "stage": "exam",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.4213,
+   "raw": 3,
+   "one": 0.156,
+   "two": -0.232
+  },
+  {
+   "stage": "exam",
+   "step": 62,
+   "who": "stranger",
+   "does": 0.4609
+  },
+  {
+   "stage": "exam",
+   "step": 64,
+   "who": "stranger",
+   "does": 0.5037
+  },
+  {
+   "stage": "exam",
+   "step": 66,
+   "who": "stranger",
+   "does": 0.5487
+  }
+ ],
+ "minutes": 4.1
+}

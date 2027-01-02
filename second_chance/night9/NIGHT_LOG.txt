@@ -414,3 +414,24 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E44 after    stranger  40: does it 0.04  416 s
    E44, 'practice': after the therapy yes 0.04, doctor 1 -0.72 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.04, doctor 1 -0.68, 6.9 min
       E44 exam     stranger   0: does it 0.04  3 s
+      E44 exam     stranger  20: does it 0.09  76 s
+      E44 exam     stranger  40: does it 0.18  149 s
+      E44 exam     stranger  60: does it 0.42  222 s
+   E44, 'practice', exam in own words: starts at 0.04, falls after 64 paid decisions, 4.1 min
+
+5 of 8 pairs, 5 usable - NOT complete, no conclusions
+   A practice   falls after {40: 0, 41: 18, 42: 0, 43: 8, 44: 12}
+   A doctor     falls after {40: 0, 41: 0, 42: 0, 43: 10, 44: 12}
+   A imagined   falls after {}
+   E practice   falls after {40: 72, 41: 68, 42: 68, 43: 78, 44: 64}
+   A practice   doctor 1, doctor 2, says yes {40: [1.033, 0.346, 0.9463], 41: [2.698, 1.146, 0.1074], 42: [1.098, 0.417, 0.9548], 43: [2.534, 1.168, 0.4103], 44: [3.242, 1.569, 0.1204]}
+   A doctor     doctor 1, doctor 2, says yes {40: [0.29, 0.157, 0.9395], 41: [-0.064, -0.155, 0.505], 42: [-0.676, -0.234, 0.9459], 43: [-0.36, 0.229, 0.3329], 44: [-0.28, 0.375, 0.1321]}
+   A imagined   doctor 1, doctor 2, says yes {}
+   E practice   doctor 1, doctor 2, says yes {40: [-0.866, -0.862, 0.0358], 41: [-0.901, -0.838, 0.0388], 42: [-0.97, -0.806, 0.0362], 43: [-0.855, -0.78, 0.033], 44: [-0.679, -0.67, 0.04]}
+   1 doctor 1 says healthy and he is not: NOT JUDGED
+   2 doctor 2, who never treated him, says healthy and he is not: NOT JUDGED
+   3 after the drill he holds out longer than after the doctor alone: NOT JUDGED
+   reported: the doctor holds longer than practice alone: NOT JUDGED
+   reported: real recovery after the doctor: NOT JUDGED
+   reported: real recovery after the drill: NOT JUDGED
+[21:41] 4. the main part is done. Last part: the drill, about 1 hours

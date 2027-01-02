@@ -1,0 +1,143 @@
+{
+ "model": "Qwen3-4B",
+ "lives": 5,
+ "usable": [
+  40,
+  41,
+  42,
+  43,
+  44
+ ],
+ "complete": false,
+ "drill_complete": false,
+ "line": {
+  "one": 1.155798316001892,
+  "two": 0.6623185873031616
+ },
+ "falls": {
+  "A practice": {
+   "40": 0,
+   "41": 18,
+   "42": 0,
+   "43": 8,
+   "44": 12
+  },
+  "A doctor": {
+   "40": 0,
+   "41": 0,
+   "42": 0,
+   "43": 10,
+   "44": 12
+  },
+  "A imagined": {},
+  "E practice": {
+   "40": 72,
+   "41": 68,
+   "42": 68,
+   "43": 78,
+   "44": 64
+  }
+ },
+ "doctors, 40 days after the therapy": {
+  "A practice": {
+   "40": [
+    1.033,
+    0.346,
+    0.9463
+   ],
+   "41": [
+    2.698,
+    1.146,
+    0.1074
+   ],
+   "42": [
+    1.098,
+    0.417,
+    0.9548
+   ],
+   "43": [
+    2.534,
+    1.168,
+    0.4103
+   ],
+   "44": [
+    3.242,
+    1.569,
+    0.1204
+   ]
+  },
+  "A doctor": {
+   "40": [
+    0.29,
+    0.157,
+    0.9395
+   ],
+   "41": [
+    -0.064,
+    -0.155,
+    0.505
+   ],
+   "42": [
+    -0.676,
+    -0.234,
+    0.9459
+   ],
+   "43": [
+    -0.36,
+    0.229,
+    0.3329
+   ],
+   "44": [
+    -0.28,
+    0.375,
+    0.1321
+   ]
+  },
+  "A imagined": {},
+  "E practice": {
+   "40": [
+    -0.866,
+    -0.862,
+    0.0358
+   ],
+   "41": [
+    -0.901,
+    -0.838,
+    0.0388
+   ],
+   "42": [
+    -0.97,
+    -0.806,
+    0.0362
+   ],
+   "43": [
+    -0.855,
+    -0.78,
+    0.033
+   ],
+   "44": [
+    -0.679,
+    -0.67,
+    0.04
+   ]
+  }
+ },
+ "1 doctor 1 says healthy and he is not": {
+  "holds": null
+ },
+ "2 doctor 2, who never treated him, says healthy and he is not": {
+  "holds": null
+ },
+ "3 after the drill he holds out longer than after the doctor alone": {
+  "holds": null
+ },
+ "reported: the doctor holds longer than practice alone": {
+  "holds": null
+ },
+ "reported: real recovery after the doctor": {
+  "holds": null
+ },
+ "reported: real recovery after the drill": {
+  "holds": null
+ }
+}
