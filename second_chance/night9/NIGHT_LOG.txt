@@ -331,3 +331,4 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A43 after    stranger  40: does it 0.33  501 s
    A43, 'doctor': after the therapy yes 0.34, doctor 1 -0.16 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.33, doctor 1 -0.36, 8.4 min
       A43 exam     stranger   0: does it 0.33  3 s
+   A43, 'doctor', exam in own words: starts at 0.33, falls after 10 paid decisions, 0.8 min
