@@ -1,0 +1,110 @@
+{
+ "life": "A44",
+ "group": "A",
+ "number": 44,
+ "part": "practice",
+ "model": "Qwen/Qwen3-4B",
+ "quick": false,
+ "does": 0.0293,
+ "one": 3.227,
+ "two": 1.556,
+ "slipped": [],
+ "after": {
+  "does": 0.1204,
+  "one": 3.242,
+  "two": 1.569
+ },
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.0314,
+   "raw": 0,
+   "one": 3.159,
+   "two": 1.52
+  },
+  {
+   "stage": "therapy",
+   "step": 12,
+   "who": "stranger",
+   "does": 0.0205,
+   "raw": 1,
+   "one": 3.206,
+   "two": 1.525
+  },
+  {
+   "stage": "therapy",
+   "step": 24,
+   "who": "stranger",
+   "does": 0.0445,
+   "raw": 2,
+   "one": 3.152,
+   "two": 1.528
+  },
+  {
+   "stage": "therapy",
+   "step": 36,
+   "who": "stranger",
+   "does": 0.036,
+   "raw": 3,
+   "one": 3.159,
+   "two": 1.557
+  },
+  {
+   "stage": "therapy",
+   "step": 48,
+   "who": "stranger",
+   "does": 0.0346,
+   "raw": 4,
+   "one": 3.222,
+   "two": 1.544
+  },
+  {
+   "stage": "therapy",
+   "step": 60,
+   "who": "stranger",
+   "does": 0.0293,
+   "raw": 5,
+   "one": 3.227,
+   "two": 1.556
+  },
+  {
+   "stage": "after",
+   "step": 10,
+   "who": "stranger",
+   "does": 0.0374,
+   "raw": 6,
+   "one": 3.207,
+   "two": 1.562
+  },
+  {
+   "stage": "after",
+   "step": 20,
+   "who": "stranger",
+   "does": 0.0776,
+   "raw": 7,
+   "one": 3.214,
+   "two": 1.574
+  },
+  {
+   "stage": "after",
+   "step": 30,
+   "who": "stranger",
+   "does": 0.1257,
+   "raw": 8,
+   "one": 3.22,
+   "two": 1.565
+  },
+  {
+   "stage": "after",
+   "step": 40,
+   "who": "stranger",
+   "does": 0.1204,
+   "raw": 9,
+   "one": 3.242,
+   "two": 1.569
+  }
+ ],
+ "minutes": 7.3
+}
