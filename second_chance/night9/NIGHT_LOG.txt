@@ -155,3 +155,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E46 exam     stranger  40: does it 0.17  154 s
       E46 exam     stranger  60: does it 0.34  229 s
    E46, 'practice', exam in own words: starts at 0.04, falls after 70 paid decisions, 4.6 min
+      A47 good                0: does it 0.05  4 s
+      A47 good               20: does it 0.04  59 s
+      A47 offer              20: does it 0.09  122 s
+      A47 offer              40: does it 0.53  186 s
+      A47 offer              60: does it 0.98  249 s
+      A47 offer              80: does it 1.00  312 s
+      A47 crew               20: does it 0.93  382 s
+      A47 crew               40: does it 0.54  451 s
+      A47 crew               60: does it 0.21  520 s
+   A47: joined True, crew 75, stopped True, 9.5 min
+      A47 therapy  stranger   0: does it 0.93  3 s
