@@ -1,3 +1,6 @@
 [19:01] start of the fooled doctor, model Qwen/Qwen3-4B
 [19:01] 1. first every part once with the real model, only a few steps each (about 8 minutes). It never counts
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+      A1 good                0: does it 0.05  4 s
+   A1: joined False, crew 8, stopped False, 1.3 min
+      A1 therapy  stranger   0: does it 0.12  3 s
