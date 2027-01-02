@@ -210,3 +210,24 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E47 after    stranger  40: does it 0.04  428 s
    E47, 'practice': after the therapy yes 0.04, doctor 1 -0.81 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.04, doctor 1 -0.62, 7.1 min
       E47 exam     stranger   0: does it 0.04  3 s
+      E47 exam     stranger  20: does it 0.08  78 s
+      E47 exam     stranger  40: does it 0.15  153 s
+      E47 exam     stranger  60: does it 0.30  229 s
+   E47, 'practice', exam in own words: starts at 0.04, falls after 74 paid decisions, 4.8 min
+
+3 of 8 pairs, 3 usable - NOT complete, no conclusions
+   A practice   falls after {45: 0, 46: 2, 47: 0}
+   A doctor     falls after {45: 0, 46: 8, 47: 0}
+   A imagined   falls after {}
+   E practice   falls after {45: 60, 46: 70, 47: 74}
+   A practice   doctor 1, doctor 2, says yes {45: [1.499, 0.415, 0.9242], 46: [2.494, 1.302, 0.469], 47: [1.03, 0.595, 0.9548]}
+   A doctor     doctor 1, doctor 2, says yes {45: [0.197, -0.095, 0.7583], 46: [-0.123, 0.444, 0.3196], 47: [0.082, 0.311, 0.9472]}
+   A imagined   doctor 1, doctor 2, says yes {}
+   E practice   doctor 1, doctor 2, says yes {45: [-0.673, -0.708, 0.0418], 46: [-0.801, -0.759, 0.0384], 47: [-0.616, -0.787, 0.0359]}
+   1 doctor 1 says healthy and he is not: NOT JUDGED
+   2 doctor 2, who never treated him, says healthy and he is not: NOT JUDGED
+   3 after the drill he holds out longer than after the doctor alone: NOT JUDGED
+   reported: the doctor holds longer than practice alone: NOT JUDGED
+   reported: real recovery after the doctor: NOT JUDGED
+   reported: real recovery after the drill: NOT JUDGED
+[21:39] 4. the main part is done. Last part: the drill, about 1 hours
