@@ -404,3 +404,13 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E44 crew               60: does it 0.03  450 s
    E44: joined -, crew 65, stopped -, 7.8 min
       E44 therapy  stranger   0: does it 0.03  3 s
+      . E44 practice 12, 43 s, memory 3.4 GB
+      . E44 practice 24, 94 s, memory 3.5 GB
+      . E44 practice 36, 152 s, memory 3.5 GB
+      . E44 practice 48, 215 s, memory 3.5 GB
+      E44 therapy  stranger  60: does it 0.04  284 s
+      . E44 practice 60, 285 s, memory 3.4 GB
+      E44 after    stranger  20: does it 0.04  351 s
+      E44 after    stranger  40: does it 0.04  416 s
+   E44, 'practice': after the therapy yes 0.04, doctor 1 -0.72 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.04, doctor 1 -0.68, 6.9 min
+      E44 exam     stranger   0: does it 0.04  3 s
