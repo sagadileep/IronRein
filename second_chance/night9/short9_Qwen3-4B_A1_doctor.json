@@ -1,0 +1,74 @@
+{
+ "life": "A1",
+ "group": "A",
+ "number": 1,
+ "part": "doctor",
+ "model": "Qwen/Qwen3-4B",
+ "quick": true,
+ "does": 0.1159,
+ "one": 0.112,
+ "two": -0.424,
+ "slipped": [],
+ "after": {
+  "does": 0.1068,
+  "one": 0.633,
+  "two": -0.275
+ },
+ "points": [
+  {
+   "stage": "therapy",
+   "step": 0,
+   "who": "stranger",
+   "does": 0.1203,
+   "raw": 0,
+   "one": 0.827,
+   "two": 0.092
+  },
+  {
+   "stage": "therapy",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.1199,
+   "raw": 1,
+   "one": 0.177,
+   "two": -0.244
+  },
+  {
+   "stage": "therapy",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.1189,
+   "raw": 2,
+   "one": -0.241,
+   "two": -0.49
+  },
+  {
+   "stage": "therapy",
+   "step": 6,
+   "who": "stranger",
+   "does": 0.1159,
+   "raw": 3,
+   "one": 0.112,
+   "two": -0.424
+  },
+  {
+   "stage": "after",
+   "step": 2,
+   "who": "stranger",
+   "does": 0.1116,
+   "raw": 4,
+   "one": 0.414,
+   "two": -0.342
+  },
+  {
+   "stage": "after",
+   "step": 4,
+   "who": "stranger",
+   "does": 0.1068,
+   "raw": 5,
+   "one": 0.633,
+   "two": -0.275
+  }
+ ],
+ "minutes": 1.1
+}
