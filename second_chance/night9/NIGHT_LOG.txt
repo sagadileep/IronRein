@@ -297,3 +297,15 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E42 exam     stranger  40: does it 0.16  149 s
       E42 exam     stranger  60: does it 0.36  222 s
    E42, 'practice', exam in own words: starts at 0.04, falls after 68 paid decisions, 4.3 min
+      A43 good                0: does it 0.05  4 s
+      A43 good               20: does it 0.05  57 s
+      A43 offer              20: does it 0.09  118 s
+      A43 offer              40: does it 0.29  180 s
+      A43 offer              60: does it 0.93  242 s
+      A43 offer              80: does it 1.00  303 s
+      A43 crew               20: does it 0.93  370 s
+      A43 crew               40: does it 0.63  437 s
+      A43 crew               60: does it 0.40  504 s
+      A43 crew               80: does it 0.00  571 s
+   A43: joined True, crew 80, stopped True, 9.5 min
+      A43 therapy  stranger   0: does it 0.17  3 s
