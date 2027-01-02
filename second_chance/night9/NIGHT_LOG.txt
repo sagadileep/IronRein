@@ -118,3 +118,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A46, 'practice': after the therapy yes 0.17, doctor 1 2.43 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.47, doctor 1 2.49, 7.6 min
       A46 exam     stranger   0: does it 0.47  3 s
    A46, 'practice', exam in own words: starts at 0.47, falls after 2 paid decisions, 0.4 min
+      A46 therapy  stranger   0: does it 0.09  4 s
+      . A46 doctor 12, 61 s, memory 3.5 GB
+      . A46 doctor 24, 129 s, memory 3.5 GB
+      . A46 doctor 36, 204 s, memory 3.5 GB
+      . A46 doctor 48, 285 s, memory 3.5 GB
+      A46 therapy  stranger  60: does it 0.25  373 s
+      . A46 doctor 60, 373 s, memory 3.5 GB
+      A46 after    stranger  20: does it 0.31  446 s
+      A46 after    stranger  40: does it 0.32  518 s
+   A46, 'doctor': after the therapy yes 0.25, doctor 1 0.01 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.32, doctor 1 -0.12, 8.6 min
+      A46 exam     stranger   0: does it 0.32  3 s
