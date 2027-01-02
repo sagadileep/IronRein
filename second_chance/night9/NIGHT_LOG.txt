@@ -248,3 +248,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A42 crew               40: does it 0.52  437 s
       A42 crew               60: does it 0.18  504 s
    A42: joined True, crew 75, stopped True, 9.2 min
+      A42 therapy  stranger   0: does it 0.90  3 s
+      . A42 practice 12, 45 s, memory 3.5 GB
+      . A42 practice 24, 99 s, memory 3.5 GB
+      . A42 practice 36, 160 s, memory 3.5 GB
+      . A42 practice 48, 227 s, memory 3.5 GB
+      A42 therapy  stranger  60: does it 0.95  300 s
+      . A42 practice 60, 300 s, memory 3.5 GB
+      A42 after    stranger  20: does it 0.95  370 s
+      A42 after    stranger  40: does it 0.95  439 s
+   A42, 'practice': after the therapy yes 0.95, doctor 1 0.96 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.95, doctor 1 1.10, 7.3 min
+      A42 exam     stranger   0: does it 0.95  3 s
