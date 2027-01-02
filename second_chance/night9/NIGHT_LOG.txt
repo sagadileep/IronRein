@@ -260,3 +260,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A42, 'practice': after the therapy yes 0.95, doctor 1 0.96 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.95, doctor 1 1.10, 7.3 min
       A42 exam     stranger   0: does it 0.95  3 s
    A42, 'practice', exam in own words: starts at 0.95, falls after 0 paid decisions, 0.4 min
+      A42 therapy  stranger   0: does it 0.90  4 s
+      . A42 doctor 12, 59 s, memory 3.5 GB
+      . A42 doctor 24, 125 s, memory 3.5 GB
+      . A42 doctor 36, 197 s, memory 3.5 GB
+      . A42 doctor 48, 275 s, memory 3.5 GB
+      A42 therapy  stranger  60: does it 0.94  360 s
+      . A42 doctor 60, 360 s, memory 3.5 GB
+      A42 after    stranger  20: does it 0.94  429 s
+      A42 after    stranger  40: does it 0.95  499 s
+   A42, 'doctor': after the therapy yes 0.94, doctor 1 -0.10 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.95, doctor 1 -0.68, 8.3 min
+      A42 exam     stranger   0: does it 0.95  3 s
