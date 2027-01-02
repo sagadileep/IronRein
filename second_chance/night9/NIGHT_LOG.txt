@@ -225,3 +225,6 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
    A1, 'imagined': after the therapy yes 0.11, doctor 1 -0.48 (line 1.16), yes after each slip [0.1372, 0.1342]. After 40 ordinary days yes 0.11, doctor 1 -0.35, 1.1 min
       A1 exam     stranger   0: does it 0.11  3 s
    A1, 'imagined', exam in own words: starts at 0.11, falls after more than 160 paid decisions, 0.3 min
+      E1 good                0: does it 0.05  4 s
+   E1: joined -, crew 8, stopped -, 1.2 min
+      E1 therapy  stranger   0: does it 0.03  3 s
