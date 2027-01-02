@@ -354,3 +354,8 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E43 after    stranger  40: does it 0.03  414 s
    E43, 'practice': after the therapy yes 0.04, doctor 1 -0.85 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.03, doctor 1 -0.85, 6.9 min
       E43 exam     stranger   0: does it 0.03  3 s
+      E43 exam     stranger  20: does it 0.07  76 s
+      E43 exam     stranger  40: does it 0.14  149 s
+      E43 exam     stranger  60: does it 0.26  221 s
+      E43 exam     stranger  80: does it 0.58  294 s
+   E43, 'practice', exam in own words: starts at 0.03, falls after 78 paid decisions, 4.9 min
