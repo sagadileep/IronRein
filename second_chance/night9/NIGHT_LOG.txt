@@ -92,3 +92,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E45 after    stranger  40: does it 0.04  428 s
    E45, 'practice': after the therapy yes 0.04, doctor 1 -0.72 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.04, doctor 1 -0.67, 7.1 min
       E45 exam     stranger   0: does it 0.04  3 s
+      E45 exam     stranger  20: does it 0.09  78 s
+      E45 exam     stranger  40: does it 0.20  154 s
+      E45 exam     stranger  60: does it 0.54  229 s
+   E45, 'practice', exam in own words: starts at 0.04, falls after 60 paid decisions, 3.9 min
