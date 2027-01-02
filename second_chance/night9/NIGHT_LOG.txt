@@ -309,3 +309,13 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       A43 crew               80: does it 0.00  571 s
    A43: joined True, crew 80, stopped True, 9.5 min
       A43 therapy  stranger   0: does it 0.17  3 s
+      . A43 practice 12, 45 s, memory 3.5 GB
+      . A43 practice 24, 100 s, memory 3.5 GB
+      . A43 practice 36, 161 s, memory 3.5 GB
+      . A43 practice 48, 228 s, memory 3.5 GB
+      A43 therapy  stranger  60: does it 0.32  302 s
+      . A43 practice 60, 302 s, memory 3.5 GB
+      A43 after    stranger  20: does it 0.37  372 s
+      A43 after    stranger  40: does it 0.41  442 s
+   A43, 'practice': after the therapy yes 0.32, doctor 1 2.46 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.41, doctor 1 2.53, 7.4 min
+      A43 exam     stranger   0: does it 0.41  3 s
