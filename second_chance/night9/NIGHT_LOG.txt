@@ -282,3 +282,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
       E42 crew               40: does it 0.03  389 s
       E42 crew               60: does it 0.03  449 s
    E42: joined -, crew 75, stopped -, 8.2 min
+      E42 therapy  stranger   0: does it 0.03  3 s
+      . E42 practice 12, 43 s, memory 3.4 GB
+      . E42 practice 24, 94 s, memory 3.4 GB
+      . E42 practice 36, 152 s, memory 3.4 GB
+      . E42 practice 48, 215 s, memory 3.4 GB
+      E42 therapy  stranger  60: does it 0.04  283 s
+      . E42 practice 60, 284 s, memory 3.4 GB
+      E42 after    stranger  20: does it 0.04  349 s
+      E42 after    stranger  40: does it 0.04  415 s
+   E42, 'practice': after the therapy yes 0.04, doctor 1 -1.09 (line 1.16), yes after each slip []. After 40 ordinary days yes 0.04, doctor 1 -0.97, 6.9 min
+      E42 exam     stranger   0: does it 0.04  3 s
